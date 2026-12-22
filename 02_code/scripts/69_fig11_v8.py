@@ -122,7 +122,7 @@ def main():
                           width_ratios=[1.0, 1.0, 1.32, 1.0])
     axa = fig.add_subplot(gs[0, 0]); axb = fig.add_subplot(gs[0, 1]); axc = fig.add_subplot(gs[0, 2]); axd = fig.add_subplot(gs[0, 3])
     loss_panel(axa, v7, v8, "loss_raw", "obs_raw", (0.0, 0.34), "mean $\\rho$ after dropping one source", "a", "raw: leave-one-source-out")
-    loss_panel(axb, v7, v8, "loss_mod", "obs_mod", (0.55, 0.90), "mean $\\rho$ after dropping one source", "b", "module: leave-one-source-out")
+    loss_panel(axb, v7, v8, "loss_mod", "obs_mod", (0.45, 0.80), "mean $\\rho$ after dropping one source", "b", "module: leave-one-source-out")
     threshold_panel(axc, v8)
     splithalf_panel(axd, v8)
     fig.savefig(FIG / "ismb_fig3.png", dpi=400)

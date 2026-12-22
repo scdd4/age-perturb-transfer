@@ -68,6 +68,19 @@ HALF_A = [0, 2, 4]
 HALF_B = [1, 3, 5]
 
 
+def strict_proj(B):
+    """Orthogonal projection onto the row space of B: P = B^T (B B^T)^+ B."""
+    B = np.asarray(B, dtype=np.float64)
+    return B.T @ np.linalg.pinv(B @ B.T, hermitian=True) @ B
+
+
+def strict_proj_apply(B, W):
+    """Apply the orthogonal module projection to weight rows without forming P: returns W @ P."""
+    B = np.asarray(B, dtype=np.float64)
+    W = np.atleast_2d(np.asarray(W, dtype=np.float64))
+    return ((W @ B.T) @ np.linalg.pinv(B @ B.T, hermitian=True)) @ B
+
+
 def rho_mat(S):
     R = np.stack([rankdata(S[:, i]) for i in range(S.shape[1])], 1)
     return np.corrcoef(R.T)
@@ -204,7 +217,8 @@ def main():
     for i, mn in enumerate(mods):
         ii = sorted({sym2ix[x] for x in set(mod[mod.module == mn].gene) if x in sym2ix})
         B[i, ii] = 1.0 / np.sqrt(len(ii))
-    Wm = W6 @ B.T @ B
+    W6m = strict_proj_apply(B, W6)
+    Wm = W6m
 
     res = {"meta": dict(note="v8 robustness/sensitivity analyses (step 68)", age6=AGE6,
                         halfA=[AGE6[i] for i in HALF_A], halfB=[AGE6[i] for i in HALF_B]), "conditions": {}}
@@ -215,7 +229,7 @@ def main():
     # identical in definition to panel22["raw_cross_donor_cross_source"] / ["module_proj_cross_donor_cross_source"] in Table 2.
     Y2 = z["Y2"].astype(float)
     S22r = Y2 @ W6.T
-    S22m = np.stack([Y2 @ (B.T @ (B @ W6[i])) for i in range(6)], 2)
+    S22m = np.stack([Y2 @ W6m[i] for i in range(6)], 2)
 
     def cross_donor_mat(S):
         M = np.zeros((6, 6))
@@ -312,7 +326,7 @@ def main():
             Sq = A @ Wq.T
             Rq = rho_mat(Sq)
             # module projection of thresholded weights, renormalised
-            Wqm = Wq @ B.T @ B
+            Wqm = strict_proj_apply(B, Wq)
             Wqm = Wqm / np.maximum(np.linalg.norm(Wqm, axis=1, keepdims=True), 1e-12)
             Rqm = rho_mat(A @ Wqm.T)
             # predicted raw from C
@@ -329,7 +343,7 @@ def main():
             Bsub = B[:, ix]
             # note: B rows are fixed 1/sqrt(|m|) indicator; a 50% gene subset keeps ~half the module genes
             Ss = Asub @ W6[:, ix].T
-            Sms = Asub @ (W6[:, ix] @ Bsub.T @ Bsub).T
+            Sms = Asub @ strict_proj_apply(Bsub, W6[:, ix]).T
             Bsel.append((offdiag_mean(rho_mat(Ss)), offdiag_mean(rho_mat(Sms))))
         Bsel = np.array(Bsel)
         r_["gene_half_random"] = dict(n_draws=100, raw_mean=round(float(Bsel[:, 0].mean()), 4), raw_sd=round(float(Bsel[:, 0].std()), 4),
@@ -350,7 +364,7 @@ def main():
             gi = [sym2ix[x] for x in set(mod[mod.module == mn].gene) if x in sym2ix and keep[sym2ix[x]]]
             if gi:
                 Bk[i, gi] = 1.0 / np.sqrt(len(gi))
-        Wmk = W6 @ Bk.T @ Bk
+        Wmk = strict_proj_apply(Bk, W6)
         Wmk = Wmk / np.maximum(np.linalg.norm(Wmk, axis=1, keepdims=True), 1e-12)
         r_["module_lowweight_genes"] = dict(mod=round(offdiag_mean(rho_mat(A @ Wmk.T)), 4),
                                              n_genes_kept=int(keep.sum()), note="top-50% |w|-weighted genes per module dropped, module mean recomputed on the remaining genes")

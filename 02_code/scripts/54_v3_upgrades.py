@@ -55,6 +55,19 @@ def rank_rows(S):
     return np.stack([rankdata(S[:, i]) for i in range(S.shape[1])], 1)
 
 
+def strict_proj(B):
+    """Orthogonal projection onto the row space of B: P = B^T (B B^T)^+ B."""
+    B = np.asarray(B, dtype=np.float64)
+    return B.T @ np.linalg.pinv(B @ B.T, hermitian=True) @ B
+
+
+def strict_proj_apply(B, W):
+    """Apply the orthogonal module projection to weight rows without forming P: returns W @ P."""
+    B = np.asarray(B, dtype=np.float64)
+    W = np.atleast_2d(np.asarray(W, dtype=np.float64))
+    return ((W @ B.T) @ np.linalg.pinv(B @ B.T, hermitian=True)) @ B
+
+
 def rho_mat(S):
     R = rank_rows(S)
     return np.corrcoef(R.T)
@@ -147,7 +160,7 @@ def main():
         S = A @ W.T
         obs = rho_mat(S)
         pred = arcsin_pred(C, W)
-        Wm = np.stack([B_full.T @ (B_full @ W[i]) for i in range(6)])   # module-projected weights
+        Wm = strict_proj_apply(B_full, W)                # strict orthogonal module projection
         Sm = A @ Wm.T
         obs_m = rho_mat(Sm)
         pred_m = arcsin_pred(C, Wm)
@@ -167,7 +180,7 @@ def main():
         # ---------- 2. module-basis variants ----------
         var = {"raw": round(float(obs[IU].mean()), 4)}
         for k, (B, _) in bases.items():
-            Wv = np.stack([B.T @ (B @ W[i]) for i in range(6)])
+            Wv = strict_proj_apply(B, W)
             Sv = A @ Wv.T
             var[k] = round(float(rho_mat(Sv)[IU].mean()), 4)
         # 4-source held-out (exclude GSE275067_disc, GSE271896_rep = the two module-defining cohorts)

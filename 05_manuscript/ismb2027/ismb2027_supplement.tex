@@ -21,21 +21,21 @@
 \renewcommand{\theequation}{S\arabic{equation}}
 
 \title{\textbf{Supplementary Material for:\\[2pt]
-Cross-source transfer of age-program perturbation scores:\\
-a closed-form metric prediction, module-basis repair and a design envelope}}
-\author{OpenAge Project B}
+Reproducibility and transferability of age-program perturbation scores\\
+across molecular signatures and experimental platforms}}
+\author{Zhengxian Yang}
 \date{ISMB/ECCB 2027 proceedings submission}
 
 \begin{document}
 \maketitle
 
-\noindent This supplement accompanies the main text. Section S1 gives protocol details on the Zhu 2026 CD4$^+$ T-cell screen (nulls, weight schemes, target QC strata, metric alignment, covariance spectrum and variance decomposition). Section S2 collects the further perturbation panels (per-donor and per-estimator statistics, cross-screen target-level correlations, single-target orthogonal tests, FACS phenotype readouts and robustness checks). Section S3 gives the target-sampling reliability analysis, Section S4 the empirical-Bayes consensus path and the external age-cohort anchor, Section S5 the design-envelope simulation grid, Section S6 the robustness and sensitivity analyses (leave-one-source-out, split-half sources, weight-subspace rank, weight truncation, gene subsets, anchor subsets and an extended envelope grid), Section S7 the \texttt{apt} toolkit, and Section S8 the data accessions. Tables S1--S39 are generated directly from the stored result tables (\texttt{screen\_v3.json}--\texttt{screen\_v8.json}, \texttt{screen\_protocol.json}, \texttt{screen\_method.json}) by \texttt{02\_code/scripts/66\_ismb\_supp.py}; all values are copied, not re-estimated. Tables S40 and S41 are hand-written. Mean correlations are means over the 15 off-diagonal pairs of the six age signatures unless stated otherwise.
+\noindent This supplement accompanies the main text. Section S1 gives protocol details on the Zhu 2026 CD4$^+$ T-cell screen (nulls, weight schemes, target QC strata, metric alignment, covariance spectrum and variance decomposition). Section S2 collects the further perturbation panels (per-donor and per-estimator statistics, cross-screen target-level correlations, single-target orthogonal tests, FACS phenotype readouts and robustness checks). Section S3 gives the target-sampling reliability analysis, Section S4 the empirical-Bayes consensus path and the external age-cohort anchor, Section S5 the design-envelope simulation grid, Section S6 the robustness and sensitivity analyses (leave-one-source-out, split-half sources, weight-subspace rank, weight truncation, gene subsets, anchor subsets and an extended envelope grid), Section S7 the \texttt{apt} toolkit, Section S8 the data accessions, and Section S9 the three v9 audits: the module-projection operator, source-level inference and closed-form diagnostics. Tables S1--S44 are generated directly from the stored result tables (\texttt{screen\_v3.json}--\texttt{screen\_v9\_closedform.json}, \texttt{screen\_protocol.json}, \texttt{screen\_method.json}) by \texttt{02\_code/scripts/66\_ismb\_supp.py}; all values are copied, not re-estimated. Tables S45 and S46 are hand-written. Throughout, module-projected weights use the orthogonal projection $P=B^\top(BB^\top)^+B$ onto the row space of the module indicator matrix $B$; the non-orthogonal frame operator $B^\top B$ appears only as an audit row in Table S40. Mean correlations are means over the 15 off-diagonal pairs of the six age signatures unless stated otherwise.
 
 \section{Evaluation protocol on the Zhu 2026 screen}
 
 \subsection{Cross-source agreement, nulls and bootstrap}
 
-Table~\ref{tabS1} lists the six-signature and eight-signature means (the latter adds the two Th2/Th1 reference vectors), the two permutation nulls and the target-bootstrap interval per condition. Both nulls are far below the observed mean in all three conditions (gene-strata null mean 0.008--0.026, $p=0.0017$; target-label null mean 0.000--0.002, $p=0.005$, the smallest attainable value with 200 draws), so the observed agreement is real; its absolute level is nevertheless small (Table~\ref{tabS1}; Table 1 of the main text).
+Table~\ref{tabS1} lists the six-signature and eight-signature means (the latter adds the two Th2/Th1 reference vectors), the two permutation nulls and the target-bootstrap interval per condition. Both nulls are far below the observed mean in all three conditions (gene-strata null mean 0.008--0.026, $p=0.0017$; target-label null mean 0.000--0.002, $p=0.005$, the smallest attainable value with 200 draws), so the observed agreement is real; its absolute level is nevertheless small (Table~\ref{tabS1}; Table 1 of the main text). The source-level uncertainty of the same mean, which is an order of magnitude wider, is given in Table~\ref{tabS41}.
 
 \subsection{Weight treatment}
 
@@ -47,15 +47,15 @@ Table~\ref{tabS3} restricts the screen to targets passing stricter filters. Requ
 
 \subsection{Metric alignment and the closed-form prediction}
 
-Table~\ref{tabS4} compares, over the 15 source pairs, the observed Spearman matrix with the covariance-metric prediction $(6/\pi)\arcsin(r_{ij}/2)$ and with the plain weight-vector Pearson correlation. The covariance metric predicts the pair matrix essentially exactly (raw $r=0.994$--$0.999$, RMSE 0.026--0.055; module-projected $r=0.999$--$1.000$), whereas plain weight Pearson correlation is uninformative (correlation with the observed matrix $-0.02$ to $-0.09$ over the three conditions), confirming that the response covariance $C=\mathrm{cov}(A)$ is the metric in which the weight vectors must be compared.
+Table~\ref{tabS4} compares, over the 15 source pairs, the observed Spearman matrix with the covariance-metric prediction $(6/\pi)\arcsin(r_{ij}/2)$ and with the plain weight-vector Pearson correlation. The covariance metric predicts the pair matrix essentially exactly (raw $r=0.994$--$0.999$, RMSE 0.038--0.055; module-projected $r=0.999$--$1.000$, RMSE 0.031--0.057), whereas plain weight Pearson correlation is uninformative (correlation with the observed matrix $-0.02$ to $-0.09$ over the three conditions), confirming that the response covariance $C=\mathrm{cov}(A)$ is the metric in which the weight vectors must be compared. Section S9 and Tables S43--S44 report the diagnostics of this formula (score tails, held-out targets, comparison with direct Pearson and with a two-parameter linear calibration, cross-condition transfer).
 
 \subsection{Spectrum of the response covariance and variance decomposition}
 
-Table~\ref{tabS5} gives the variance shares of the leading eigenvectors of $C$ and the participation ratio; Table~\ref{tabS6} gives, for each of the six signatures and each condition, the share of $\mathrm{Var}(Aw_i)$ carried by the top 1, 10 and 50 principal components of $C$, for raw and module-projected weights. Raw weights concentrate 36--91\% of the score variance in the top 10 PCs although only 1--18\% of $\|w_i\|^2$ lies on them; after module projection the top-1 PC alone carries 9--60\% and the top 50 PCs 53--89\%. Table~\ref{tabS29} lists the ten CD4 age modules and their gene counts on the 5,116-gene axis.
+Table~\ref{tabS5} gives the variance shares of the leading eigenvectors of $C$ and the participation ratio (top eigenvector 4.1--4.3\%, top 10 PCs 15.3--16.2\%, top 50 27.4--27.8\%, top 300 54.1--55.1\%; participation ratio 203--236 of 5,116); Table~\ref{tabS6} gives, for each of the six signatures and each condition, the share of $\mathrm{Var}(Aw_i)$ carried by the top 1, 10 and 50 principal components of $C$, for raw and module-projected weights. Raw weights concentrate 36--91\% of the score variance in the top 10 PCs (48--95\% in the top 50) although only 0.8--18\% of $\|w_i\|^2$ lies on the top-10 eigenvectors; after strict module projection the top-1 PC alone carries 0.2--48\% and the top 50 PCs 70--88\%. Table~\ref{tabS29} lists the ten CD4 age modules and their gene counts on the 5,116-gene axis.
 
 \subsection{Module-basis controls}
 
-Table~\ref{tabS7} collects the controls of the module-basis repair for the Rest condition: a random matched-size basis null ($-0.119$, 95th percentile $-0.060$, $p=0.005$), leave-one-module-out (0.604--0.805), the three generic gene-set libraries (Hallmark $-0.053$, Reactome $-0.055$, GO-BP $-0.088$), replicated-direction versus discovery-only modules (0.797 versus 0.593), in-sample ridge whitening on $C$ ($w(\tau)\propto(C+\tau\,\overline{\mathrm{diag}\,C}\,I)^{-1}w$, $\tau\in[0.01,3]$: 0.219--0.266) and low-rank SVD reconstruction of $A$ (rank 5--300: 0.027--0.153). Table~\ref{tabS8} gives the shrinkage continuum between raw and module-projected weights and Table~\ref{tabS9} the alternative bases (CD4-only, CD8-only, CD8 panel, continuous discovery-$\beta$, sign-split top-gene bases and held-out-cohort variants).
+Table~\ref{tabS7} collects the controls of the module-basis repair for the Rest condition: a random matched-size basis null ($-0.110$, 95th percentile $-0.067$, $p=0.020$), leave-one-module-out (0.597--0.713), the three generic gene-set libraries (Hallmark $-0.005$, Reactome 0.031, GO-BP 0.147), replicated-direction versus discovery-only modules (0.712 versus 0.535), in-sample ridge whitening on $C$ ($w(\tau)\propto(C+\tau\,\overline{\mathrm{diag}\,C}\,I)^{-1}w$, $\tau\in[0.01,3]$: 0.219--0.266) and low-rank SVD reconstruction of $A$ (rank 5--300: 0.027--0.153). Table~\ref{tabS8} gives the shrinkage continuum between raw and module-projected weights (Rest 0.151, 0.186, 0.250, 0.383, 0.647 for $\alpha=0,0.25,0.5,0.75,1$) and Table~\ref{tabS9} the alternative bases (CD4-only 0.739, CD8-only 0.780, CD8 panel 0.723, continuous discovery-$\beta$ 0.715, sign-split top-gene bases 0.374 and 0.242, and the four-source held-out variant excluding the two module-defining cohorts: 0.074 raw, 0.569 module-projected; Rest). Table~\ref{tabS40} compares the frame operator $B^\top B$ with the strict orthogonal projection and the further controls (overlap removed, unique-module genes only, top principal components, random subspaces).
 
 \section{Further panels and cross-screen analyses}
 
@@ -73,13 +73,13 @@ Table~\ref{tabS16} and Table~\ref{tabS28} give the orthogonal single-target pert
 
 \section{Target-sampling reliability}
 
-Table~\ref{tabS18} gives the Fisher-$z$ per-pair reliability with its standard error for each condition (24 target folds), and Table~\ref{tabS19} the summary per condition: fold estimate $J_{\mathrm{Fisher}}$ (SE), Wald $z$, fold SD, target-bootstrap 95\% CI and bootstrap SD, for raw and module-projected scores. The raw Fisher-$z$ estimate is 0.183 (SE 0.005), 0.163 (0.004) and 0.194 (0.005), with Wald statistics 37--39; the bootstrap SD (0.0035--0.0040) matches the fold SE, and the module-projected means are 0.866 (0.009), 0.833 (0.009) and 0.822 (0.008).
+Table~\ref{tabS18} gives the Fisher-$z$ per-pair reliability with its standard error for each condition (24 target folds), and Table~\ref{tabS19} the summary per condition: fold estimate $J_{\mathrm{Fisher}}$ (SE), Wald $z$, fold SD, target-bootstrap 95\% CI and bootstrap SD, for raw and module-projected scores. The raw Fisher-$z$ estimate is 0.183 (SE 0.005), 0.163 (0.004) and 0.194 (0.005), with Wald statistics 37--39; the bootstrap SD (0.0035--0.0040) matches the fold SE, and the strict module-projected means are 0.773 (0.009), 0.727 (0.008) and 0.717 (0.007). These intervals describe target sampling conditional on the six signatures; the source-level intervals are in Table~\ref{tabS41}.
 
 \section{Empirical-Bayes consensus and external anchors}
 
-Table~\ref{tabS20} traces the empirical-Bayes consensus along $\lambda\in\{0,0.2,0.5,0.8,1\}$ in each condition: the anchor correlation of the raw consensus, the mean single-source anchor correlation, the predicted and observed mean cross-source agreement of the shrunk scores, and the predicted and observed consensus-versus-single agreement. At $\lambda=0$ the consensus reproduces the equal-weight $z$-mean; increasing $\lambda$ raises agreement among sources and with the consensus (predicted and observed in step) but leaves the anchor correlation at or below its $\lambda=0$ value; the top-50 overlap with the anchor stays at 0 for every $\lambda$.
+Table~\ref{tabS20} traces the empirical-Bayes consensus along $\lambda\in\{0,0.2,0.5,0.8,1\}$ in each condition: the anchor correlation of the raw consensus, the mean single-source anchor correlation, the predicted and observed mean cross-source agreement of the shrunk scores, and the predicted and observed consensus-versus-single agreement. At $\lambda=0$ the consensus reproduces the equal-weight $z$-mean; increasing $\lambda$ raises agreement among sources and with the consensus (predicted and observed in step) but leaves the anchor correlation at or below its $\lambda=0$ value. The consensus top-50 shares 3--6 of 50 targets with the anchor's top-50 (single sources 0--5, module-projected consensus 3--5), at the chance level.
 
-Table~\ref{tabS21} gives the GSE179609 anchor in detail: donors per group, mean correlation of the adjusted age coefficients with the six signatures, and the correlation of the screen consensus (raw, with permutation $p$; module-projected) in each condition and subset. Table~\ref{tabS22} adds the GSE179609 age coefficient as a seventh source: the module-projected mean rises slightly for naive and non-naive cells and falls for Treg, because the seventh source agrees with the existing sources at the module level (mean $\rho$ 0.81--0.86 in Rest) without tracking the screen consensus.
+Table~\ref{tabS21} gives the GSE179609 anchor in detail: donors per group, mean correlation of the adjusted age coefficients with the six signatures (0.19, 0.16 and 0.17 in naive, non-naive and regulatory T cells; single signatures up to 0.45), and the correlation of the screen consensus (raw, with permutation $p$; module-projected) in each condition and subset. Table~\ref{tabS22} adds the GSE179609 age coefficient as a seventh source: the module-projected mean rises slightly for naive and non-naive cells (0.647 $\to$ 0.696 and 0.679 at Rest) and falls for Treg (0.603), because the seventh source agrees with the existing sources at the module level (mean $\rho$ 0.82, 0.76 and 0.49 at Rest) without tracking the screen consensus ($|\rho|\le 0.024$).
 
 \section{Design-envelope simulation}
 
@@ -91,44 +91,44 @@ The 13-panel summary, the closed-form prediction and the module-basis repair res
 
 \subsection{Leave-one-source-out and split-half sources}
 
-Table~\ref{tabS31} drops each of the six signatures in turn on the Zhu screen. Raw agreement is sensitive to single sources: at Rest the six-source mean of 0.151 becomes 0.075 when GSE275067 is dropped and 0.296 when Zhu is dropped (Stim8hr 0.075--0.197, Stim48hr 0.127--0.216), because the 15 pairs contain 5--6 negative pairs (min $-0.55$, max 0.80) that pull the mean down or up depending on which source is removed; the effective number of sources (inverse Herfindahl of the $6\times6$ correlation eigenvalues) is 3.3--3.4. Module-projected agreement is insensitive: 0.696--0.846 at Rest (0.608--0.785, 0.619--0.779 in the stimulated conditions), with no negative pair in any condition and an effective number of sources of 1.5--1.7, i.e.\ the six module-projected signatures load on one dominant axis. Table~\ref{tabS32} repeats this on every panel: raw leave-one-out ranges run from $-0.09$--0.02 (the arrayed bulk screen GSE314342) and 0.02--0.23 (GSE271788) up to 0.40--0.62 (GSE278572 stimulated Treg; 0.10--0.19 on the 22-target panel), while module-projected ranges stay at 0.30--0.42 on the 22-target panel and 0.48--0.92 on the larger panels.
+Table~\ref{tabS31} drops each of the six signatures in turn on the Zhu screen. Raw agreement is sensitive to single sources: at Rest the six-source mean of 0.151 becomes 0.075 when GSE275067 is dropped and 0.296 when Zhu is dropped (Stim8hr 0.075--0.197, Stim48hr 0.127--0.216), because the 15 pairs contain 5--6 negative pairs (min $-0.55$, max 0.80) that pull the mean down or up depending on which source is removed; the effective number of sources (inverse Herfindahl of the $6\times6$ correlation eigenvalues) is 3.3--3.4. Strictly module-projected agreement is insensitive: 0.599--0.749 at Rest (0.507--0.676, 0.524--0.676 in the stimulated conditions), with no negative pair in any condition and an effective number of sources of 1.8--1.9, i.e.\ the six module-projected signatures load on one dominant axis. Table~\ref{tabS32} repeats this on every panel: raw leave-one-out ranges run from $-0.09$--0.02 (the arrayed bulk screen GSE314342) and 0.02--0.23 (GSE271788) up to 0.40--0.62 (GSE278572 stimulated Treg; 0.10--0.19 on the 22-target panel), while module-projected ranges stay at 0.28--0.38 on the 22-target panel and 0.39--0.89 on the larger panels.
 
-Table~\ref{tabS33} splits the sources into two fixed halves, A (Zhu, GSE275067, CIMA) and B (GSE78840, GSE271896, SoundLife frozen), and computes the mean agreement within each half on every panel. For raw weights the half-A and half-B means of the 13 panels are essentially unrelated (Spearman $-0.06$, Pearson $-0.07$; half-A range $-0.03$ to 0.62, half-B $-0.07$ to 0.37): which panel shows higher raw agreement depends on which half of the sources is used. For module-projected weights the two halves agree on the ordering of panels (Spearman 0.56, Pearson 0.82; half-A 0.28--0.77, half-B 0.53--0.96). Raw agreement is therefore a property of particular source pairs rather than of the panel; the module-projected level is a property of the panel.
+Table~\ref{tabS33} splits the sources into two fixed halves, A (Zhu, GSE275067, CIMA) and B (GSE78840, GSE271896, SoundLife frozen), and computes the mean agreement within each half on every panel. For raw weights the half-A and half-B means of the 13 panels are essentially unrelated (Spearman $-0.06$, Pearson $-0.07$; half-A range $-0.03$ to 0.62, half-B $-0.07$ to 0.37): which panel shows higher raw agreement depends on which half of the sources is used. For module-projected weights the two halves agree on the ordering of panels (Spearman 0.59, Pearson 0.63; half-A 0.25--0.74, half-B 0.46--0.92). Raw agreement is therefore a property of particular source pairs rather than of the panel; the module-projected level is a property of the panel.
 
 \subsection{Weight subspace, weight truncation and gene subsets}
 
 Table~\ref{tabS34}: projecting every weight on the leading principal direction of the centred weight matrix (the common axis of the six signatures) gives 0.49--0.55, more than three times the full raw mean; adding directions lowers the agreement monotonically (Rest 0.518, 0.327, 0.263, 0.197, 0.195, 0.151 for $k=1\ldots6$). A single shared direction among the six signatures therefore already carries most of the raw agreement that exists.
 
-Table~\ref{tabS35}: keeping only the top 0.5--5\% of $|w|$ genes per source (renormalised) raises the raw mean to 0.20--0.27 in every condition and leaves the module-projected mean at 0.62--0.74 (e.g.\ Rest 0.673 at $q=0.005$ and 0.739 at $q=0.02$ versus 0.736 at $q=1$). The module-basis repair does not depend on the bulk of small weights.
+Table~\ref{tabS35}: keeping only the top 0.5--5\% of $|w|$ genes per source (renormalised) raises the raw mean to 0.20--0.27 in every condition and leaves the module-projected mean at 0.58--0.69 (e.g.\ Rest 0.627 at $q=0.005$ and 0.690 at $q=0.02$ versus 0.647 at $q=1$). The module-basis repair does not depend on the bulk of small weights.
 
-Table~\ref{tabS36}: drawing random halves of the 5,116 axis genes (100 draws, same subset for all sources) leaves both levels intact (Rest raw 0.168 $\pm$ 0.036, module 0.759 $\pm$ 0.060; Stim8hr 0.147 / 0.699; Stim48hr 0.179 / 0.713). In contrast, when the 50\% of genes per module with the largest summed $|w|$ are removed and the module means recomputed on the remaining genes, the module-projected mean falls to 0.283 / 0.219 / 0.235 (4,828 genes kept). The module gain is therefore carried by the genes that dominate the signatures, consistent with the truncation result above; it is not a generic averaging effect.
+Table~\ref{tabS36}: drawing random halves of the 5,116 axis genes (100 draws, same subset for all sources) leaves both levels intact (Rest raw 0.168 $\pm$ 0.036, module 0.672 $\pm$ 0.055; Stim8hr 0.147 / 0.607; Stim48hr 0.179 / 0.619). In contrast, when the 50\% of genes per module with the largest summed $|w|$ are removed and the module means recomputed on the remaining genes, the module-projected mean falls to 0.204 / 0.139 / 0.148 (4,828 genes kept). The module gain is therefore carried by the genes that dominate the signatures, consistent with the truncation result above; it is not a generic averaging effect.
 
 \subsection{Anchor subsets and an extended design envelope}
 
-Table~\ref{tabS37} repeats the GSE179609 anchor test on 12 variants per condition (full sample, CMV-negative donors only, one site only, young versus old without covariate adjustment). Across all 36 condition-variant cells the raw $z$-consensus correlates between $-0.033$ and $+0.011$ with the adjusted age coefficients and the module-projected consensus between $-0.058$ and $+0.006$; no variant produces a positive anchor. The null anchor is not an artefact of the covariate model or of donor composition.
+Table~\ref{tabS37} repeats the GSE179609 anchor test on 12 variants per condition (full sample, CMV-negative donors only, one site only, young versus old without covariate adjustment). Across all 36 condition-variant cells the raw $z$-consensus correlates between $-0.033$ and $+0.011$ with the adjusted age coefficients and the module-projected consensus between $-0.057$ and $+0.003$; no variant produces a positive anchor. The null anchor is not an artefact of the covariate model or of donor composition.
 
 Table~\ref{tabS38} and Table~\ref{tabS39} extend the design-envelope grid to 75 cells ($\tau_0\in\{0.30,0.45,0.60,0.75,0.90\}$, $\eta\in\{0,0.4,0.8\}$, $a\in\{0,0.25,0.5,0.75,1\}$, four replicates; top-300 Rest PCs, $n=11{,}287$). The prediction remains accurate: $|\hat J-J_{\mathrm{pop}}|\le 0.031$ over all cells. With homogeneous sources ($\eta=0$) the oracle inverse-noise-variance weighting never gains more than 0.00 over the $z$-consensus (range $-0.029$ to 0.000). With heterogeneous quality the oracle gain grows with heterogeneity and quality: up to 0.153 at $\eta=0.4$ ($\tau_0=0.60$, $a=1$) and up to 0.277 at $\eta=0.8$ ($\tau_0=0.45$, $a=1$; $c_z$ 0.448 $\to$ $c_{\mathrm{or}}$ 0.725), with positive gains in every $\eta=0.8$ cell (0.041--0.277). The qualitative conclusion of the main text is unchanged and sharpened: an oracle that knows each source's true noise variance would help only when quality differs strongly between sources, a regime that cannot be identified without an external criterion; the in-sample empirical-Bayes shrinkage gains at most 0.003.
 
 \clearpage
-\section*{Supplementary Tables S1--S41}
+\section*{Supplementary Tables S1--S46}
 
 \input{supp_tables.tex}
 
 \clearpage
 \section{The \texttt{apt} toolkit}
 
-The toolkit is a single module, \texttt{apt.py} (336 lines, numpy and scipy only), with command-line subcommands listed in Table~\ref{tabS41}. It is distributed with a unit-test file (\texttt{tests/test\_apt.py}, 70 lines), a \texttt{pyproject.toml} declaring the console script \texttt{apt}, an MIT licence, a synthetic toy example (\texttt{examples/}\allowbreak\texttt{toy\_*}, generated by \texttt{examples/}\allowbreak\texttt{make\_toy.py}) and a real-data example (\texttt{examples/}\allowbreak\texttt{example\_real/}): the 22-target Freimer panel, the six age signatures, the ten CD4 age modules and a 300-target slice of the Zhu 2026 Rest effect matrix. On that slice the subcommands \texttt{matrix} and \texttt{arcsin} reproduce the genome-scale numbers in direction and magnitude (raw mean 0.157, predicted 0.131, pair $r=0.998$; module-projected 0.745, predicted 0.733), so the protocol can be run end-to-end on the example data without downloading the full screen.
+The toolkit is a single module, \texttt{apt.py} (336 lines, numpy and scipy only), with command-line subcommands listed in Table~\ref{tabS45}. It is distributed with a unit-test file (\texttt{tests/test\_apt.py}, 70 lines), a \texttt{pyproject.toml} declaring the console script \texttt{apt}, an MIT licence, a synthetic toy example (\texttt{examples/}\allowbreak\texttt{toy\_*}, generated by \texttt{examples/}\allowbreak\texttt{make\_toy.py}) and a real-data example (\texttt{examples/}\allowbreak\texttt{example\_real/}): the 22-target Freimer panel, the six age signatures, the ten CD4 age modules and a 300-target slice of the Zhu 2026 Rest effect matrix. On that slice the subcommands \texttt{matrix}, \texttt{module} and \texttt{arcsin} reproduce the genome-scale numbers in direction and magnitude (raw mean 0.157, predicted 0.131, pair $r=0.998$; strict module-projected 0.648, predicted 0.628), so the protocol can be run end-to-end on the example data without downloading the full screen. The module projection in the toolkit is the orthogonal projection $P=B^\top(BB^\top)^+B$.
 
 \begin{table}[!htbp]
 \centering
 \small
 \caption{Subcommands of the \texttt{apt} toolkit.}
-\label{tabS41}
+\label{tabS45}
 \begin{tabular}{p{0.16\linewidth}p{0.76\linewidth}}
 \toprule
 Subcommand & Statistic \\
 \midrule
-\texttt{matrix} & pairwise Spearman matrix between the source score vectors $s_k=Ew_k$, mean over pairs; with \texttt{--modules}, the same after projecting each weight on the module basis $B$: $w\to B^\top Bw$ \\
+\texttt{matrix} & pairwise Spearman matrix between the source score vectors $s_k=Ew_k$, mean over pairs; with \texttt{--modules}, the same after projecting each weight on the module basis $B$ with the orthogonal projection $P=B^\top(BB^\top)^+B$: $w\to Pw$ \\
 \texttt{arcsin} & $r_{ij}=w_i^\top Cw_j/\sqrt{(w_i^\top Cw_i)(w_j^\top Cw_j)}$, $C=\mathrm{cov}(A)$, $A=E-\overline{E}$; predicts $\mathbb{E}[\rho_{ij}]=(6/\pi)\arcsin(r_{ij}/2)$ \\
 \texttt{module} & observed and predicted mean agreement before and after module projection \\
 \texttt{null} & random gene permutations applied to all weight vectors simultaneously (default 200) \\
@@ -142,41 +142,73 @@ Subcommand & Statistic \\
 
 \section{Data accessions}
 
-Table~\ref{tabS42} lists the public datasets used. No individual-level data are redistributed; the files in the toolkit's example directory are derived summary matrices.
+Table~\ref{tabS46} lists the public datasets used. No individual-level data are redistributed; the files in the toolkit's example directory are derived summary matrices.
 
 \begin{table}[!htbp]
 \centering
 \scriptsize
 \caption{Public datasets and their role in the analysis.}
-\label{tabS42}
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{p{0.16\linewidth}p{0.46\linewidth}p{0.29\linewidth}}
+\label{tabS46}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{0.13\linewidth}p{0.40\linewidth}p{0.24\linewidth}p{0.15\linewidth}}
 \toprule
-Accession & Content used & Role \\
+Accession & Content used & Role & Reference \\
 \midrule
-GSE314342 & Zhu 2026 CD4$^+$ T-cell genome-scale CRISPRi Perturb-seq differential-expression statistics (11,287 / 11,415 / 11,281 targets in Rest / Stim8hr / Stim48hr); age-signature and regulator-coefficient supplementary tables; arrayed bulk CRISPRi validation (9 targets) & Main screen; Zhu signature; external anchor; arrayed panel \\
---- & Zhu 2026 CD4 aging signature (OneK1K, Yazar et al., Science 2022) & Age signature 1 \\
-GSE78840 & CD4$^+$ T-cell array expression, 200 donors after exclusion & Age signature 2 (age slope $t$) \\
-GSE59065 & Donor identifiers only & Overlap exclusion for GSE78840 \\
-GSE275067 & CD4$^+$ T-cell age effects (211 discovery donors) & Age signature 3 \\
-GSE271896 & CD4$^+$ T-cell age effects (60 replication donors, day 0) & Age signature 4 \\
---- & CIMA CD4 pseudobulk (Yin et al., Science 2026) & Age signature 5 \\
---- & SoundLife frozen baseline & Age signature 6 \\
-GSE171677 & Freimer 2022 CD4 Perturb-seq RNA counts (3 donors, 22 targets) & 22-target panel \\
-GSE271788 & Weinstock 2024 bulk CRISPR knockout, primary CD4$^+$ T cells (84 targets) & Further panel \\
-GSE218985 & McCutcheon 2023 CD8$^+$ CRISPRi Perturb-seq (24 targets, 3 donors) & Further panel \\
-GSE241933 & CCR7 FACS screens (CRISPRi, CRISPRa, TFome KO $\pm$ BATF3) & FACS readout \\
-GSE276097 & IL2RA FACS screens, 1,351 genes $\times$ 3 contexts & FACS readout \\
-GSE249595 & Song 2025 Jurkat CRISPRi CROP-seq (16 channels, 5,083 targets) & Further panel \\
-GSE278572 & Arce 2025 primary CD4$^+$ Perturb-CITE-seq (28 targets $\times$ 4 states; 133,149 single-guide cells) & Further panel \\
---- & Arce 2025 S7 activation-scoring table (28 targets) & Single-target check \\
-GSE179609 & Giles 2022 sorted CD4$^+$ subsets bulk RNA-seq (naive, non-naive, Treg) & External age anchor \\
-GSE143214, GSE181005 & Independent CD4$^+$ age cohorts (initial and memory T cells) & Earlier external anchors \\
-GSE218986 & BATF3 overexpression in CD8$^+$ T cells (5 donors) & Single-target check \\
-GSE174809 & BATF RNAi knockdown in Th17 cells (24 h, 72 h) & Single-target check \\
+GSE314342 & Zhu 2026 CD4$^+$ T-cell genome-scale CRISPRi Perturb-seq differential-expression statistics (11,287 / 11,415 / 11,281 targets in Rest / Stim8hr / Stim48hr); age-signature and regulator-coefficient supplementary tables; arrayed bulk CRISPRi validation (9 targets) & Main screen; Zhu signature; external anchor; arrayed panel & Zhu et al.\ 2026 \\
+--- & Zhu 2026 CD4 aging signature (OneK1K) & Age signature 1 & Yazar et al.\ 2022 \\
+GSE78840 & CD4$^+$ T-cell array expression, 200 donors after exclusion & Age signature 2 (age slope $t$) & NCBI GEO \\
+GSE59065 & Donor identifiers only & Overlap exclusion for GSE78840 & NCBI GEO \\
+GSE275067 & CD4$^+$ T-cell age effects (211 discovery donors) & Age signature 3 & Gong et al.\ 2025 \\
+GSE271896 & CD4$^+$ T-cell age effects (60 replication donors, day 0) & Age signature 4 & Gong et al.\ 2025 \\
+--- & CIMA CD4 pseudobulk & Age signature 5 & Yin et al.\ 2026 \\
+--- & SoundLife frozen baseline & Age signature 6 & Gong et al.\ 2025 \\
+GSE171677, GSE171736 & Freimer 2022 CD4 Perturb-seq RNA counts (3 donors, 22 targets) & 22-target panel & Freimer et al.\ 2022 \\
+GSE271788 & Weinstock 2024 bulk CRISPR knockout, primary CD4$^+$ T cells (84 targets) & Further panel & Weinstock et al.\ 2024 \\
+GSE218985 & McCutcheon 2023 CD8$^+$ CRISPRi Perturb-seq (24 targets, 3 donors) & Further panel & McCutcheon et al.\ 2023 \\
+GSE241933 & CCR7 FACS screens (CRISPRi, CRISPRa, TFome KO $\pm$ BATF3) & FACS readout & McCutcheon et al.\ 2023 \\
+GSE276097 & IL2RA FACS screens, 1,351 genes $\times$ 3 contexts & FACS readout & Arce et al.\ 2025 \\
+GSE249595 & Song 2025 Jurkat CRISPRi CROP-seq (16 channels, 5,083 targets) & Further panel & Song et al.\ 2025 \\
+GSE278572 & Arce 2025 primary CD4$^+$ Perturb-CITE-seq (28 targets $\times$ 4 states; 133,149 single-guide cells) & Further panel & Arce et al.\ 2025 \\
+--- & Arce 2025 S7 activation-scoring table (28 targets) & Single-target check & Arce et al.\ 2025 \\
+GSE179609 & Giles 2022 sorted CD4$^+$ subsets bulk RNA-seq (naive, non-naive, Treg) & External age anchor & Giles et al.\ 2022 \\
+GSE143214, GSE181005 & Independent CD4$^+$ age cohorts (initial and memory T cells) & Earlier external anchors & Kared et al.\ 2020; Lo Tartaro et al.\ 2022 \\
+GSE218986 & BATF3 overexpression in CD8$^+$ T cells (5 donors) & Single-target check & McCutcheon et al.\ 2023 \\
+GSE174809 & BATF RNAi knockdown in Th17 cells (24 h, 72 h) & Single-target check & Shetty et al.\ 2022 \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\noindent\textit{References for the datasets in Table~\ref{tabS46}.}
+Zhu R, Dann E, Yan J, et al.\ (2026) Genome-scale perturb-seq in primary human CD4$^+$ T cells maps context-specific regulators of T cell programs and human immune traits. \textit{Cell} 189:6988--7012.
+Yazar S, Alquicira-Hernandez J, Wing K, et al.\ (2022) Single-cell eQTL mapping identifies cell type-specific genetic control of autoimmune disease. \textit{Science} 376:eabf3041.
+Yin J, Zheng Y, Huang Z, et al.\ (2026) Chinese Immune Multi-Omics Atlas. \textit{Science} 391:eadt3130.
+Gong Q, et al.\ (2025) Multi-omic profiling reveals age-related immune dynamics in healthy adults. \textit{Nature}, doi:10.1038/s41586-025-09686-5.
+Freimer JW, Shaked O, Naqvi S, et al.\ (2022) Systematic discovery and perturbation of regulatory genes in human T cells reveals the architecture of immune networks. \textit{Nature Genetics} 54:1133--1144.
+Weinstock JS, et al.\ (2024) Gene regulatory network inference from CRISPR perturbations in primary human CD4$^+$ T cells elucidates the genomic basis of immune disease. \textit{Cell Genomics} 4:100671.
+McCutcheon SR, et al.\ (2023) Transcriptional and epigenetic regulators of human CD8$^+$ T cell function identified through orthogonal CRISPR screens. \textit{Nature Genetics} 55:2211--2223.
+Arce MM, Umhoefer JM, Arang N, et al.\ (2025) Central control of dynamic gene circuits governs T cell rest and activation. \textit{Nature} 637:930--939.
+Song D, et al.\ (2025) Decoding heterogeneous single-cell perturbation responses. \textit{Nature Cell Biology} 27:493--504.
+Giles JR, Manne S, Freilich E, et al.\ (2022) Human epigenetic and transcriptional T cell differentiation atlas for identifying functional T cell-specific enhancers. \textit{Immunity} 55:557--574.
+Kared H, et al.\ (2020) Immunological history governs human stem cell memory CD4 heterogeneity via the Wnt signaling pathway. \textit{Nature Communications} 11:821.
+Lo Tartaro D, et al.\ (2022) Molecular and cellular immune features of aged patients with severe COVID-19 pneumonia. \textit{Communications Biology} 5:590.
+Shetty A, et al.\ (2022) A systematic comparison of FOSL1, FOSL2 and BATF-mediated transcriptional regulation during early human Th17 differentiation. \textit{Nucleic Acids Research} 50:4938--4958.
+NCBI Gene Expression Omnibus, GSE78840 and GSE59065.
+
+\section{The v9 audits: projection operator, source-level inference and closed-form diagnostics}
+
+This section accompanies Tables S40--S44, generated by \texttt{71\_projection\_audit.py}, \texttt{72\_source\_level.py} and \texttt{73\_closed\_form\_diag.py} from the stored result tables \texttt{screen\_v9\_projection.json}, \texttt{screen\_v9\_sources.json} and \texttt{screen\_v9\_closedform.json}.
+
+\subsection{Module-projection audit (Table S40)}
+
+The ten CD4 age modules have 44--126 genes on the 5,116-gene axis (874 gene--module memberships, 614 distinct genes); 213 genes belong to more than one module (at most three) and 15 of the 45 module pairs share genes. The Gram matrix $BB^\top$ has eigenvalues 0.340--1.889, so $B^\top B$ is a frame (synthesis) operator: $\max|(B^\top B)^2-B^\top B|=0.0251$, its Frobenius distance to the orthogonal projection $P=B^\top(BB^\top)^+B$ is 1.514, and both have trace 10. The strict projection is idempotent to $4\times10^{-17}$ and equals $QQ^\top$ for the QR-orthonormal basis of $B^\top$ (maximum absolute difference $3.3\times10^{-17}$); its observed mean agreement is identical to the QR basis (0.647 / 0.573 / 0.584) and 0.089--0.092 lower than the frame operator (0.736 / 0.665 / 0.673). Removing the overlap by assigning each shared gene to the module with the largest $|w|$ gives 0.599 / 0.527 / 0.547; keeping only module-unique genes gives 0.401 / 0.320 / 0.417. Projection on the top-10 PCs of $C$ gives 0.126 / 0.103 / 0.148 and on the top-10 PCs of the correlation matrix 0.079 / 0.026 / 0.098. A random 10-dimensional subspace gives 0.290 (SD 0.101, 5th--95th percentile 0.135--0.423) / 0.246 (0.159, $-0.018$--0.476) / 0.231 (0.139, 0.014--0.432), and random matched-size module bases give $-0.110$ (SD 0.032, 95th percentile $-0.067$) / $-0.115$ / $-0.111$ with the strict projection and $-0.114$ / $-0.119$ / $-0.117$ with the frame operator (50 draws; $p=0.020$ for the strict value against the random-module null). Raw pair values range from $-0.526$ to 0.795 (Rest), 0.382 to 0.998 under the frame operator and 0.322 to 0.991 under the strict projection (Stim8hr 0.115--0.988, Stim48hr 0.138--0.987); the overlap-removed minimum is $-0.023$ (Stim8hr) and 0.013 (Stim48hr), and the unique-only minimum $-0.323$ (Stim8hr) and $-0.212$ (Stim48hr). The closed-form prediction tracks every operator (pair $r\ge 0.999$ for the strict projection and the frame operator).
+
+\subsection{Source-level inference (Tables S41--S42)}
+
+The six signatures come from three study cohorts (OneK1K/Yazar 2022: Zhu, GSE78840; SoundLife: GSE275067, GSE271896, SoundLife frozen; CIMA/Yin 2026: CIMA), so 4 of the 15 pairs are within-cohort and 11 are between-cohort. Raw within-cohort means are 0.565 / 0.524 / 0.555 and between-cohort means 0.001 / $-0.008$ / 0.027 (Rest / Stim8hr / Stim48hr); after strict module projection 0.796 / 0.758 / 0.756 and 0.593 / 0.506 / 0.521. Cohort-centroid correlations (off-diagonal, Rest / Stim8hr / Stim48hr) are $-0.159$, 0.121, 0.036 (raw) and 0.777, 0.589, 0.536 (module). Leave-one-cohort-out raw means are 0.370 / 0.125 / 0.194 at Rest (drop OneK1K / SoundLife / CIMA), 0.227 / 0.338 / 0.172 at Stim8hr and 0.244 / 0.451 / 0.192 at Stim48hr; module-projected 0.722 / 0.486 / 0.710, 0.620 / 0.454 / 0.655 and 0.624 / 0.478 / 0.660. The three interval layers differ by an order of magnitude: target bootstrap (1,000 resamples, conditional on the six signatures) 0.145--0.159 / 0.127--0.141 / 0.160--0.175 raw and 0.639--0.655 / 0.564--0.583 / 0.575--0.593 module; source bootstrap (10,000 resamples of the six signatures) $-0.115$--0.545 / $-0.130$--0.461 / $-0.084$--0.438 raw and 0.464--0.931 / 0.355--0.929 / 0.369--0.913 module; cohort bootstrap (10,000 resamples of the three cohorts) 0.113--0.695 / 0.095--0.622 / 0.126--0.600 raw and 0.450--0.912 / 0.310--0.907 / 0.368--0.885 module; the two-stage source-plus-target bootstrap gives $-0.11$--0.54 (raw, Rest) and 0.47--0.93 (module, Rest). Across the 13 panels (Table~\ref{tabS42}) the raw source-bootstrap interval includes zero on 11 of 13 panels (excluding it only for GSE278572 resting and stimulated Treg), whereas the module-projected source-bootstrap interval excludes zero on all 13.
+
+\subsection{Closed-form diagnostics (Tables S43--S44)}
+
+The metric $r_{ij}$ from $C$ equals the Pearson correlation of the scores $s_i=Aw_i$, $s_j=Aw_j$ to machine precision (maximum absolute difference $\le 1.2\times10^{-15}$ in all conditions and for both weight sets), so the formula is the bivariate-normal copula mapping of the exact Pearson correlation. Score distributions are heavy-tailed: skewness $-0.79$ to 2.95, excess kurtosis 0.90--27.6, 0.8--1.6\% of targets beyond 3 SD and 0.009--0.394\% beyond 5 SD (maximum $|z|$ 5.3--16.5). Mapping the observed Pearson correlation through the copula reproduces the observed Spearman matrix with pair $r=0.994$--0.9996, RMSE 0.031--0.057, maximum absolute deviation 0.061--0.109 and a mean bias of $-0.012$ to $-0.039$ (Pearson minus Spearman $-0.012$ to $-0.030$). An in-sample linear calibration of $r_C$ has slope 0.885--0.938, intercept 0.026--0.090 and RMSE 0.009--0.042. With $C$ estimated on four-fifths of the targets and the fifth held out (5-fold $\times$ 5 repeats), the closed form gives pair $r=0.993$--0.999, RMSE 0.033--0.058 and bias $-0.016$ to $-0.039$; direct Pearson on the held-out scores mapped through the copula gives RMSE 0.032--0.057, direct Pearson without mapping 0.046--0.065, and the two-parameter linear calibrations fitted on the training targets 0.019--0.046 ($r_C$) and 0.017--0.045 (copula). Cross-condition transfer of $C$ gives pair $r=0.82$--0.99 (RMSE 0.088--0.225) for raw weights and 0.95--0.998 (RMSE 0.028--0.187) for module-projected weights (Table~\ref{tabS44}).
 
 \clearpage
 

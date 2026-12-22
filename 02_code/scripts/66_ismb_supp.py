@@ -633,6 +633,113 @@ def main():
                                                 r"$c_z$", r"$c_{\mathrm{or}}$", "Gain"], rows, size=r"\tiny", colsep="1.5pt",
                         stretch="0.86"))
 
+    # ================= v9 tables (S40--S44) =================
+    try:
+        v9p = load("screen_v9_projection.json")
+        v9s = load("screen_v9_sources.json")
+        v9c = load("screen_v9_closedform.json")
+    except FileNotFoundError:
+        v9p = v9s = v9c = None
+    if v9p is not None:
+        g = v9p["geometry"]
+        order = ["raw", "frame_BtB", "strict_pinv", "qr_basis", "disjoint_maxw", "unique_only",
+                 "top10_pcs", "top10_pcs_std", "random_subspace10", "random_modules_BtB", "random_modules_strict"]
+        lab = {"raw": "Raw weights", "frame_BtB": "Frame operator $B^\top B$ (v2--v8)",
+               "strict_pinv": "Strict projection $P=B^\top(BB^\top)^+B$ (v9)",
+               "qr_basis": "QR-orthonormal module basis", "disjoint_maxw": "Overlap removed (max $|w|$ assignment)",
+               "unique_only": "Unique-module genes only", "top10_pcs": "Top-10 PCs of $C$",
+               "top10_pcs_std": "Top-10 PCs of corr$(C)$", "random_subspace10": "Random 10-dim subspace (20 draws)",
+               "random_modules_BtB": "Random matched modules, $B^\top B$ (50 draws)",
+               "random_modules_strict": "Random matched modules, strict $P$ (50 draws)"}
+        rows = []
+        for k in order:
+            r = [lab[k]]
+            for c in C:
+                v = v9p["conditions"][c][k]
+                if k.startswith("random"):
+                    r += [f"{f(v['obs_mean'])} ({f(v['obs_sd'])})", "--"]
+                else:
+                    r += [f(v["obs_mean"]), f(v["pred_mean"])]
+            rows.append(" & ".join(r))
+        chunks.append(table(
+            r"Projection audit on the Zhu 2026 screen: observed and closed-form predicted mean cross-source Spearman for eleven "
+            r"weight operators. Module geometry: 10 modules (44--126 genes on the axis), " + f"{g['n_overlapping_pairs']} overlapping module pairs, " +
+            f"{g['n_shared_genes']} genes in more than one module (max membership {g['max_membership']}), {g['n_unique_genes']:,} unique genes, "
+            r"sum of module sizes " + f"{g['sum_sizes']:,}" + r"; eigenvalues of $BB^\top$ " + f"{min(g['gram_eigenvalues']):.3f}--{max(g['gram_eigenvalues']):.3f}" +
+            r"; idempotency error $\max|(B^\top B)^2-B^\top B|=" + f"{g['btb_idempotency_max_err']:.4f}" +
+            r"$ vs $0$ for $P$; $\max|P-QQ^\top|=" + f"{g['strict_vs_qr_max_abs_diff']:.1e}" + r"$.",
+            "tabS40", "lcccccc", ["Operator", "Rest obs.", "Rest pred.", "8 h obs.", "8 h pred.", "48 h obs.", "48 h pred."],
+            rows, size=r"\scriptsize", colsep="1.8pt"))
+
+        # S41 source-level inference
+        rows = []
+        for c in C:
+            for kind in ["raw", "module"]:
+                d = v9s["conditions"][c][kind]
+                rows.append(" & ".join([
+                    c, kind, f(d["mean"]), f(d["within_mean"]), f(d["between_mean"]),
+                    f(d["leave_out_OneK1K/Yazar2022"]), f(d["leave_out_SoundLife"]), f(d["leave_out_CIMA/Yin2026"]),
+                    "[" + f(d["target_bootstrap"]["ci"][0]) + ", " + f(d["target_bootstrap"]["ci"][1]) + "]",
+                    "[" + f(d["source_bootstrap"]["ci"][0]) + ", " + f(d["source_bootstrap"]["ci"][1]) + "]",
+                    "[" + f(d["cohort_bootstrap"]["ci"][0]) + ", " + f(d["cohort_bootstrap"]["ci"][1]) + "]"]))
+        chunks.append(table(
+            r"Source-level inference. The six signatures come from three study cohorts (OneK1K/Yazar 2022: Zhu, GSE78840; SoundLife: "
+            r"GSE275067, GSE271896, SoundLife frozen; CIMA/Yin 2026: CIMA); 4 of the 15 pairs are within-cohort. Leave-one-cohort-out "
+            r"means drop each cohort in turn. Intervals: target bootstrap (1,000 resamples; conditional on the six signatures), source "
+            r"bootstrap (10,000 resamples of the six signatures), cohort bootstrap (10,000 resamples of the three cohorts).",
+            "tabS41", "llcccccccccc", ["Cond.", "Weights", "Mean", "Within", "Between", "Drop OneK1K", "Drop SoundLife", "Drop CIMA",
+                                       "Target CI", "Source CI", "Cohort CI"], rows, size=r"\tiny", colsep="1.4pt"))
+
+        # S42 panel source bootstrap
+        rows = []
+        for r in v9s["panels_source_bootstrap"]:
+            rows.append(" & ".join([r["panel"],
+                                    f(r["raw"]["mean"]) + " [" + f(r["raw"]["src_ci"][0]) + ", " + f(r["raw"]["src_ci"][1]) + "]",
+                                    f(r["module"]["mean"]) + " [" + f(r["module"]["src_ci"][0]) + ", " + f(r["module"]["src_ci"][1]) + "]"]))
+        chunks.append(table(r"Source-bootstrap 95\% intervals (4,000 resamples of the six signatures) of the cross-source mean Spearman for "
+                            r"all 13 panels, raw and strict module-projected weights. The Freimer row uses the stored pooled $6\times6$ matrix (0.145 / 0.512); "
+                            r"main-text Table 2 reports the cross-donor cross-source statistic for that panel (0.138 / 0.314).",
+                            "tabS42", "lcc", ["Panel", "Raw mean [source CI]", "Module mean [source CI]"], rows, size=r"\scriptsize"))
+
+        # S43 closed-form diagnostics
+        rows = []
+        for c in C:
+            for kind in ["raw", "module"]:
+                d = v9c["conditions"][c][kind]
+                sd = d["score_distribution"]; cc = d["copula_check_observed_pearson"]; ins = d["in_sample_closed_form"]
+                ho = d["heldout_targets"]
+                rows.append(" & ".join([
+                    c, kind,
+                    f"{min(sd['skew']):+.2f} to {max(sd['skew']):+.2f}", f"{min(sd['excess_kurtosis']):.2f} to {max(sd['excess_kurtosis']):.2f}",
+                    f(cc["pair_r"]), f(cc["rmse"]), f(cc["max_abs_diff"]),
+                    f(ins["pair_r"]), f(ins["rmse"]),
+                    f"{f(ho['closed_form']['pair_r'])} / {f(ho['closed_form']['rmse'])}",
+                    f"{f(ho['direct_pearson_copula']['pair_r'])} / {f(ho['direct_pearson_copula']['rmse'])}",
+                    f"{f(ho['direct_pearson']['pair_r'])} / {f(ho['direct_pearson']['rmse'])}",
+                    f"{f(ho['empirical_linear_rC']['pair_r'])} / {f(ho['empirical_linear_rC']['rmse'])}",
+                    f"{f(ho['empirical_linear_copula']['pair_r'])} / {f(ho['empirical_linear_copula']['rmse'])}"]))
+        chunks.append(table(r"Closed-form prediction diagnostics. Skewness and excess kurtosis ranges over the six score vectors; copula "
+                            r"check: observed Spearman vs $(6/\pi)\arcsin(\hat\rho_{\mathrm{Pearson}}/2)$ using the observed Pearson correlation "
+                            r"of the scores (pair $r$, RMSE, max $|\Delta|$); in-sample closed form from $C$; held-out targets: 5-fold "
+                            r"cross-validation $\times$ 5 repeats, $C$ estimated on training targets, pair $r$ / RMSE on held-out pairs for the "
+                            r"closed form, direct Pearson on held-out scores mapped through the copula, direct Pearson without mapping, and "
+                            r"linear calibrations of $r_C$ and of the copula prediction fitted on training targets.",
+                            "tabS43", "llcccccccccccc", ["Cond.", "Weights", "Skew", "Ex. kurt.", "Copula $r$", "Copula RMSE", "Copula max $|\\Delta|$",
+                                                         "In-sample $r$", "In-sample RMSE", "Held-out closed form", "Held-out Pearson+copula",
+                                                         "Held-out Pearson", "Held-out lin. $r_C$", "Held-out lin. copula"],
+                            rows, size=r"\tiny", colsep="1.0pt"))
+
+        # S44 cross-condition transfer
+        rows = []
+        for k, v in v9c["cross_condition_transfer"].items():
+            kind, rest = k.split("|")
+            a, b = rest.split("->")
+            rows.append(" & ".join([kind, a, b, f(v["pair_r"]), f(v["rmse"]), f(v["pred_mean"]), f(v["obs_mean"])]))
+        chunks.append(table(r"Cross-condition transfer of the response covariance: $C$ estimated on one culture condition predicts the observed "
+                            r"cross-source Spearman matrix of another condition through the closed form (same weights).",
+                            "tabS44", "lllcccc", ["Weights", "Training cond.", "Target cond.", "Pair $r$", "RMSE", "Predicted mean", "Observed mean"],
+                            rows, size=r"\scriptsize"))
+
     OUT.write_text("\n".join(chunks), encoding="utf-8")
     print("wrote", OUT, len(chunks), "blocks")
 

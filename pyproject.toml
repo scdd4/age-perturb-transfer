@@ -4,9 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "apt-transfer"
-version = "0.1.0"
+version = "0.2.0"
 description = "Evaluation protocol and repair tools for cross-source transfer of age-program perturbation scores"
 readme = "README.md"
+authors = [{name = "Zhengxian Yang", email = "220256509@seu.edu.cn"}]
 requires-python = ">=3.9"
 license = {text = "MIT"}
 dependencies = ["numpy>=1.22", "scipy>=1.8"]

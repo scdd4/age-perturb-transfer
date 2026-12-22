@@ -32,12 +32,19 @@ with `apt.py` without rebuilding these inputs.
 | `52_screen_method.py` | `screen_method.json` (module projection and controls, consensus, anchor) |
 | `53_reliability.py` | fills cross-condition reliability fields in `screen_method.json`, `screen_reliability.json` |
 | `54_v3_upgrades.py` | `screen_v3.json` (arcsin prediction, basis variants, replication strata, GSE271788 panel) |
+| `55_v4_panels.py` | `screen_v4.json` (GSE218985 pooled panel, arrayed bulk GSE314342, FACS screens GSE276097 / GSE241933, cross-screen target transfer) |
+| `57_v5_analysis.py` | `screen_v5.json` (Jurkat GSE249595 panel, cross-screen convergence, extra age sources GSE143214 / GSE181005) |
+| `59_v6_analysis.py` | `screen_v6.json` (Jurkat estimators, GSE179609 anchor, seventh-source test, single-target checks) |
+| `61_gse278572_panel.py` | `screen_v6_gse278572.json` (primary CD4 Perturb-CITE-seq GSE278572 panel, four states) |
 | `62_hier_eb.py` | `screen_v7.json` (spectrum, variance decomposition, 24-fold reliability, EB consensus, GSE179609 anchor, envelope simulation) |
 | `68_v8_robustness.py` | `screen_v8.json` (leave-one-source-out, split-half sources, rank/threshold/gene-subset sensitivity, anchor subsets, extended envelope grid) |
+| `71_projection_audit.py` | `screen_v9_projection.json` (frame operator `BᵀB` vs orthogonal projection `P = Bᵀ(BBᵀ)⁺B` vs QR basis, overlap removal, unique-module genes, top-PC and random-subspace controls) |
+| `72_source_level.py` | `screen_v9_sources.json` (within/between-cohort means, cohort centroids, leave-one-cohort-out, target/source/cohort/two-stage bootstrap, panel source bootstrap) |
+| `73_closed_form_diag.py` | `screen_v9_closedform.json` (score tails, copula check, held-out-target prediction, linear calibration, cross-condition transfer) |
 | `63_fig10_v7.py` | `04_results/figures/fig10_v7.{png,pdf}` |
 | `65_ismb_figs.py` | `04_results/figures/ismb_fig1.{png,pdf}`, `ismb_fig2.{png,pdf}` |
 | `69_fig11_v8.py` | `04_results/figures/ismb_fig3.{png,pdf}` (robustness figure; reads `screen_v7.json` and `screen_v8.json`) |
 | `64_apt_examples.py` | rebuilds `examples/example_real/` from the derived data |
-| `66_ismb_supp.py` | `05_manuscript/ismb2027/supp_tables.tex` (Tables S1–S39 generated from the stored result tables; S40–S41 are hand-written in the supplement) |
+| `66_ismb_supp.py` | `05_manuscript/ismb2027/supp_tables.tex` (Tables S1–S44 generated from the stored result tables, including the v9 audit tables S40–S44; S45–S46 are hand-written in the supplement) |
 | `67_xlsx_v7.py` | sheet `S40_v7_hierarchy_consensus` of the summary workbook |
 | `70_xlsx_v8.py` | sheet `S41_v8_robustness` of the summary workbook (called from `43_tables_xlsx.py`) |

@@ -2,8 +2,8 @@
 """apt - age-program perturbation-transfer toolkit.
 
 Reference implementation of the evaluation protocol described in the companion paper
-"Cross-source transfer of age-program perturbation scores: a closed-form metric prediction,
-module-basis repair and a design envelope".
+"Reproducibility and transferability of age-program perturbation scores across molecular
+signatures and experimental platforms".
 
 Subcommands (plain .npy/.npz/.csv files; see README):
 
@@ -107,6 +107,19 @@ def module_basis(genes, path, module_col="module", gene_col="gene"):
     return B, mods
 
 
+def strict_proj_apply(B, W):
+    """Apply the orthogonal module projection to weight rows: returns W @ P with
+    P = B^T (B B^T)^+ B.
+
+    Module indicator rows may overlap, so B^T B is a non-orthogonal frame operator;
+    the orthogonal projection uses the pseudo-inverse of the module Gram matrix and
+    equals Q Q^T for an orthonormal QR basis of B^T.
+    """
+    B = np.asarray(B, dtype=float)
+    W = np.atleast_2d(np.asarray(W, dtype=float))
+    return ((W @ B.T) @ np.linalg.pinv(B @ B.T, hermitian=True)) @ B
+
+
 def covariance_params(E):
     """Centre the response matrix A (targets x genes); return A and C = cov(A)."""
     A = E - E.mean(0)
@@ -132,7 +145,7 @@ def cmd_matrix(a):
            "raw_max": round(float(R[iu].max()), 4), "raw_matrix": np.round(R, 4).tolist()}
     if a.modules:
         B, mods = module_basis(genes, a.modules, a.module_col, a.gene_col)
-        Rm = rho_mat(E @ ((W @ B.T) @ B).T)
+        Rm = rho_mat(E @ strict_proj_apply(B, W).T)
         out.update({"n_modules": len(mods), "mod_mean": round(upper_mean(Rm), 4), "mod_matrix": np.round(Rm, 4).tolist()})
     if a.out:
         json.dump(out, open(a.out, "w"), indent=1)
@@ -177,7 +190,7 @@ def cmd_module(a):
     E, genes, _ = load_matrix(a.effects)
     W, names = load_weights(a.weights, genes)
     B, mods = module_basis(genes, a.modules, a.module_col, a.gene_col)
-    Wm = (W @ B.T) @ B
+    Wm = strict_proj_apply(B, W)
     k = len(names)
     obs = rho_mat(E @ W.T); obsm = rho_mat(E @ Wm.T)
     _, C = covariance_params(E)
@@ -306,7 +319,7 @@ def cmd_selftest(a):
     B = np.zeros((12, G))
     for i in range(12):
         B[i, i * (G // 12):(i + 1) * (G // 12)] = 1.0 / np.sqrt(G // 12)
-    Wm = (W @ B.T) @ B
+    Wm = strict_proj_apply(B, W)
     out = {"obs_mean": round(float(obs[iu].mean()), 4), "pred_mean": round(float(P[iu].mean()), 4),
            "pair_r": round(float(np.corrcoef(obs[iu], P[iu])[0, 1]), 4),
            "mod_mean": round(float(upper_mean(rho_mat(A @ Wm.T))), 4),

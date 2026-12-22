@@ -56,7 +56,7 @@ def test_real_example_cli():
     r = _run("matrix", str(ex / "zhu_rest_300targets.npz"), str(ex / "signatures6.npz"), "--modules", str(ex / "modules_cd4_v2.csv"))
     assert r.returncode == 0, r.stderr
     d = json.loads(r.stdout)
-    assert 0.10 < d["raw_mean"] < 0.22 and 0.65 < d["mod_mean"] < 0.85, d
+    assert 0.10 < d["raw_mean"] < 0.22 and 0.55 < d["mod_mean"] < 0.75, d
     r = _run("arcsin", str(ex / "zhu_rest_300targets.npz"), str(ex / "signatures6.npz"))
     d = json.loads(r.stdout)
     assert d["pair_r"] > 0.95, d

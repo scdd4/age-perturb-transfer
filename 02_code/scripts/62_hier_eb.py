@@ -77,6 +77,19 @@ def build_sig(sym):
     return sig
 
 
+def strict_proj(B):
+    """Orthogonal projection onto the row space of B: P = B^T (B B^T)^+ B."""
+    B = np.asarray(B, dtype=np.float64)
+    return B.T @ np.linalg.pinv(B @ B.T, hermitian=True) @ B
+
+
+def strict_proj_apply(B, W):
+    """Apply the orthogonal module projection to weight rows without forming P: returns W @ P."""
+    B = np.asarray(B, dtype=np.float64)
+    W = np.atleast_2d(np.asarray(W, dtype=np.float64))
+    return ((W @ B.T) @ np.linalg.pinv(B @ B.T, hermitian=True)) @ B
+
+
 def rho_mat(S):
     R = np.stack([rankdata(S[:, i]) for i in range(S.shape[1])], 1)
     return np.corrcoef(R.T)
@@ -137,7 +150,7 @@ def main():
     for i, mn in enumerate(mods):
         ii = sorted({sym2ix[x] for x in set(mod[mod.module == mn].gene) if x in sym2ix})
         B[i, ii] = 1.0 / np.sqrt(len(ii))
-    Wm = W6 @ B.T @ B                       # (6, 5116) module-projected weights
+    Wm = strict_proj_apply(B, W6)           # (6, 5116) module-projected weights (strict orthogonal projection)
     KS = [1, 2, 3, 5, 10, 20, 50, 100, 200, 300, 600, 1000]
     SPLITS = 24
     LAMS = [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 1.0]
@@ -251,9 +264,9 @@ def main():
         boot_m = np.asarray(boot_m)
         se2 = boot_m[:, :6].var(0); se2m = boot_m[:, 6:].var(0)
         coef, crank = anchor_coef(cname)
-        top50 = set(np.argsort(crank.to_numpy())[:50].tolist())
         ti = {g: i for i, g in enumerate(tnames)}
         common = [g for g in coef.index if g in ti]
+        top50 = set(np.argsort(crank.loc[common].to_numpy())[:50].tolist())
         ai = np.array([ti[g] for g in common]); cv = coef.loc[common].to_numpy(float)
         inv_std = 1.0 / np.maximum(S.std(0), 1e-12)
         inv_stdm = 1.0 / np.maximum(Sm.std(0), 1e-12)
@@ -276,7 +289,7 @@ def main():
             wt = G @ V; v = (ev[None, :] * wt ** 2).sum(1)
             pr = ARCS * np.arcsin(np.clip(((wt * ev[None, :]) @ wt.T) / np.sqrt(np.outer(v, v)) / 2, -1, 1))
             # module-projected EB
-            Gm = G @ B.T @ B
+            Gm = strict_proj_apply(B, G)
             scm = A @ Gm.T
             anm = [round(float(spearmanr(scm[ai, j], cv)[0]), 4) for j in range(6)]
             wtm = Gm @ V; vm = (ev[None, :] * wtm ** 2).sum(1)
@@ -291,8 +304,8 @@ def main():
                 anchor_mod_single=anm, anchor_mod_mean=round(float(np.mean(anm)), 4),
                 anchor_cons=round(float(spearmanr(sc.mean(1)[ai], cv)[0]), 4),
                 anchor_mod_cons=round(float(spearmanr(scm.mean(1)[ai], cv)[0]), 4),
-                top50_cons=int(len(set(np.argsort(-sc.mean(1))[:50].tolist()) & top50)),
-                top50_mod_cons=int(len(set(np.argsort(-scm.mean(1))[:50].tolist()) & top50)),
+                top50_cons=int(len(set(np.argsort(-sc[ai].mean(1))[:50].tolist()) & top50)),
+                top50_mod_cons=int(len(set(np.argsort(-scm[ai].mean(1))[:50].tolist()) & top50)),
                 pred_mean_raw=round(float(pr[IU].mean()), 4), pred_mean_mod=round(float(prm[IU].mean()), 4),
                 pred_mean_single_raw=round(float(pr[IU].mean()), 4),
                 pred_mean_cons_raw=round(float(np.mean(pred_cons)), 4),

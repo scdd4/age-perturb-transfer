@@ -1,13 +1,15 @@
-# age-perturb-transfer — cross-source transfer of age-program perturbation scores
+# age-perturb-transfer — reproducibility and transferability of age-program perturbation scores
 
 Code, derived result tables and manuscript source for the ISMB/ECCB 2027 proceedings paper
-*"Cross-source transfer of age-program perturbation scores: a closed-form metric prediction,
-module-basis repair and a design envelope"*.
+*"Reproducibility and transferability of age-program perturbation scores across molecular
+signatures and experimental platforms"* (Zhengxian Yang, Southeast University).
 
 Question: when population age-associated gene signatures are projected onto a genome-scale
 perturbation screen to rank interventions ("age-program scores"), how reproducible is that ranking
-across signature sources? This repository contains the evaluation protocol, the closed-form
-prediction of the agreement matrix from the response covariance, the module-basis repair, the
+across signature sources, what governs the agreement, can it be repaired, and does agreement
+transfer to external evidence? This repository contains the evaluation protocol, the closed-form
+prediction of the agreement matrix from the response covariance, the orthogonal module-basis
+projection, the source-level inference (cohort grouping, source and cohort bootstrap), the
 empirical-Bayes consensus / external-anchor tests, the design-envelope simulation, the
 robustness analyses (leave-one-source-out, split-half sources, weight-subspace rank, weight
 truncation, gene subsets, anchor subsets, extended envelope grid) and the `apt` command-line
@@ -28,13 +30,13 @@ python apt.py eb     $E $W --anchor examples/example_real/panel22_anchor.csv
 python tests/test_apt.py                     # unit tests (or: pytest tests/)
 ```
 
-On the 300-target realistic slice: raw mean 0.157 (predicted 0.131, pair r 0.998), module-projected
-0.745 (predicted 0.733). See `apt.py --help` and `examples/example_real/meta.json` for formats and
-provenance of the example matrices.
+On the 300-target realistic slice: raw mean 0.157 (predicted 0.131, pair r 0.998), strict
+module-projected 0.648 (predicted 0.628). See `apt.py --help` and `examples/example_real/meta.json`
+for formats and provenance of the example matrices.
 
 | subcommand | statistic |
 |---|---|
-| `matrix` | pairwise Spearman matrix between source score vectors `s_k = E w_k`; mean over the 15 pairs; with `--modules`, after projecting each weight on the module basis `w -> BᵀB w` |
+| `matrix` | pairwise Spearman matrix between source score vectors `s_k = E w_k`; mean over the 15 pairs; with `--modules`, after projecting each weight with the orthogonal projection `P = Bᵀ(BBᵀ)⁺B` onto the module subspace: `w -> P w` |
 | `arcsin` | `r_ij = w_iᵀCw_j / sqrt((w_iᵀCw_i)(w_jᵀCw_j))`, `C = cov(A)`, `A = E − mean(E)`; predicts `E[ρ_ij] = (6/π) arcsin(r_ij/2)` |
 | `module` | observed and predicted mean agreement before and after module projection |
 | `null` | random gene permutations applied to all weight vectors simultaneously |
@@ -49,7 +51,7 @@ provenance of the example matrices.
 apt.py, pyproject.toml, tests/, examples/     the apt toolkit
 02_code/scripts/                              analysis scripts (see 02_code/scripts/README.md for inputs)
 02_code/src/pb_core.py                        small shared helpers
-04_results/tables/                            derived result tables (screen_v3.json … screen_v8.json, …)
+04_results/tables/                            derived result tables (screen_v3.json … screen_v9_closedform.json, …)
 04_results/figures/                           figures of the paper (ismb_fig1/2/3, fig10_v7; PNG + PDF)
 05_manuscript/ismb2027/                       LaTeX source of the proceedings paper and supplement
 ```
@@ -71,10 +73,13 @@ The full pipeline starts from public data:
 `screen_v7.json` (covariance spectrum, variance decomposition, reliability, EB consensus,
 GSE179609 anchor, design-envelope simulation); `68_v8_robustness.py` produces `screen_v8.json`
 (leave-one-source-out, split-half source subsets, module-rank / weight-threshold / gene-subset
-sensitivity, anchor-subset sensitivity, extended envelope); `63_fig10_v7.py`, `65_ismb_figs.py`
-and `69_fig11_v8.py` draw the figures; `66_ismb_supp.py` writes the LaTeX supplementary tables
-(Tables S1–S39, including the v8 robustness tables S31–S39); `67_xlsx_v7.py` and `70_xlsx_v8.py`
-write the workbook sheets. All scripts read results from `04_results/tables/` relative to the repository root.
+sensitivity, anchor-subset sensitivity, extended envelope); `71_projection_audit.py`,
+`72_source_level.py` and `73_closed_form_diag.py` produce `screen_v9_projection.json`,
+`screen_v9_sources.json` and `screen_v9_closedform.json` (projection-operator audit, source-level
+inference, closed-form diagnostics); `63_fig10_v7.py`, `65_ismb_figs.py` and `69_fig11_v8.py` draw
+the figures; `66_ismb_supp.py` writes the LaTeX supplementary tables (Tables S1–S44, including the
+v9 audit tables S40–S44); `67_xlsx_v7.py` and `70_xlsx_v8.py` write the workbook sheets. All
+scripts read results from `04_results/tables/` relative to the repository root.
 
 ## Data and code availability
 

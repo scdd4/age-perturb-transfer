@@ -100,6 +100,24 @@ def make_basis(mod_df, sym, sym2ix, tier=None, min_size=5):
     return np.stack(rows), names
 
 
+def strict_proj(B):
+    """Orthogonal projection onto the row space of B: P = B^T (B B^T)^+ B.
+
+    Rows of B need not be orthogonal (age modules overlap), so B^T B is only a
+    frame/synthesis operator; the orthogonal projection uses the pseudo-inverse
+    of the module Gram matrix.  Equal to Q Q^T for an orthonormal QR basis of B^T.
+    """
+    B = np.asarray(B, dtype=np.float64)
+    return B.T @ np.linalg.pinv(B @ B.T, hermitian=True) @ B
+
+
+def strict_proj_apply(B, W):
+    """Apply the orthogonal module projection to weight rows without forming P: returns W @ P."""
+    B = np.asarray(B, dtype=np.float64)
+    W = np.atleast_2d(np.asarray(W, dtype=np.float64))
+    return ((W @ B.T) @ np.linalg.pinv(B @ B.T, hermitian=True)) @ B
+
+
 def load_gmt(path, sym2ix, min_size=5):
     rows = []
     for line in open(path):
@@ -139,18 +157,23 @@ def main():
     pcoef = pd.read_csv(RAW / "polarization_prediction_condition_comparison_regulator_coefficients.csv")
 
     res = {"module_names": [str(x) for x in mod_names], "module_sizes": sizes,
+           "projection_operator": "P = B^T (B B^T)^+ B (orthogonal projection onto the row space of B; rows of B are "
+                                  "1/sqrt(|m|) module indicators and overlap, so B^T B is a non-orthogonal frame operator)",
+           "module_gram_eigenvalues": np.round(np.linalg.eigvalsh(Bm.astype(np.float64) @ Bm.astype(np.float64).T)[::-1], 4).tolist(),
            "module_tiers": {"replicated": len(mod_names_r), "discovery": len(mod_names_d)},
            "gene_set_library_sizes": {"hallmark": int(Bh.shape[0]), "reactome": int(Br.shape[0]), "gobp": int(Bg.shape[0])},
            "conditions": {}}
     extra = {}
 
+    W6m = strict_proj_apply(Bm, W6)
+
     def proj(A, B, W):
-        return np.stack([A @ (B.T @ (B @ W[i])) for i in range(W.shape[0])], 1)
+        return A @ strict_proj_apply(B, W).T
 
     # ---- 22-target panel module projection ----
     Y2 = z["Y2"].astype(float)
     S22r = Y2 @ W6.T
-    S22m = np.stack([Y2 @ (Bm.T @ (Bm @ W6[i])) for i in range(6)], 2)
+    S22m = np.stack([Y2 @ W6m[i] for i in range(6)], 2)
 
     def panel_cross(S):
         vals = []
@@ -216,7 +239,7 @@ def main():
         for al in [0.0, 0.25, 0.5, 0.75, 1.0]:
             Ss = []
             for i in range(6):
-                v = (1 - al) * W6[i] + al * (Bm.T @ (Bm @ W6[i]))
+                v = (1 - al) * W6[i] + al * W6m[i]
                 v = v / np.linalg.norm(v)
                 Ss.append(A @ v)
             r_["shrinkage"][str(al)] = stat6(np.stack(Ss, 1))["mean"]

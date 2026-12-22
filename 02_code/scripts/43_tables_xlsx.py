@@ -286,7 +286,7 @@ def main():
         rows.append([c, "consensus z-mean", a["cons_z"], "", a["top50_overlap"]["cons_z"], ""])
         rows.append([c, "consensus rank-mean", a["cons_rank"], "", "", ""])
         rows.append([c, "module-proj consensus", a["module_proj_cons_z"], "", a["top50_overlap"]["module_proj_cons_z"], ""])
-        rows.append([c, "reliability-weighted consensus", a["reliability_weighted_cons"], "", a["top50_overlap"]["reliability_weighted_cons"], ""])
+        rows.append([c, "reliability-weighted consensus", a["reliability_weighted_cons"], "", a["top50_overlap"].get("reliability_weighted_cons", ""), ""])
         for n, v in a["polarization_anchor"].items():
             rows.append([c, f"polarization anchor {n}", v, "", "", "ota_* coefficients"])
     sheet(wb, "S15_anchor", ["condition", "score", "spearman_with_age_coef", "module_proj_single", "top50_overlap", "note"], rows,
