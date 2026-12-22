@@ -24,9 +24,10 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 from pb_core import unit  # noqa: E402
 
-RAW = Path("/home/sine/oa35/02_data/raw")
+RAW = pb_paths.RAW_ROOT
 OUT = ROOT / "04_results" / "tables"
 
 
@@ -65,7 +66,7 @@ def main():
     z2_by_sym = dict(zip(sym2, Z2_full))
     zhu = sig.set_index("variable")["zscore"]
     # Zhu RNA gene set (ENSG ids available in the Zhu matrix): the 5,116 axis is a subset of it.
-    with np.load("/home/sine/ProA/01_data/derived/responses.npz", allow_pickle=False) as zp:
+    with np.load(pb_paths.PROA_RESPONSES, allow_pickle=False) as zp:
         ens_axis = set(str(x) for x in zp["zhu_gene_" + str(zp["zhu_pair"][0])])
     # g: in Zhu table, excluding target pool genes; ix: g in Zhu RNA ENSG set; ix2: on GSE78840 array
     uko = json.loads((ROOT / "01_data/derived/build_audit.json").read_text())["stats"]["union_ko"]

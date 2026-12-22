@@ -1,0 +1,11 @@
+# Full analysis environment for the ProB scripts (01_check_inputs.py ... 75_info_loss.py).
+# The `apt` toolkit itself imports only numpy and scipy; pandas is listed here and in
+# pyproject.toml because the package metadata covers the analysis scripts as well.
+numpy>=1.22
+scipy>=1.8
+pandas>=1.5
+pyarrow>=8.0
+h5py>=3.6
+matplotlib>=3.5
+openpyxl>=3.0
+scikit-learn>=1.1

@@ -37,14 +37,15 @@ from scipy.stats import rankdata
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 from pb_core import unit  # noqa: E402
 
 OUT = ROOT / "04_results" / "tables"
 D = ROOT / "01_data" / "derived"
-AGE = Path("/home/sine/oa35/07_results/R8_01R/05_AGE")
-RAW = Path("/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables")
-FROZEN = Path("/home/sine/oa34/out/OPENAGE_FROZEN_AGE_GENE_SET.csv")
-H5 = Path("/home/sine/oa35/02_data/raw/GSE314342_czi/GWCD4i.DE_stats.h5ad")
+AGE = pb_paths.AGE
+RAW = pb_paths.ZHU_SUPPL
+FROZEN = pb_paths.FROZEN_CSV
+H5 = pb_paths.H5AD
 CONDS = ["Rest", "Stim8hr", "Stim48hr"]
 AGE6 = ["Zhu_OneK1K", "GSE78840", "GSE275067_disc", "GSE271896_rep", "CIMA_CD4", "SoundLife_frozen"]
 REF2 = ["Th2Th1_Ota", "Th2Th1_Hollbacker"]

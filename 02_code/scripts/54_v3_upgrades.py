@@ -24,12 +24,13 @@ from scipy.stats import rankdata, spearmanr
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 
 OUT = ROOT / "04_results" / "tables"
 D = ROOT / "01_data" / "derived"
-AGE = Path("/home/sine/oa35/07_results/R8_01R/05_AGE")
-SCR = Path("/home/sine/oa35/07_results/R8_01R/03_CD4_SCREEN")
-G271788 = Path("/home/sine/oa35/02_data/raw/GSE271788/GSE271788_dedup_counts.txt.gz")
+AGE = pb_paths.AGE
+SCR = pb_paths.SCREEN_DIR
+G271788 = pb_paths.GSE271788_COUNTS
 CONDS = ["Rest", "Stim8hr", "Stim48hr"]
 AGE6 = ["Zhu_OneK1K", "GSE78840", "GSE275067_disc", "GSE271896_rep", "CIMA_CD4", "SoundLife_frozen"]
 IU = np.triu_indices(6, 1)
@@ -46,7 +47,7 @@ def build_signatures(sym):
     sig["GSE271896_rep"] = t2.set_index("gene")["beta_per_decade"].reindex(sym).fillna(0).to_numpy(float)
     c = pd.read_parquet(AGE / "CD4_CIMA_AGE_EFFECTS_R2.parquet").drop_duplicates("gene_symbol")
     sig["CIMA_CD4"] = c.set_index("gene_symbol")["V2B_beta"].reindex(sym).fillna(0).to_numpy(float)
-    f = pd.read_csv("/home/sine/oa34/out/OPENAGE_FROZEN_AGE_GENE_SET.csv", usecols=["symbol", "beta"]).groupby("symbol")["beta"].mean()
+    f = pd.read_csv(pb_paths.FROZEN_CSV, usecols=["symbol", "beta"]).groupby("symbol")["beta"].mean()
     sig["SoundLife_frozen"] = f.reindex(sym).fillna(0).to_numpy(float)
     return sig
 
@@ -325,7 +326,7 @@ def main():
     res["gse271788"] = g
 
     # ---------- 5. known regulators ----------
-    kcoef = pd.read_csv("/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables/aging_prediction_condition_comparison_regulator_coefficients.csv")
+    kcoef = pd.read_csv(pb_paths.ZHU_SUPPL / "aging_prediction_condition_comparison_regulator_coefficients.csv")
     kr_ = {}
     for cname in CONDS:
         kk = kcoef[kcoef.dataset_key == "CD4T_" + cname].drop_duplicates("regulator")

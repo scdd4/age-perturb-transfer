@@ -8,13 +8,16 @@ Fills  screen_method.json  conditions[c].reliability_cross_cond / reliability_we
 Writes 04_results/tables/screen_method.json (in place), plus screen_reliability.json summary.
 """
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
 
-ROOT = Path("/home/sine/ProB")
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 T = ROOT / "04_results" / "tables"
 AGE6 = ["Zhu_OneK1K", "GSE78840", "GSE275067_disc", "GSE271896_rep", "CIMA_CD4", "SoundLife_frozen"]
 CONDS = ["Rest", "Stim8hr", "Stim48hr"]
@@ -24,7 +27,7 @@ COEF_KEY = {"Rest": "CD4T_Rest", "Stim8hr": "CD4T_Stim8hr", "Stim48hr": "CD4T_St
 def main():
     m = json.loads((T / "screen_method.json").read_text())
     ex = np.load(T / "screen_method_extra.npz", allow_pickle=True)
-    kcoef = pd.read_csv("/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables/aging_prediction_condition_comparison_regulator_coefficients.csv")
+    kcoef = pd.read_csv(pb_paths.ZHU_SUPPL / "aging_prediction_condition_comparison_regulator_coefficients.csv")
     summ = {}
     for cname in CONDS:
         S = ex[f"{cname}_scores"].astype(np.float64)

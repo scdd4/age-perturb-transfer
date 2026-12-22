@@ -62,7 +62,7 @@ def pair_lab(p):
 def table(caption, label, colspec, header, rows, size=r"\small", mid=None, colsep=None, stretch=None):
     """Build a booktabs table. header: list of cells; rows: list of row strings (already formatted)."""
     out = []
-    out.append(r"\begin{table}[!htbp]")
+    out.append(r"\begin{table}[H]")
     out.append(r"\centering")
     out.append(size)
     if stretch:
@@ -487,7 +487,9 @@ def main():
     rows = []
     for nm, sz in zip(mm["module_names"], mm["module_sizes"]):
         rows.append(" & ".join([nm.replace("R8R_", "").replace("_", " "), str(sz)]))
-    chunks.append(table(r"The 10 CD4$^+$ T-cell age modules (R8R replication signature, age-associated UP/DOWN gene sets) with their gene counts.",
+    chunks.append(table(r"The 10 CD4$^+$ T-cell age modules with their gene counts on the 5,116-gene axis. The modules are the frozen "
+                        r"\texttt{CD4\_AGE\_MODULES\_V2} sets of the OpenAge pipeline (built from the SoundLife discovery cohort "
+                        r"GSE275067 and replication cohort GSE271896; see Section S10 and \texttt{docs/module\_provenance.md}).",
                         "tabS29", "lc", ["Module", "Genes"], rows, size=r"\scriptsize"))
 
     # ---------------- Table S32: equal-weight z-consensus (v7) ----------------
@@ -640,6 +642,13 @@ def main():
         v9c = load("screen_v9_closedform.json")
     except FileNotFoundError:
         v9p = v9s = v9c = None
+    v10s = v10l = v10i = None
+    try:
+        v10s = load("screen_v10_sources.json")
+        v10l = load("screen_v10_loco.json")
+        v10i = load("screen_v10_infoloss.json")
+    except FileNotFoundError:
+        pass
     if v9p is not None:
         g = v9p["geometry"]
         order = ["raw", "frame_BtB", "strict_pinv", "qr_basis", "disjoint_maxw", "unique_only",
@@ -671,63 +680,104 @@ def main():
             "tabS40", "lcccccc", ["Operator", "Rest obs.", "Rest pred.", "8 h obs.", "8 h pred.", "48 h obs.", "48 h pred."],
             rows, size=r"\scriptsize", colsep="1.8pt"))
 
-        # S41 source-level inference
+        # S41 source-level inference (v10: four cohorts; cohort-level inference primary)
         rows = []
-        for c in C:
-            for kind in ["raw", "module"]:
-                d = v9s["conditions"][c][kind]
-                rows.append(" & ".join([
-                    c, kind, f(d["mean"]), f(d["within_mean"]), f(d["between_mean"]),
-                    f(d["leave_out_OneK1K/Yazar2022"]), f(d["leave_out_SoundLife"]), f(d["leave_out_CIMA/Yin2026"]),
-                    "[" + f(d["target_bootstrap"]["ci"][0]) + ", " + f(d["target_bootstrap"]["ci"][1]) + "]",
-                    "[" + f(d["source_bootstrap"]["ci"][0]) + ", " + f(d["source_bootstrap"]["ci"][1]) + "]",
-                    "[" + f(d["cohort_bootstrap"]["ci"][0]) + ", " + f(d["cohort_bootstrap"]["ci"][1]) + "]"]))
-        chunks.append(table(
-            r"Source-level inference. The six signatures come from three study cohorts (OneK1K/Yazar 2022: Zhu, GSE78840; SoundLife: "
-            r"GSE275067, GSE271896, SoundLife frozen; CIMA/Yin 2026: CIMA); 4 of the 15 pairs are within-cohort. Leave-one-cohort-out "
-            r"means drop each cohort in turn. Intervals: target bootstrap (1,000 resamples; conditional on the six signatures), source "
-            r"bootstrap (10,000 resamples of the six signatures), cohort bootstrap (10,000 resamples of the three cohorts).",
-            "tabS41", "llcccccccccc", ["Cond.", "Weights", "Mean", "Within", "Between", "Drop OneK1K", "Drop SoundLife", "Drop CIMA",
-                                       "Target CI", "Source CI", "Cohort CI"], rows, size=r"\tiny", colsep="1.4pt"))
+        if v10s is not None:
+            for c in C:
+                for kind in ["raw", "module"]:
+                    d = v10s["conditions"][c][kind]
+                    rows.append(" & ".join([
+                        c, kind, f(d["mean"]), f(d["within_mean"]), f(d["between_mean"]),
+                        f(d["leave_out_OneK1K/Yazar2022"]), f(d["leave_out_GSE78840/Kasela2017"]),
+                        f(d["leave_out_SoundLife"]), f(d["leave_out_CIMA/Yin2026"]),
+                        "[" + f(d["target_bootstrap"]["ci"][0]) + ", " + f(d["target_bootstrap"]["ci"][1]) + "]",
+                        "[" + f(d["cohort_bootstrap"]["ci"][0]) + ", " + f(d["cohort_bootstrap"]["ci"][1]) + "]",
+                        "[" + f(d["signature_resampling_sensitivity"]["ci"][0]) + ", " + f(d["signature_resampling_sensitivity"]["ci"][1]) + "]"]))
+            chunks.append(table(
+                r"Source-level inference with four independent cohorts (OneK1K/Yazar 2022: Zhu; GSE78840/Kasela 2017: GSE78840; "
+                r"SoundLife: GSE275067, GSE271896, SoundLife frozen; CIMA/Yin 2026: CIMA); 3 of the 15 pairs are within-cohort (all "
+                r"SoundLife). Leave-one-cohort-out means drop each cohort in turn. Intervals: target bootstrap (1,000 resamples; "
+                r"conditional on the six signatures); cohort bootstrap (10,000 resamples of the four cohorts; primary source-level "
+                r"interval); signature-resampling sensitivity (10,000 resamples of the six signatures; sensitivity only, not a "
+                r"population interval).",
+                "tabS41", "llcccccccccc", ["Cond.", "Weights", "Mean", "Within", "Between", "Drop OneK1K", "Drop GSE78840",
+                                           "Drop SoundLife", "Drop CIMA", "Target CI", "Cohort CI", "Sig.-res. CI"], rows,
+                size=r"\tiny", colsep="1.1pt"))
+        else:
+            for c in C:
+                for kind in ["raw", "module"]:
+                    d = v9s["conditions"][c][kind]
+                    rows.append(" & ".join([
+                        c, kind, f(d["mean"]), f(d["within_mean"]), f(d["between_mean"]),
+                        f(d["leave_out_OneK1K/Yazar2022"]), f(d["leave_out_SoundLife"]), f(d["leave_out_CIMA/Yin2026"]),
+                        "[" + f(d["target_bootstrap"]["ci"][0]) + ", " + f(d["target_bootstrap"]["ci"][1]) + "]",
+                        "[" + f(d["source_bootstrap"]["ci"][0]) + ", " + f(d["source_bootstrap"]["ci"][1]) + "]",
+                        "[" + f(d["cohort_bootstrap"]["ci"][0]) + ", " + f(d["cohort_bootstrap"]["ci"][1]) + "]"]))
+            chunks.append(table(
+                r"Source-level inference (v9). The six signatures come from three study cohorts; leave-one-cohort-out means drop each "
+                r"cohort in turn. Intervals: target bootstrap, source bootstrap, cohort bootstrap.",
+                "tabS41", "llcccccccccc", ["Cond.", "Weights", "Mean", "Within", "Between", "Drop OneK1K", "Drop SoundLife", "Drop CIMA",
+                                           "Target CI", "Source CI", "Cohort CI"], rows, size=r"\tiny", colsep="1.4pt"))
 
-        # S42 panel source bootstrap
+        # S42 panel signature-resampling sensitivity (v10)
         rows = []
-        for r in v9s["panels_source_bootstrap"]:
-            rows.append(" & ".join([r["panel"],
-                                    f(r["raw"]["mean"]) + " [" + f(r["raw"]["src_ci"][0]) + ", " + f(r["raw"]["src_ci"][1]) + "]",
-                                    f(r["module"]["mean"]) + " [" + f(r["module"]["src_ci"][0]) + ", " + f(r["module"]["src_ci"][1]) + "]"]))
-        chunks.append(table(r"Source-bootstrap 95\% intervals (4,000 resamples of the six signatures) of the cross-source mean Spearman for "
-                            r"all 13 panels, raw and strict module-projected weights. The Freimer row uses the stored pooled $6\times6$ matrix (0.145 / 0.512); "
-                            r"main-text Table 2 reports the cross-donor cross-source statistic for that panel (0.138 / 0.314).",
-                            "tabS42", "lcc", ["Panel", "Raw mean [source CI]", "Module mean [source CI]"], rows, size=r"\scriptsize"))
+        if v10s is not None:
+            for r in v10s["panels_signature_resampling"]:
+                rows.append(" & ".join([r["panel"], r["study"],
+                                        f(r["raw"]["mean"]) + " [" + f(r["raw"]["sig_resample_ci"][0]) + ", " + f(r["raw"]["sig_resample_ci"][1]) + "]",
+                                        f(r["module"]["mean"]) + " [" + f(r["module"]["sig_resample_ci"][0]) + ", " + f(r["module"]["sig_resample_ci"][1]) + "]"]))
+            chunks.append(table(r"Signature-resampling sensitivity intervals (4,000 resamples of the six signatures) of the cross-source mean "
+                                r"Spearman for all 13 panels, grouped by study, raw and strict module-projected weights. This is a sensitivity "
+                                r"analysis, not a cohort- or study-level interval: the raw interval excludes zero on 2 of 13 panels (GSE278572 "
+                                r"resting and stimulated Treg), the module interval on 13 of 13. The Freimer row uses the stored pooled "
+                                r"$6\times6$ matrix (0.145 / 0.512); main-text Table 2 reports the cross-donor cross-source statistic for that "
+                                r"panel (0.138 / 0.314).",
+                                "tabS42", "llcc", ["Panel", "Study", "Raw mean [sig.-res. CI]", "Module mean [sig.-res. CI]"], rows,
+                                size=r"\scriptsize", colsep="1.2pt"))
+        else:
+            for r in v9s["panels_source_bootstrap"]:
+                rows.append(" & ".join([r["panel"],
+                                        f(r["raw"]["mean"]) + " [" + f(r["raw"]["src_ci"][0]) + ", " + f(r["raw"]["src_ci"][1]) + "]",
+                                        f(r["module"]["mean"]) + " [" + f(r["module"]["src_ci"][0]) + ", " + f(r["module"]["src_ci"][1]) + "]"]))
+            chunks.append(table(r"Source-bootstrap 95\% intervals (v9; 4,000 resamples of the six signatures) of the cross-source mean Spearman for "
+                                r"all 13 panels, raw and strict module-projected weights.",
+                                "tabS42", "lcc", ["Panel", "Raw mean [source CI]", "Module mean [source CI]"], rows, size=r"\scriptsize"))
 
-        # S43 closed-form diagnostics
+        # S43 closed-form diagnostics (transposed: metrics as rows, condition x weights as columns)
+        def _cf(d):
+            sd = d["score_distribution"]; cc = d["copula_check_observed_pearson"]; ins = d["in_sample_closed_form"]
+            ho = d["heldout_targets"]
+            def pr(x):
+                return f"{f(x['pair_r'])} / {f(x['rmse'])}"
+            return {
+                "skew": f"{min(sd['skew']):+.2f} to {max(sd['skew']):+.2f}",
+                "kurt": f"{min(sd['excess_kurtosis']):.2f} to {max(sd['excess_kurtosis']):.2f}",
+                "cc_r": f(cc["pair_r"]), "cc_rmse": f(cc["rmse"]), "cc_max": f(cc["max_abs_diff"]),
+                "ins_r": f(ins["pair_r"]), "ins_rmse": f(ins["rmse"]),
+                "ho_cf": pr(ho["closed_form"]), "ho_pc": pr(ho["direct_pearson_copula"]),
+                "ho_p": pr(ho["direct_pearson"]), "ho_lr": pr(ho["empirical_linear_rC"]),
+                "ho_lc": pr(ho["empirical_linear_copula"]),
+            }
+        cf_vals = {(c, kind): _cf(v9c["conditions"][c][kind]) for c in C for kind in ["raw", "module"]}
         rows = []
-        for c in C:
-            for kind in ["raw", "module"]:
-                d = v9c["conditions"][c][kind]
-                sd = d["score_distribution"]; cc = d["copula_check_observed_pearson"]; ins = d["in_sample_closed_form"]
-                ho = d["heldout_targets"]
-                rows.append(" & ".join([
-                    c, kind,
-                    f"{min(sd['skew']):+.2f} to {max(sd['skew']):+.2f}", f"{min(sd['excess_kurtosis']):.2f} to {max(sd['excess_kurtosis']):.2f}",
-                    f(cc["pair_r"]), f(cc["rmse"]), f(cc["max_abs_diff"]),
-                    f(ins["pair_r"]), f(ins["rmse"]),
-                    f"{f(ho['closed_form']['pair_r'])} / {f(ho['closed_form']['rmse'])}",
-                    f"{f(ho['direct_pearson_copula']['pair_r'])} / {f(ho['direct_pearson_copula']['rmse'])}",
-                    f"{f(ho['direct_pearson']['pair_r'])} / {f(ho['direct_pearson']['rmse'])}",
-                    f"{f(ho['empirical_linear_rC']['pair_r'])} / {f(ho['empirical_linear_rC']['rmse'])}",
-                    f"{f(ho['empirical_linear_copula']['pair_r'])} / {f(ho['empirical_linear_copula']['rmse'])}"]))
+        for key, lab in [("skew", "Score skewness (range)"), ("kurt", "Excess kurtosis (range)"),
+                         ("cc_r", r"Copula check: pair $r$"), ("cc_rmse", "Copula check: RMSE"),
+                         ("cc_max", r"Copula check: max $|\Delta|$"),
+                         ("ins_r", r"In-sample closed form: $r$"), ("ins_rmse", "In-sample closed form: RMSE"),
+                         ("ho_cf", r"Held-out closed form ($r$ / RMSE)"),
+                         ("ho_pc", r"Held-out Pearson+copula ($r$ / RMSE)"),
+                         ("ho_p", r"Held-out Pearson ($r$ / RMSE)"),
+                         ("ho_lr", r"Held-out linear $r_C$ ($r$ / RMSE)"),
+                         ("ho_lc", r"Held-out linear copula ($r$ / RMSE)")]:
+            rows.append(" & ".join([lab] + [cf_vals[(c, kind)][key] for c in C for kind in ["raw", "module"]]))
         chunks.append(table(r"Closed-form prediction diagnostics. Skewness and excess kurtosis ranges over the six score vectors; copula "
                             r"check: observed Spearman vs $(6/\pi)\arcsin(\hat\rho_{\mathrm{Pearson}}/2)$ using the observed Pearson correlation "
                             r"of the scores (pair $r$, RMSE, max $|\Delta|$); in-sample closed form from $C$; held-out targets: 5-fold "
                             r"cross-validation $\times$ 5 repeats, $C$ estimated on training targets, pair $r$ / RMSE on held-out pairs for the "
                             r"closed form, direct Pearson on held-out scores mapped through the copula, direct Pearson without mapping, and "
                             r"linear calibrations of $r_C$ and of the copula prediction fitted on training targets.",
-                            "tabS43", "llcccccccccccc", ["Cond.", "Weights", "Skew", "Ex. kurt.", "Copula $r$", "Copula RMSE", "Copula max $|\\Delta|$",
-                                                         "In-sample $r$", "In-sample RMSE", "Held-out closed form", "Held-out Pearson+copula",
-                                                         "Held-out Pearson", "Held-out lin. $r_C$", "Held-out lin. copula"],
-                            rows, size=r"\tiny", colsep="1.0pt"))
+                            "tabS43", "lcccccc", ["Quantity", "Rest raw", "Rest module", "8 h raw", "8 h module", "48 h raw", "48 h module"],
+                            rows, size=r"\scriptsize", colsep="1.2pt"))
 
         # S44 cross-condition transfer
         rows = []
@@ -739,6 +789,202 @@ def main():
                             r"cross-source Spearman matrix of another condition through the closed form (same weights).",
                             "tabS44", "lllcccc", ["Weights", "Training cond.", "Target cond.", "Pair $r$", "RMSE", "Predicted mean", "Observed mean"],
                             rows, size=r"\scriptsize"))
+
+    # ================= v10 tables (S45--S51) =================
+    if v10s is not None and v10l is not None and v10i is not None:
+        # S45 independent modules for the leave-one-cohort-out construction
+        mods = v10l["modules"]
+        bases = v10l["bases"]
+        rows = []
+        m1, m2, m3, m4 = mods["OneK1K/Yazar2022"], mods["GSE78840/Kasela2017"], mods["CIMA/Yin2026"], mods["SoundLife"]
+        rows.append(" & ".join([
+            "OneK1K/Yazar 2022",
+            r"Zhu DE supplementary table, contrast \texttt{age\_bin} (Yaza2022 Discovery), column \texttt{zscore}",
+            f"{m1['n_pos']:,} / {m1['n_neg']:,}",
+            f"{m1['n_sig_on_axis']:,} (adj. $p<0.05$; {m1['sig_up']} UP / {m1['sig_down']} DOWN)",
+            r"top 200 per direction by $|z|$",
+            f"{bases['OneK1K/Yazar2022']['n_modules']} / {bases['OneK1K/Yazar2022']['rank']}"]))
+        rows.append(" & ".join([
+            "GSE78840/Kasela 2017",
+            r"\texttt{arrays.npz} entry \texttt{Z2}: signed $t$ (df = " + str(m2["df"]) + r"), age adjusted for gender, array and section",
+            f"{m2['n_pos']:,} / {m2['n_neg']:,}",
+            f"{m2['n_p05']} nominal $p<0.05$ ({m2['sig_up']} UP / {m2['sig_down']} DOWN); min BH $q$ = " + f"{m2['min_q']:.2f}",
+            r"top 200 per direction by $|t|$",
+            f"{bases['GSE78840/Kasela2017']['n_modules']} / {bases['GSE78840/Kasela2017']['rank']}"]))
+        rows.append(" & ".join([
+            "CIMA/Yin 2026",
+            r"CIMA CD4 pseudobulk, column \texttt{V2B\_beta\_std}",
+            f"{m3['n_pos']:,} / {m3['n_neg']:,}",
+            f"{m3['n_sig_on_axis']:,} (V2B perm. $q<0.05$; {m3['sig_up']} UP / {m3['sig_down']} DOWN)",
+            r"top 200 per direction by $|\beta|$",
+            f"{bases['CIMA/Yin2026']['n_modules']} / {bases['CIMA/Yin2026']['rank']}"]))
+        rows.append(" & ".join([
+            "SoundLife",
+            r"frozen \texttt{CD4\_AGE\_MODULES\_V2} (GSE275067 discovery / GSE271896 replication)",
+            "--", "--", "frozen V2 modules",
+            f"{bases['SoundLife']['n_modules']} / {bases['SoundLife']['rank']}"]))
+        chunks.append(table(
+            r"Independent modules used for the leave-one-cohort-out (LOCO) construction. For the three cohorts without frozen "
+            r"modules the effect on the 5,116-gene axis is taken from the cohort's own age analysis and the top 200 genes per "
+            r"direction by absolute effect are kept (fixed rule, no tuning on the held-out cohort). Pos./neg.: genes with a "
+            r"positive/negative age effect on the axis. Modules / rank: number of modules and rank of the resulting basis "
+            r"(each non-SoundLife cohort contributes two modules, UP and DOWN).",
+            "tabS45", r"p{0.14\linewidth}p{0.26\linewidth}p{0.09\linewidth}p{0.18\linewidth}p{0.12\linewidth}p{0.08\linewidth}",
+            ["Cohort", "Effect source and column", "Pos. / neg.", "Significant on axis", "Selection rule", "Modules / rank"],
+            rows, size=r"\scriptsize", colsep="1.6pt"))
+
+        # S46 LOCO rounds: agreement and anchor by operator
+        round_order = [("OneK1K/Yazar2022", "Leave out OneK1K"), ("GSE78840/Kasela2017", "Leave out GSE78840"),
+                       ("SoundLife", "Leave out SoundLife"), ("CIMA/Yin2026", "Leave out CIMA")]
+        var_order = ["raw", "current_V2", "loco", "test_only", "all_cohorts", "random_subspace", "random_modules"]
+        var_lab = {"raw": "Raw weights", "current_V2": "Frozen V2 ($P$)", "loco": "LOCO basis ($P$)",
+                   "test_only": "Test-cohort only ($P$)", "all_cohorts": "All cohorts ($P$)",
+                   "random_subspace": "Random subspace", "random_modules": "Random modules"}
+        rows = []
+        for coh, lab in round_order:
+            R = v10l["rounds"][coh]
+            for v in var_order:
+                r = [lab, var_lab[v]]
+                for c in C:
+                    x = R["conditions"][c]["variants"][v]
+                    r.append(f"{f(x['mean'])} ({f(x['sd'])})" if "sd" in x else f(x["mean"]))
+                for c in C:
+                    x = R["conditions"][c]["variants"][v]
+                    r.append(f(x["anchor"]) if "anchor" in x else "--")
+                rows.append(" & ".join(r))
+        chunks.append(table(
+            r"Leave-one-cohort-out module construction on the Zhu 2026 screen: mean cross-source Spearman and regulator-anchor "
+            r"correlation by held-out cohort and weight operator. LOCO basis: modules from the other three cohorts (14 modules "
+            r"when a non-SoundLife cohort is held out, 6 modules from OneK1K, GSE78840 and CIMA when SoundLife is held out), "
+            r"frozen before evaluation. Test-cohort modules only: basis built from the held-out cohort alone (in-cohort "
+            r"circularity reference). Random subspace: 20 draws of a matched-dimensional random subspace; random modules: 50 "
+            r"draws of matched-size random modules (mean (SD)). Against the random-subspace null the LOCO mean gives $p=0.048$ "
+            r"in the GSE78840, SoundLife and CIMA rounds and $p=0.095$--0.143 in the OneK1K round; against the random-module "
+            r"null $p=0.020$ in every round.",
+            "tabS46", "llcccccc", ["Held-out cohort", "Operator", "Rest", "8 h", "48 h", "Anchor Rest", "Anchor 8 h", "Anchor 48 h"],
+            rows, size=r"\scriptsize", colsep="1.2pt"))
+
+        # S47 test-involved vs test-free pairs, and significance-filtered sensitivity
+        rows = []
+        for coh, lab in round_order:
+            R = v10l["rounds"][coh]
+            for c in C:
+                x = R["conditions"][c]["variants"]["loco"]
+                rows.append(" & ".join([lab, "LOCO basis", c, f(x["mean"]), f(x["test_involved"]), f(x["test_free"]),
+                                        str(R["n_test_involved"]), str(R["n_test_free"])]))
+        for coh, lab in [("OneK1K/Yazar2022", "Leave out OneK1K"), ("GSE78840/Kasela2017", "Leave out GSE78840"),
+                         ("CIMA/Yin2026", "Leave out CIMA")]:
+            S = v10l["sensitivity_significance_filtered"][coh]
+            for c in C:
+                x = S[c]
+                rows.append(" & ".join([lab, "LOCO, sig.-filtered", c, f(x["mean"]), "--", "--", str(x["n_modules"]), "--"]))
+        chunks.append(table(
+            r"Leave-one-cohort-out: mean agreement over pairs involving a signature from the held-out cohort (test-involved) "
+            r"and over pairs that do not involve it (test-free), for the LOCO basis in each round. Last rows: sensitivity in "
+            r"which the non-SoundLife modules use only genes significant in the cohort's own age analysis (OneK1K adj.\ $p<0.05$; "
+            r"GSE78840 nominal $p<0.05$; CIMA V2B perm.\ $q<0.05$) instead of the top-200 rule; the frozen V2 modules are unchanged.",
+            "tabS47", "lllccccc", ["Held-out cohort", "Basis", "Cond.", "Mean", "Test-involved", "Test-free", "Pairs involved",
+                                   "Pairs free"], rows, size=r"\scriptsize", colsep="1.6pt"))
+
+        # S48 non-SoundLife triple
+        rows = []
+        ns_lab = [("raw", "Raw weights"), ("V2", "Frozen V2 ($P$)"), ("indep3", "Independent modules ($P$)"),
+                  ("random_subspace", "Random subspace"), ("random_modules", "Random modules")]
+        for k, lab in ns_lab:
+            r = [lab]
+            for c in C:
+                x = v10l["non_soundlife"]["conditions"][c]["variants"][k]
+                r.append(f"{f(x['mean3'])} ({f(x['sd'])})" if "sd" in x else f(x["mean3"]))
+            for c in C:
+                x = v10l["non_soundlife"]["conditions"][c]["variants"][k]
+                r.append(f(x["mean6"]) if "mean6" in x else "--")
+            for c in C:
+                x = v10l["non_soundlife"]["conditions"][c]["variants"][k]
+                r.append(f(x["anchor"]) if "anchor" in x else "--")
+            rows.append(" & ".join(r))
+        chunks.append(table(
+            r"The three signatures that did not contribute to the frozen V2 modules (Zhu, GSE78840, CIMA; three pairs). "
+            r"Mean3: mean over the three pairs among these signatures; mean6: mean over all 15 pairs; anchor: Spearman of the "
+            r"$z$-consensus with the Zhu 2026 regulator coefficients. Independent modules: the six modules built from these three "
+            r"cohorts (Table S45). Random subspace: 20 draws (mean (SD)); random modules: 50 draws (mean (SD)); against the frozen "
+            r"V2 mean the random subspace gives $p=0.238$ in all three conditions and the random modules $p=0.882$ / 0.902 / 0.863. "
+            r"The random-module control is not informative for this triple: sparse random $6\times200$ indicator projections are "
+            r"dominated by the leading response direction and give $\approx0.80$; the random subspace is the appropriate "
+            r"generic-compression control here.",
+            "tabS48", "lccccccccc", ["Weights", "Rest mean3", "8 h mean3", "48 h mean3", "Rest mean6", "8 h mean6", "48 h mean6",
+                                      "Rest anchor", "8 h anchor", "48 h anchor"], rows, size=r"\tiny", colsep="1.0pt"))
+
+        # S49 information loss: weight geometry, effective sources, anchors
+        Wr, Wm = v10i["weights"]["raw"], v10i["weights"]["module"]
+        rows = []
+        rows.append(" & ".join(["Weight erank (PR)"] + [f(Wr["w_erank_pr"]), f(Wm["w_erank_pr"])] * 3))
+        rows.append(" & ".join(["Weight erank (entropy)"] + [f(Wr["w_erank_ent"]), f(Wm["w_erank_ent"])] * 3))
+        rows.append(" & ".join(["Mean pairwise weight cosine"] + [f(Wr["w_cos_mean"]), f(Wm["w_cos_mean"])] * 3))
+        rows.append(" & ".join(["Mean pairwise weight angle (deg)"] + [f(Wr["w_angle_deg"], 1), f(Wm["w_angle_deg"], 1)] * 3))
+        rows.append(" & ".join(["Retained weight energy $\\|Pw\\|^2/\\|w\\|^2$"] + ["1.000", f"{f(min(v10i['meta']['retained_energy']))}--{f(max(v10i['meta']['retained_energy']))}"] * 3))
+        rows.append(" & ".join(["Rotation angle $w\\to Pw$ (deg)"] + ["0", f"{f(min(v10i['meta']['rotation_angle_deg']), 1)}--{f(max(v10i['meta']['rotation_angle_deg']), 1)}"] * 3))
+        mid = [len(rows)]
+        rows.append(" & ".join(["Mean cross-source Spearman"] + [f(v10i["conditions"][c][k]["mean_spearman"]) for c in C for k in ["raw", "module"]]))
+        rows.append(" & ".join(["Effective sources (Spearman, PR)"] + [f(v10i["conditions"][c][k]["neff_spearman_pr"]) for c in C for k in ["raw", "module"]]))
+        rows.append(" & ".join(["Effective sources (Pearson, PR)"] + [f(v10i["conditions"][c][k]["neff_pearson_pr"]) for c in C for k in ["raw", "module"]]))
+        rows.append(" & ".join(["Score effective rank (PR)"] + [f(v10i["conditions"][c][k]["score_erank_pr"]) for c in C for k in ["raw", "module"]]))
+        rows.append(" & ".join(["Regulator anchor $\\rho$"] + [f(v10i["conditions"][c][k]["anchor_reg"]) for c in C for k in ["raw", "module"]]))
+        rows.append(" & ".join(["Regulator top-50 overlap"] + [str(v10i["conditions"][c][k]["anchor_reg_top50_overlap"]) for c in C for k in ["raw", "module"]]))
+        rows.append(" & ".join(["GSE179609 anchor (mean)"] + [f(v10i["conditions"][c][k]["anchor_gse179609"]) for c in C for k in ["raw", "module"]]))
+        for s, slab in [("CD4_BulkNaive", "GSE179609 naive"), ("CD4_BulkNonNaive", "GSE179609 non-naive"), ("CD4_Treg", "GSE179609 Treg")]:
+            rows.append(" & ".join([slab] + [pf(v10i["conditions"][c][k]["anchor_gse179609_subsets"][s]) for c in C for k in ["raw", "module"]]))
+        chunks.append(table(
+            r"Information loss of the orthogonal module projection $P=B^\top(BB^\top)^+B$. Upper block: geometry of the six "
+            r"weight vectors before (raw) and after projection (module); effective rank = participation ratio and entropy of "
+            r"the singular values of the row-normalised weight matrix; angle = mean pairwise angle between weight vectors; "
+            r"retained energy = $\|Pw_i\|^2/\|w_i\|^2$; rotation angle = angle between $w_i$ and $Pw_i$ (ranges over the six "
+            r"signatures). Lower block per condition: mean cross-source Spearman; effective number of sources = inverse "
+            r"Herfindahl $1/\sum_m p_m^2$ of the eigenvalues of the $6\times6$ score correlation matrix (Spearman and Pearson, "
+            r"participation-ratio version); score effective rank; Spearman of the $z$-consensus with the Zhu 2026 regulator "
+            r"coefficients and top-50 overlap; Spearman with the GSE179609 adjusted age coefficients (mean of the three subsets "
+            r"and each subset).",
+            "tabS49", "lcccccc", ["Quantity", "Rest raw", "Rest module", "8 h raw", "8 h module", "48 h raw", "48 h module"],
+            rows, size=r"\scriptsize", colsep="1.3pt", mid=mid))
+
+        # S50 projection-strength continuum
+        rows = []
+        for a in v10i["conditions"]["Rest"]["continuum"]:
+            al = a["alpha"]
+            b = v10i["conditions"]["Stim8hr"]["continuum"][v10i["meta"]["alphas"].index(al)]
+            d = v10i["conditions"]["Stim48hr"]["continuum"][v10i["meta"]["alphas"].index(al)]
+            rows.append(" & ".join([f(al, 1), f(a["mean_spearman"]), f(a["pred_mean"]), f(a["neff_spearman_pr"]),
+                                    f(a["w_erank_pr"]), f(a["w_angle_deg"], 1), f(a["anchor_reg"]), pf(a["anchor_gse179609"]),
+                                    f(b["mean_spearman"]), f(b["neff_spearman_pr"]), f(b["anchor_reg"]),
+                                    f(d["mean_spearman"]), f(d["neff_spearman_pr"]), f(d["anchor_reg"])]))
+        chunks.append(table(
+            r"Projection-strength continuum: weights $(1-\alpha)w_i+\alpha Pw_i$ for $\alpha=0,0.1,\ldots,1$ on the Zhu 2026 "
+            r"screen. Rest: mean cross-source Spearman, closed-form predicted mean, effective number of sources (Spearman PR), "
+            r"weight effective rank (PR), mean pairwise weight angle, regulator anchor and GSE179609 anchor. 8 h and 48 h: "
+            r"mean Spearman, effective number of sources and regulator anchor. Agreement rises monotonically with $\alpha$ "
+            r"while the effective number of sources and the weight effective rank fall and the regulator anchor changes by at "
+            r"most 0.047; the GSE179609 anchor remains null throughout.",
+            "tabS50", "lccccccccccccc", [r"$\alpha$", "Rest mean", "Rest pred.", r"Rest $N_{\mathrm{eff}}$", "Rest w. erank",
+                                          r"Rest angle", "Rest anchor", "Rest a609", "8 h mean", r"8 h $N_{\mathrm{eff}}$",
+                                          "8 h anchor", "48 h mean", r"48 h $N_{\mathrm{eff}}$", "48 h anchor"], rows,
+            size=r"\tiny", colsep="1.0pt"))
+
+        # S51 study-level cross-platform summary
+        st = v10s["studies"]
+        rows = []
+        for r in st["rows"]:
+            rows.append(" & ".join([r["study"], str(r["n_panels"]), f(r["raw_mean"]), f(r["module_mean"]),
+                                    f"{r['raw_excl_zero']} / {r['n_panels']}", f"{r['module_excl_zero']} / {r['n_panels']}"]))
+        sb = st["study_bootstrap"]
+        rows.append(" & ".join(["Study bootstrap 95\\% CI, raw", "--", "[" + f(sb["raw"]["ci"][0]) + ", " + f(sb["raw"]["ci"][1]) + "]", "--", "--", "--"]))
+        rows.append(" & ".join(["Study bootstrap 95\\% CI, module", "--", "--", "[" + f(sb["module"]["ci"][0]) + ", " + f(sb["module"]["ci"][1]) + "]", "--", "--"]))
+        chunks.append(table(
+            r"Study-level summary of the 13 panels. The 13 panels come from six studies (not 13 independent cohorts or "
+            r"laboratories); each study's mean gives every panel equal weight within the study. Raw / module: mean over the "
+            r"study's panels of the cross-source mean Spearman. Last two columns: number of the study's panels whose "
+            r"signature-resampling sensitivity interval (Table S42) excludes zero, for raw and module-projected weights. Study "
+            r"bootstrap: 10,000 resamples of the six study means.",
+            "tabS51", "lccccc", ["Study", "Panels", "Raw mean", "Module mean", "Raw excl.\\ 0", "Module excl.\\ 0"],
+            rows, size=r"\scriptsize", colsep="2.2pt"))
 
     OUT.write_text("\n".join(chunks), encoding="utf-8")
     print("wrote", OUT, len(chunks), "blocks")

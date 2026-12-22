@@ -23,6 +23,8 @@ from matplotlib.colors import LinearSegmentedColormap
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 TAB = ROOT / "04_results" / "tables"
 FIG = ROOT / "04_results" / "figures"
 
@@ -53,9 +55,9 @@ def main():
 
     # rebuild the other six signature vectors exactly as in 30_extensions.py
     sig = {"Zhu_OneK1K": Z1, "GSE78840": Z2}
-    AGE = Path("/home/sine/oa35/07_results/R8_01R/05_AGE")
-    FROZEN = Path("/home/sine/oa34/out/OPENAGE_FROZEN_AGE_GENE_SET.csv")
-    RAW = Path("/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables")
+    AGE = pb_paths.AGE
+    FROZEN = pb_paths.FROZEN_CSV
+    RAW = pb_paths.ZHU_SUPPL
     sym = [str(x) for x in z["sym2"]]
     d = pd.read_parquet(AGE / "CD4_AGE_EFFECTS.parquet")
     t = d[(d.group == "CD4_T_all") & (d.model == "age10+sex+cmv+batch")].drop_duplicates("gene")

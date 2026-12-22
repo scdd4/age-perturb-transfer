@@ -25,6 +25,8 @@ from matplotlib.colors import LinearSegmentedColormap
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 TAB = ROOT / "04_results" / "tables"
 FIG = ROOT / "04_results" / "figures"
 
@@ -55,8 +57,8 @@ def build_sigs(z):
     sym = [str(x) for x in z["sym2"]]
     Z1, Z2 = z["Z1"].astype(float), z["Z2"].astype(float)
     sig = {"Zhu_OneK1K": Z1, "GSE78840": Z2}
-    AGE = Path("/home/sine/oa35/07_results/R8_01R/05_AGE")
-    FROZEN = Path("/home/sine/oa34/out/OPENAGE_FROZEN_AGE_GENE_SET.csv")
+    AGE = pb_paths.AGE
+    FROZEN = pb_paths.FROZEN_CSV
     d = pd.read_parquet(AGE / "CD4_AGE_EFFECTS.parquet")
     t = d[(d.group == "CD4_T_all") & (d.model == "age10+sex+cmv+batch")].drop_duplicates("gene")
     sig["GSE275067_disc"] = t.set_index("gene")["beta_per_decade"].reindex(sym).fillna(0).to_numpy(float)

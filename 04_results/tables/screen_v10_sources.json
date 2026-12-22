@@ -1,0 +1,1355 @@
+{
+ "meta": {
+  "age6": [
+   "Zhu_OneK1K",
+   "GSE78840",
+   "GSE275067_disc",
+   "GSE271896_rep",
+   "CIMA_CD4",
+   "SoundLife_frozen"
+  ],
+  "cohort": [
+   "OneK1K/Yazar2022",
+   "GSE78840/Kasela2017",
+   "SoundLife",
+   "SoundLife",
+   "CIMA/Yin2026",
+   "SoundLife"
+  ],
+  "cohorts": [
+   "OneK1K/Yazar2022",
+   "GSE78840/Kasela2017",
+   "SoundLife",
+   "CIMA/Yin2026"
+  ],
+  "n_pairs": 15,
+  "n_within_pairs": 3,
+  "n_between_pairs": 12,
+  "within_pairs": [
+   "GSE275067_disc|GSE271896_rep",
+   "GSE275067_disc|SoundLife_frozen",
+   "GSE271896_rep|SoundLife_frozen"
+  ],
+  "note": "v10 source-level inference: four independent cohorts (OneK1K/Yazar 2022, GSE78840/Kasela 2017, SoundLife, CIMA/Yin 2026); cohort-level analysis is primary; signature resampling is a sensitivity analysis, not a population interval"
+ },
+ "conditions": {
+  "Rest": {
+   "n_targets": 11287,
+   "raw": {
+    "mean": 0.1514,
+    "pair_min": -0.526,
+    "pair_max": 0.795,
+    "within_mean": 0.6947,
+    "between_mean": 0.0155,
+    "within_minus_between": 0.6791,
+    "cohort_centroid_mat": [
+     [
+      1.0,
+      0.207,
+      -0.524,
+      0.297
+     ],
+     [
+      0.207,
+      1.0,
+      0.278,
+      -0.109
+     ],
+     [
+      -0.524,
+      0.278,
+      1.0,
+      0.036
+     ],
+     [
+      0.297,
+      -0.109,
+      0.036,
+      1.0
+     ]
+    ],
+    "cohort_centroid_offdiag": [
+     0.207,
+     -0.524,
+     0.297,
+     0.278,
+     -0.109,
+     0.036
+    ],
+    "pairs": {
+     "Zhu_OneK1K|GSE78840": 0.1778,
+     "Zhu_OneK1K|GSE275067_disc": -0.2825,
+     "Zhu_OneK1K|GSE271896_rep": -0.526,
+     "Zhu_OneK1K|CIMA_CD4": 0.2912,
+     "Zhu_OneK1K|SoundLife_frozen": -0.3473,
+     "GSE78840|GSE275067_disc": 0.4088,
+     "GSE78840|GSE271896_rep": 0.2521,
+     "GSE78840|CIMA_CD4": -0.095,
+     "GSE78840|SoundLife_frozen": 0.173,
+     "GSE275067_disc|GSE271896_rep": 0.795,
+     "GSE275067_disc|CIMA_CD4": -0.0072,
+     "GSE275067_disc|SoundLife_frozen": 0.6099,
+     "GSE271896_rep|CIMA_CD4": -0.1023,
+     "GSE271896_rep|SoundLife_frozen": 0.679,
+     "CIMA_CD4|SoundLife_frozen": 0.244
+    },
+    "mat": [
+     [
+      1.0,
+      0.178,
+      -0.283,
+      -0.526,
+      0.291,
+      -0.347
+     ],
+     [
+      0.178,
+      1.0,
+      0.409,
+      0.252,
+      -0.095,
+      0.173
+     ],
+     [
+      -0.283,
+      0.409,
+      1.0,
+      0.795,
+      -0.007,
+      0.61
+     ],
+     [
+      -0.526,
+      0.252,
+      0.795,
+      1.0,
+      -0.102,
+      0.679
+     ],
+     [
+      0.291,
+      -0.095,
+      -0.007,
+      -0.102,
+      1.0,
+      0.244
+     ],
+     [
+      -0.347,
+      0.173,
+      0.61,
+      0.679,
+      0.244,
+      1.0
+     ]
+    ],
+    "leave_out_OneK1K/Yazar2022": 0.2957,
+    "leave_out_GSE78840/Kasela2017": 0.1354,
+    "leave_out_SoundLife": 0.1247,
+    "leave_out_CIMA/Yin2026": 0.194,
+    "cohort_bootstrap": {
+     "label": "cohort-level resampling (primary)",
+     "n": 9876,
+     "sd": 0.1495,
+     "ci": [
+      -0.095,
+      0.5322
+     ],
+     "ci_width": 0.6272
+    },
+    "signature_resampling_sensitivity": {
+     "label": "signature resampling (sensitivity only)",
+     "n": 9999,
+     "sd": 0.1623,
+     "ci": [
+      -0.1153,
+      0.5455
+     ],
+     "ci_width": 0.6607
+    },
+    "target_bootstrap": {
+     "label": "target resampling (conditional on the six signatures)",
+     "n": 1000,
+     "sd": 0.0034,
+     "ci": [
+      0.1448,
+      0.1579
+     ],
+     "ci_width": 0.0131
+    },
+    "signature_target_resampling_sensitivity": {
+     "label": "signature + target resampling (sensitivity only)",
+     "n": 300,
+     "sd": 0.1642,
+     "ci": [
+      -0.1368,
+      0.5093
+     ],
+     "ci_width": 0.6461
+    }
+   },
+   "module": {
+    "mean": 0.6471,
+    "pair_min": 0.3218,
+    "pair_max": 0.9914,
+    "within_mean": 0.9116,
+    "between_mean": 0.581,
+    "within_minus_between": 0.3306,
+    "cohort_centroid_mat": [
+     [
+      1.0,
+      0.419,
+      0.357,
+      0.624
+     ],
+     [
+      0.419,
+      1.0,
+      0.952,
+      0.368
+     ],
+     [
+      0.357,
+      0.952,
+      1.0,
+      0.536
+     ],
+     [
+      0.624,
+      0.368,
+      0.536,
+      1.0
+     ]
+    ],
+    "cohort_centroid_offdiag": [
+     0.419,
+     0.357,
+     0.624,
+     0.952,
+     0.368,
+     0.536
+    ],
+    "pairs": {
+     "Zhu_OneK1K|GSE78840": 0.4498,
+     "Zhu_OneK1K|GSE275067_disc": 0.4291,
+     "Zhu_OneK1K|GSE271896_rep": 0.3218,
+     "Zhu_OneK1K|CIMA_CD4": 0.6142,
+     "Zhu_OneK1K|SoundLife_frozen": 0.402,
+     "GSE78840|GSE275067_disc": 0.9914,
+     "GSE78840|GSE271896_rep": 0.9536,
+     "GSE78840|CIMA_CD4": 0.3927,
+     "GSE78840|SoundLife_frozen": 0.821,
+     "GSE275067_disc|GSE271896_rep": 0.979,
+     "GSE275067_disc|CIMA_CD4": 0.4182,
+     "GSE275067_disc|SoundLife_frozen": 0.8537,
+     "GSE271896_rep|CIMA_CD4": 0.4427,
+     "GSE271896_rep|SoundLife_frozen": 0.9022,
+     "CIMA_CD4|SoundLife_frozen": 0.7356
+    },
+    "mat": [
+     [
+      1.0,
+      0.45,
+      0.429,
+      0.322,
+      0.614,
+      0.402
+     ],
+     [
+      0.45,
+      1.0,
+      0.991,
+      0.954,
+      0.393,
+      0.821
+     ],
+     [
+      0.429,
+      0.991,
+      1.0,
+      0.979,
+      0.418,
+      0.854
+     ],
+     [
+      0.322,
+      0.954,
+      0.979,
+      1.0,
+      0.443,
+      0.902
+     ],
+     [
+      0.614,
+      0.393,
+      0.418,
+      0.443,
+      1.0,
+      0.736
+     ],
+     [
+      0.402,
+      0.821,
+      0.854,
+      0.902,
+      0.736,
+      1.0
+     ]
+    ],
+    "leave_out_OneK1K/Yazar2022": 0.749,
+    "leave_out_GSE78840/Kasela2017": 0.6099,
+    "leave_out_SoundLife": 0.4856,
+    "leave_out_CIMA/Yin2026": 0.7104,
+    "cohort_bootstrap": {
+     "label": "cohort-level resampling (primary)",
+     "n": 9903,
+     "sd": 0.1357,
+     "ci": [
+      0.3927,
+      0.9168
+     ],
+     "ci_width": 0.5241
+    },
+    "signature_resampling_sensitivity": {
+     "label": "signature resampling (sensitivity only)",
+     "n": 9995,
+     "sd": 0.1204,
+     "ci": [
+      0.4598,
+      0.9309
+     ],
+     "ci_width": 0.4711
+    },
+    "target_bootstrap": {
+     "label": "target resampling (conditional on the six signatures)",
+     "n": 1000,
+     "sd": 0.0042,
+     "ci": [
+      0.6387,
+      0.6554
+     ],
+     "ci_width": 0.0166
+    },
+    "signature_target_resampling_sensitivity": {
+     "label": "signature + target resampling (sensitivity only)",
+     "n": 300,
+     "sd": 0.1208,
+     "ci": [
+      0.4733,
+      0.9304
+     ],
+     "ci_width": 0.4571
+    }
+   }
+  },
+  "Stim8hr": {
+   "n_targets": 11415,
+   "raw": {
+    "mean": 0.1335,
+    "pair_min": -0.5488,
+    "pair_max": 0.7268,
+    "within_mean": 0.6224,
+    "between_mean": 0.0113,
+    "within_minus_between": 0.6111,
+    "cohort_centroid_mat": [
+     [
+      1.0,
+      0.337,
+      -0.431,
+      0.776
+     ],
+     [
+      0.337,
+      1.0,
+      0.155,
+      0.145
+     ],
+     [
+      -0.431,
+      0.155,
+      1.0,
+      -0.25
+     ],
+     [
+      0.776,
+      0.145,
+      -0.25,
+      1.0
+     ]
+    ],
+    "cohort_centroid_offdiag": [
+     0.337,
+     -0.431,
+     0.776,
+     0.155,
+     0.145,
+     -0.25
+    ],
+    "pairs": {
+     "Zhu_OneK1K|GSE78840": 0.2273,
+     "Zhu_OneK1K|GSE275067_disc": -0.1959,
+     "Zhu_OneK1K|GSE271896_rep": -0.5488,
+     "Zhu_OneK1K|CIMA_CD4": 0.7268,
+     "Zhu_OneK1K|SoundLife_frozen": -0.1738,
+     "GSE78840|GSE275067_disc": 0.3083,
+     "GSE78840|GSE271896_rep": 0.0909,
+     "GSE78840|CIMA_CD4": 0.0585,
+     "GSE78840|SoundLife_frozen": 0.1479,
+     "GSE275067_disc|GSE271896_rep": 0.6965,
+     "GSE275067_disc|CIMA_CD4": -0.1364,
+     "GSE275067_disc|SoundLife_frozen": 0.5806,
+     "GSE271896_rep|CIMA_CD4": -0.3717,
+     "GSE271896_rep|SoundLife_frozen": 0.5902,
+     "CIMA_CD4|SoundLife_frozen": 0.0023
+    },
+    "mat": [
+     [
+      1.0,
+      0.227,
+      -0.196,
+      -0.549,
+      0.727,
+      -0.174
+     ],
+     [
+      0.227,
+      1.0,
+      0.308,
+      0.091,
+      0.059,
+      0.148
+     ],
+     [
+      -0.196,
+      0.308,
+      1.0,
+      0.697,
+      -0.136,
+      0.581
+     ],
+     [
+      -0.549,
+      0.091,
+      0.697,
+      1.0,
+      -0.372,
+      0.59
+     ],
+     [
+      0.727,
+      0.059,
+      -0.136,
+      -0.372,
+      1.0,
+      0.002
+     ],
+     [
+      -0.174,
+      0.148,
+      0.581,
+      0.59,
+      0.002,
+      1.0
+     ]
+    ],
+    "leave_out_OneK1K/Yazar2022": 0.1967,
+    "leave_out_GSE78840/Kasela2017": 0.117,
+    "leave_out_SoundLife": 0.3375,
+    "leave_out_CIMA/Yin2026": 0.1723,
+    "cohort_bootstrap": {
+     "label": "cohort-level resampling (primary)",
+     "n": 9875,
+     "sd": 0.1707,
+     "ci": [
+      0.0292,
+      0.7268
+     ],
+     "ci_width": 0.6976
+    },
+    "signature_resampling_sensitivity": {
+     "label": "signature resampling (sensitivity only)",
+     "n": 10000,
+     "sd": 0.1363,
+     "ci": [
+      -0.1299,
+      0.4608
+     ],
+     "ci_width": 0.5906
+    },
+    "target_bootstrap": {
+     "label": "target resampling (conditional on the six signatures)",
+     "n": 1000,
+     "sd": 0.0038,
+     "ci": [
+      0.1262,
+      0.1408
+     ],
+     "ci_width": 0.0146
+    },
+    "signature_target_resampling_sensitivity": {
+     "label": "signature + target resampling (sensitivity only)",
+     "n": 300,
+     "sd": 0.1381,
+     "ci": [
+      -0.0904,
+      0.4467
+     ],
+     "ci_width": 0.5371
+    }
+   },
+   "module": {
+    "mean": 0.5732,
+    "pair_min": 0.1147,
+    "pair_max": 0.9884,
+    "within_mean": 0.9072,
+    "between_mean": 0.4897,
+    "within_minus_between": 0.4175,
+    "cohort_centroid_mat": [
+     [
+      1.0,
+      0.253,
+      0.176,
+      0.831
+     ],
+     [
+      0.253,
+      1.0,
+      0.957,
+      0.218
+     ],
+     [
+      0.176,
+      0.957,
+      1.0,
+      0.278
+     ],
+     [
+      0.831,
+      0.218,
+      0.278,
+      1.0
+     ]
+    ],
+    "cohort_centroid_offdiag": [
+     0.253,
+     0.176,
+     0.831,
+     0.957,
+     0.218,
+     0.278
+    ],
+    "pairs": {
+     "Zhu_OneK1K|GSE78840": 0.3099,
+     "Zhu_OneK1K|GSE275067_disc": 0.2672,
+     "Zhu_OneK1K|GSE271896_rep": 0.1147,
+     "Zhu_OneK1K|CIMA_CD4": 0.7834,
+     "Zhu_OneK1K|SoundLife_frozen": 0.3592,
+     "GSE78840|GSE275067_disc": 0.9884,
+     "GSE78840|GSE271896_rep": 0.9352,
+     "GSE78840|CIMA_CD4": 0.2682,
+     "GSE78840|SoundLife_frozen": 0.8525,
+     "GSE275067_disc|GSE271896_rep": 0.9704,
+     "GSE275067_disc|CIMA_CD4": 0.256,
+     "GSE275067_disc|SoundLife_frozen": 0.8746,
+     "GSE271896_rep|CIMA_CD4": 0.1826,
+     "GSE271896_rep|SoundLife_frozen": 0.8766,
+     "CIMA_CD4|SoundLife_frozen": 0.5593
+    },
+    "mat": [
+     [
+      1.0,
+      0.31,
+      0.267,
+      0.115,
+      0.783,
+      0.359
+     ],
+     [
+      0.31,
+      1.0,
+      0.988,
+      0.935,
+      0.268,
+      0.853
+     ],
+     [
+      0.267,
+      0.988,
+      1.0,
+      0.97,
+      0.256,
+      0.875
+     ],
+     [
+      0.115,
+      0.935,
+      0.97,
+      1.0,
+      0.183,
+      0.877
+     ],
+     [
+      0.783,
+      0.268,
+      0.256,
+      0.183,
+      1.0,
+      0.559
+     ],
+     [
+      0.359,
+      0.853,
+      0.875,
+      0.877,
+      0.559,
+      1.0
+     ]
+    ],
+    "leave_out_OneK1K/Yazar2022": 0.6764,
+    "leave_out_GSE78840/Kasela2017": 0.5244,
+    "leave_out_SoundLife": 0.4538,
+    "leave_out_CIMA/Yin2026": 0.6549,
+    "cohort_bootstrap": {
+     "label": "cohort-level resampling (primary)",
+     "n": 9892,
+     "sd": 0.1651,
+     "ci": [
+      0.2682,
+      0.9163
+     ],
+     "ci_width": 0.6481
+    },
+    "signature_resampling_sensitivity": {
+     "label": "signature resampling (sensitivity only)",
+     "n": 9997,
+     "sd": 0.1468,
+     "ci": [
+      0.3428,
+      0.9304
+     ],
+     "ci_width": 0.5876
+    },
+    "target_bootstrap": {
+     "label": "target resampling (conditional on the six signatures)",
+     "n": 1000,
+     "sd": 0.0046,
+     "ci": [
+      0.5639,
+      0.5824
+     ],
+     "ci_width": 0.0184
+    },
+    "signature_target_resampling_sensitivity": {
+     "label": "signature + target resampling (sensitivity only)",
+     "n": 300,
+     "sd": 0.1419,
+     "ci": [
+      0.3519,
+      0.9241
+     ],
+     "ci_width": 0.5721
+    }
+   }
+  },
+  "Stim48hr": {
+   "n_targets": 11281,
+   "raw": {
+    "mean": 0.1677,
+    "pair_min": -0.4854,
+    "pair_max": 0.6922,
+    "within_mean": 0.5997,
+    "between_mean": 0.0597,
+    "within_minus_between": 0.54,
+    "cohort_centroid_mat": [
+     [
+      1.0,
+      0.516,
+      -0.373,
+      0.703
+     ],
+     [
+      0.516,
+      1.0,
+      0.1,
+      0.304
+     ],
+     [
+      -0.373,
+      0.1,
+      1.0,
+      -0.179
+     ],
+     [
+      0.703,
+      0.304,
+      -0.179,
+      1.0
+     ]
+    ],
+    "cohort_centroid_offdiag": [
+     0.516,
+     -0.373,
+     0.703,
+     0.1,
+     0.304,
+     -0.179
+    ],
+    "pairs": {
+     "Zhu_OneK1K|GSE78840": 0.4218,
+     "Zhu_OneK1K|GSE275067_disc": -0.1422,
+     "Zhu_OneK1K|GSE271896_rep": -0.4854,
+     "Zhu_OneK1K|CIMA_CD4": 0.6755,
+     "Zhu_OneK1K|SoundLife_frozen": -0.1153,
+     "GSE78840|GSE275067_disc": 0.2541,
+     "GSE78840|GSE271896_rep": 0.0189,
+     "GSE78840|CIMA_CD4": 0.2569,
+     "GSE78840|SoundLife_frozen": 0.1665,
+     "GSE275067_disc|GSE271896_rep": 0.6922,
+     "GSE275067_disc|CIMA_CD4": -0.1036,
+     "GSE275067_disc|SoundLife_frozen": 0.5198,
+     "GSE271896_rep|CIMA_CD4": -0.3209,
+     "GSE271896_rep|SoundLife_frozen": 0.5871,
+     "CIMA_CD4|SoundLife_frozen": 0.0899
+    },
+    "mat": [
+     [
+      1.0,
+      0.422,
+      -0.142,
+      -0.485,
+      0.675,
+      -0.115
+     ],
+     [
+      0.422,
+      1.0,
+      0.254,
+      0.019,
+      0.257,
+      0.166
+     ],
+     [
+      -0.142,
+      0.254,
+      1.0,
+      0.692,
+      -0.104,
+      0.52
+     ],
+     [
+      -0.485,
+      0.019,
+      0.692,
+      1.0,
+      -0.321,
+      0.587
+     ],
+     [
+      0.675,
+      0.257,
+      -0.104,
+      -0.321,
+      1.0,
+      0.09
+     ],
+     [
+      -0.115,
+      0.166,
+      0.52,
+      0.587,
+      0.09,
+      1.0
+     ]
+    ],
+    "leave_out_OneK1K/Yazar2022": 0.2161,
+    "leave_out_GSE78840/Kasela2017": 0.1397,
+    "leave_out_SoundLife": 0.4514,
+    "leave_out_CIMA/Yin2026": 0.1918,
+    "cohort_bootstrap": {
+     "label": "cohort-level resampling (primary)",
+     "n": 9889,
+     "sd": 0.1599,
+     "ci": [
+      0.0663,
+      0.6755
+     ],
+     "ci_width": 0.6092
+    },
+    "signature_resampling_sensitivity": {
+     "label": "signature resampling (sensitivity only)",
+     "n": 10000,
+     "sd": 0.1266,
+     "ci": [
+      -0.0842,
+      0.4514
+     ],
+     "ci_width": 0.5356
+    },
+    "target_bootstrap": {
+     "label": "target resampling (conditional on the six signatures)",
+     "n": 1000,
+     "sd": 0.004,
+     "ci": [
+      0.1591,
+      0.1749
+     ],
+     "ci_width": 0.0158
+    },
+    "signature_target_resampling_sensitivity": {
+     "label": "signature + target resampling (sensitivity only)",
+     "n": 300,
+     "sd": 0.1172,
+     "ci": [
+      -0.0465,
+      0.4361
+     ],
+     "ci_width": 0.4826
+    }
+   },
+   "module": {
+    "mean": 0.5837,
+    "pair_min": 0.1378,
+    "pair_max": 0.9873,
+    "within_mean": 0.8849,
+    "between_mean": 0.5084,
+    "within_minus_between": 0.3765,
+    "cohort_centroid_mat": [
+     [
+      1.0,
+      0.318,
+      0.225,
+      0.799
+     ],
+     [
+      0.318,
+      1.0,
+      0.948,
+      0.271
+     ],
+     [
+      0.225,
+      0.948,
+      1.0,
+      0.347
+     ],
+     [
+      0.799,
+      0.271,
+      0.347,
+      1.0
+     ]
+    ],
+    "cohort_centroid_offdiag": [
+     0.318,
+     0.225,
+     0.799,
+     0.948,
+     0.271,
+     0.347
+    ],
+    "pairs": {
+     "Zhu_OneK1K|GSE78840": 0.3684,
+     "Zhu_OneK1K|GSE275067_disc": 0.3184,
+     "Zhu_OneK1K|GSE271896_rep": 0.1378,
+     "Zhu_OneK1K|CIMA_CD4": 0.7725,
+     "Zhu_OneK1K|SoundLife_frozen": 0.3946,
+     "GSE78840|GSE275067_disc": 0.9873,
+     "GSE78840|GSE271896_rep": 0.9209,
+     "GSE78840|CIMA_CD4": 0.2937,
+     "GSE78840|SoundLife_frozen": 0.8175,
+     "GSE275067_disc|GSE271896_rep": 0.9623,
+     "GSE275067_disc|CIMA_CD4": 0.2789,
+     "GSE275067_disc|SoundLife_frozen": 0.8427,
+     "GSE271896_rep|CIMA_CD4": 0.1965,
+     "GSE271896_rep|SoundLife_frozen": 0.8495,
+     "CIMA_CD4|SoundLife_frozen": 0.6138
+    },
+    "mat": [
+     [
+      1.0,
+      0.368,
+      0.318,
+      0.138,
+      0.773,
+      0.395
+     ],
+     [
+      0.368,
+      1.0,
+      0.987,
+      0.921,
+      0.294,
+      0.817
+     ],
+     [
+      0.318,
+      0.987,
+      1.0,
+      0.962,
+      0.279,
+      0.843
+     ],
+     [
+      0.138,
+      0.921,
+      0.962,
+      1.0,
+      0.197,
+      0.85
+     ],
+     [
+      0.773,
+      0.294,
+      0.279,
+      0.197,
+      1.0,
+      0.614
+     ],
+     [
+      0.395,
+      0.817,
+      0.843,
+      0.85,
+      0.614,
+      1.0
+     ]
+    ],
+    "leave_out_OneK1K/Yazar2022": 0.6763,
+    "leave_out_GSE78840/Kasela2017": 0.5367,
+    "leave_out_SoundLife": 0.4782,
+    "leave_out_CIMA/Yin2026": 0.6599,
+    "cohort_bootstrap": {
+     "label": "cohort-level resampling (primary)",
+     "n": 9873,
+     "sd": 0.1478,
+     "ci": [
+      0.2937,
+      0.8967
+     ],
+     "ci_width": 0.603
+    },
+    "signature_resampling_sensitivity": {
+     "label": "signature resampling (sensitivity only)",
+     "n": 9998,
+     "sd": 0.1336,
+     "ci": [
+      0.369,
+      0.9137
+     ],
+     "ci_width": 0.5448
+    },
+    "target_bootstrap": {
+     "label": "target resampling (conditional on the six signatures)",
+     "n": 1000,
+     "sd": 0.0047,
+     "ci": [
+      0.5745,
+      0.5932
+     ],
+     "ci_width": 0.0187
+    },
+    "signature_target_resampling_sensitivity": {
+     "label": "signature + target resampling (sensitivity only)",
+     "n": 300,
+     "sd": 0.1308,
+     "ci": [
+      0.3807,
+      0.9109
+     ],
+     "ci_width": 0.5302
+    }
+   }
+  }
+ },
+ "panels_signature_resampling": [
+  {
+   "panel": "Zhu 2026 Rest",
+   "study": "Zhu 2026 (GSE314342)",
+   "raw": {
+    "mean": 0.1514,
+    "sig_resample_ci": [
+     -0.1158,
+     0.5455
+    ],
+    "sig_resample_sd": 0.1641,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.6472,
+    "sig_resample_ci": [
+     0.4596,
+     0.9294
+    ],
+    "sig_resample_sd": 0.1187,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "Zhu 2026 Stim8hr",
+   "study": "Zhu 2026 (GSE314342)",
+   "raw": {
+    "mean": 0.1335,
+    "sig_resample_ci": [
+     -0.136,
+     0.4656
+    ],
+    "sig_resample_sd": 0.1399,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.5732,
+    "sig_resample_ci": [
+     0.3534,
+     0.9303
+    ],
+    "sig_resample_sd": 0.1453,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "Zhu 2026 Stim48hr",
+   "study": "Zhu 2026 (GSE314342)",
+   "raw": {
+    "mean": 0.1677,
+    "sig_resample_ci": [
+     -0.0839,
+     0.438
+    ],
+    "sig_resample_sd": 0.126,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.5837,
+    "sig_resample_ci": [
+     0.3585,
+     0.9137
+    ],
+    "sig_resample_sd": 0.1345,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "Freimer 22-target",
+   "study": "Freimer 2022 (GSE171677/GSE171736)",
+   "raw": {
+    "mean": 0.1451,
+    "sig_resample_ci": [
+     -0.184,
+     0.4773
+    ],
+    "sig_resample_sd": 0.1489,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.5123,
+    "sig_resample_ci": [
+     0.2839,
+     0.8357
+    ],
+    "sig_resample_sd": 0.1349,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "GSE271788 bulk KO",
+   "study": "Weinstock 2024 (GSE271788)",
+   "raw": {
+    "mean": 0.0775,
+    "sig_resample_ci": [
+     -0.2695,
+     0.4035
+    ],
+    "sig_resample_sd": 0.1678,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.5132,
+    "sig_resample_ci": [
+     0.3102,
+     0.7348
+    ],
+    "sig_resample_sd": 0.1049,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "GSE218985 CD8 CRISPRi",
+   "study": "McCutcheon 2023 (GSE218985)",
+   "raw": {
+    "mean": 0.2705,
+    "sig_resample_ci": [
+     -0.0867,
+     0.707
+    ],
+    "sig_resample_sd": 0.1996,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.7928,
+    "sig_resample_ci": [
+     0.6545,
+     0.9144
+    ],
+    "sig_resample_sd": 0.0729,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "GSE314342 bulk arrayed",
+   "study": "Zhu 2026 (GSE314342)",
+   "raw": {
+    "mean": -0.0322,
+    "sig_resample_ci": [
+     -0.3148,
+     0.267
+    ],
+    "sig_resample_sd": 0.1483,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.4579,
+    "sig_resample_ci": [
+     0.2125,
+     0.7117
+    ],
+    "sig_resample_sd": 0.1303,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "GSE249595 Jurkat untreated",
+   "study": "Song 2025 (GSE249595)",
+   "raw": {
+    "mean": 0.1598,
+    "sig_resample_ci": [
+     -0.0418,
+     0.3443
+    ],
+    "sig_resample_sd": 0.1002,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.7191,
+    "sig_resample_ci": [
+     0.5875,
+     0.893
+    ],
+    "sig_resample_sd": 0.0747,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "GSE249595 Jurkat activated",
+   "study": "Song 2025 (GSE249595)",
+   "raw": {
+    "mean": 0.184,
+    "sig_resample_ci": [
+     -0.0248,
+     0.409
+    ],
+    "sig_resample_sd": 0.1073,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.7678,
+    "sig_resample_ci": [
+     0.6472,
+     0.9214
+    ],
+    "sig_resample_sd": 0.0673,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "GSE278572 Resting-Teff",
+   "study": "Arce 2025 (GSE278572)",
+   "raw": {
+    "mean": 0.1001,
+    "sig_resample_ci": [
+     -0.2755,
+     0.6401
+    ],
+    "sig_resample_sd": 0.219,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.7757,
+    "sig_resample_ci": [
+     0.599,
+     0.9473
+    ],
+    "sig_resample_sd": 0.097,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "GSE278572 Resting-Treg",
+   "study": "Arce 2025 (GSE278572)",
+   "raw": {
+    "mean": 0.2759,
+    "sig_resample_ci": [
+     0.0137,
+     0.5015
+    ],
+    "sig_resample_sd": 0.122,
+    "excludes_zero": true
+   },
+   "module": {
+    "mean": 0.7505,
+    "sig_resample_ci": [
+     0.6181,
+     0.875
+    ],
+    "sig_resample_sd": 0.0681,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "GSE278572 Stimulated-Teff",
+   "study": "Arce 2025 (GSE278572)",
+   "raw": {
+    "mean": 0.2106,
+    "sig_resample_ci": [
+     -0.1302,
+     0.537
+    ],
+    "sig_resample_sd": 0.1639,
+    "excludes_zero": false
+   },
+   "module": {
+    "mean": 0.5075,
+    "sig_resample_ci": [
+     0.2625,
+     0.744
+    ],
+    "sig_resample_sd": 0.116,
+    "excludes_zero": true
+   }
+  },
+  {
+   "panel": "GSE278572 Stimulated-Treg",
+   "study": "Arce 2025 (GSE278572)",
+   "raw": {
+    "mean": 0.4551,
+    "sig_resample_ci": [
+     0.1511,
+     0.7145
+    ],
+    "sig_resample_sd": 0.1516,
+    "excludes_zero": true
+   },
+   "module": {
+    "mean": 0.5883,
+    "sig_resample_ci": [
+     0.3581,
+     0.753
+    ],
+    "sig_resample_sd": 0.1108,
+    "excludes_zero": true
+   }
+  }
+ ],
+ "studies": {
+  "n_studies": 6,
+  "n_panels": 13,
+  "rows": [
+   {
+    "study": "Zhu 2026 (GSE314342)",
+    "n_panels": 4,
+    "panels": [
+     "Zhu 2026 Rest",
+     "Zhu 2026 Stim8hr",
+     "Zhu 2026 Stim48hr",
+     "GSE314342 bulk arrayed"
+    ],
+    "raw_mean": 0.1051,
+    "module_mean": 0.5655,
+    "raw_excl_zero": 0,
+    "module_excl_zero": 4
+   },
+   {
+    "study": "Freimer 2022 (GSE171677/GSE171736)",
+    "n_panels": 1,
+    "panels": [
+     "Freimer 22-target"
+    ],
+    "raw_mean": 0.1451,
+    "module_mean": 0.5123,
+    "raw_excl_zero": 0,
+    "module_excl_zero": 1
+   },
+   {
+    "study": "Weinstock 2024 (GSE271788)",
+    "n_panels": 1,
+    "panels": [
+     "GSE271788 bulk KO"
+    ],
+    "raw_mean": 0.0775,
+    "module_mean": 0.5132,
+    "raw_excl_zero": 0,
+    "module_excl_zero": 1
+   },
+   {
+    "study": "McCutcheon 2023 (GSE218985)",
+    "n_panels": 1,
+    "panels": [
+     "GSE218985 CD8 CRISPRi"
+    ],
+    "raw_mean": 0.2705,
+    "module_mean": 0.7928,
+    "raw_excl_zero": 0,
+    "module_excl_zero": 1
+   },
+   {
+    "study": "Song 2025 (GSE249595)",
+    "n_panels": 2,
+    "panels": [
+     "GSE249595 Jurkat untreated",
+     "GSE249595 Jurkat activated"
+    ],
+    "raw_mean": 0.1719,
+    "module_mean": 0.7434,
+    "raw_excl_zero": 0,
+    "module_excl_zero": 2
+   },
+   {
+    "study": "Arce 2025 (GSE278572)",
+    "n_panels": 4,
+    "panels": [
+     "GSE278572 Resting-Teff",
+     "GSE278572 Resting-Treg",
+     "GSE278572 Stimulated-Teff",
+     "GSE278572 Stimulated-Treg"
+    ],
+    "raw_mean": 0.2604,
+    "module_mean": 0.6555,
+    "raw_excl_zero": 2,
+    "module_excl_zero": 4
+   }
+  ],
+  "study_bootstrap": {
+   "raw": {
+    "label": "study resampling (6 studies)",
+    "n": 10000,
+    "sd": 0.0297,
+    "ci": [
+     0.1138,
+     0.2309
+    ],
+    "ci_width": 0.1171
+   },
+   "module": {
+    "label": "study resampling (6 studies)",
+    "n": 10000,
+    "sd": 0.0445,
+    "ci": [
+     0.5455,
+     0.7213
+    ],
+    "ci_width": 0.1759
+   }
+  },
+  "note": "13 panels come from 6 studies; study-level means give each study equal weight; the study bootstrap resamples the six study means (not individual panels)"
+ },
+ "runtime_s": 59.6
+}

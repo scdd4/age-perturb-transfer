@@ -40,12 +40,13 @@ from sklearn.utils.extmath import randomized_svd
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 from pb_core import unit  # noqa: E402
 
 OUT = ROOT / "04_results" / "tables"
 D = ROOT / "01_data" / "derived"
-AGE = Path("/home/sine/oa35/07_results/R8_01R/05_AGE")
-RAW = Path("/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables")
+AGE = pb_paths.AGE
+RAW = pb_paths.ZHU_SUPPL
 CONDS = ["Rest", "Stim8hr", "Stim48hr"]
 AGE6 = ["Zhu_OneK1K", "GSE78840", "GSE275067_disc", "GSE271896_rep", "CIMA_CD4", "SoundLife_frozen"]
 IU = np.triu_indices(6, 1)
@@ -64,7 +65,7 @@ def build_signatures(sym):
     sig["GSE271896_rep"] = t2.set_index("gene")["beta_per_decade"].reindex(sym).fillna(0).to_numpy(float)
     c = pd.read_parquet(AGE / "CD4_CIMA_AGE_EFFECTS_R2.parquet").drop_duplicates("gene_symbol")
     sig["CIMA_CD4"] = c.set_index("gene_symbol")["V2B_beta"].reindex(sym).fillna(0).to_numpy(float)
-    f = pd.read_csv("/home/sine/oa34/out/OPENAGE_FROZEN_AGE_GENE_SET.csv", usecols=["symbol", "beta"]).groupby("symbol")["beta"].mean()
+    f = pd.read_csv(pb_paths.FROZEN_CSV, usecols=["symbol", "beta"]).groupby("symbol")["beta"].mean()
     sig["SoundLife_frozen"] = f.reindex(sym).fillna(0).to_numpy(float)
     th = pd.read_csv(RAW / "Th2_Th1_polarization_signature_DE_results_full.suppl_table.csv")
     for con in th.contrast.unique():
@@ -148,9 +149,9 @@ def main():
     sizes = (Bm > 0).sum(1).tolist()
     Bm_r, mod_names_r = make_basis(mod, sym, sym2ix, tier="REPLICATED_DIR_P05")
     Bm_d, mod_names_d = make_basis(mod, sym, sym2ix, tier="DISCOVERY_PERM_Q05")
-    Bh = load_gmt("/home/sine/OpenAge/experiments/OpenAge_R6_01/12_CONFIGS/MSigDB_Hallmark_2020.gmt", sym2ix)
-    Br = load_gmt("/home/sine/OpenAge/experiments/OpenAge_R6_01/12_CONFIGS/Reactome_Pathways_2024.gmt", sym2ix)
-    Bg = load_gmt("/home/sine/OpenAge/experiments/OpenAge_R6_01/12_CONFIGS/GO_Biological_Process_2023.gmt", sym2ix)
+    Bh = load_gmt(pb_paths.GMT_DIR / "MSigDB_Hallmark_2020.gmt", sym2ix)
+    Br = load_gmt(pb_paths.GMT_DIR / "Reactome_Pathways_2024.gmt", sym2ix)
+    Bg = load_gmt(pb_paths.GMT_DIR / "GO_Biological_Process_2023.gmt", sym2ix)
     print("bases", Bm.shape, Bm_r.shape, Bm_d.shape, Bh.shape, Br.shape, Bg.shape, flush=True)
 
     kcoef = pd.read_csv(RAW / "aging_prediction_condition_comparison_regulator_coefficients.csv")

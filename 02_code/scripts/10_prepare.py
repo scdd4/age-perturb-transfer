@@ -1,17 +1,18 @@
 """Step 10 — rebuild arrays.npz for project B from the original releases on S1.
 
-Inputs (read-only, S1):
-  Freimer RNA/ATAC counts: /home/sine/oa35/02_data/raw/GSE171677, GSE171736
-  Zhu aging signature:     /home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables/...
-  Zhu log_fc per donor-pair: /home/sine/ProA/01_data/derived/responses.npz  (hashes checked vs DATA_MANIFEST)
-  GSE78840 matrix / GPL10558 annot / GSE59065 matrix: /home/sine/ProB/01_data/raw_download
+Inputs (read-only; roots configured in 02_code/src/pb_paths.py or via environment variables):
+  Freimer RNA/ATAC counts: <PROB_RAW_ROOT>/GSE171677, <PROB_RAW_ROOT>/GSE171736
+  Zhu aging signature:     <PROB_ZHU_SUPPL_DIR>/CD4T_aging_signature_DE_results_full.suppl_table.csv
+  Zhu log_fc per donor-pair: <PROA_RESPONSES>  (hashes checked vs DATA_MANIFEST)
+  GSE78840 matrix / GPL10558 annot / GSE59065 matrix: <PROB_ROOT>/01_data/raw_download
 
-Outputs: /home/sine/ProB/01_data/derived/arrays.npz and build_audit.json
+Outputs: <PROB_ROOT>/01_data/derived/arrays.npz and build_audit.json
 """
 import csv
 import gzip
 import hashlib
 import json
+import sys
 import zlib
 from pathlib import Path
 
@@ -19,11 +20,13 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]  # /home/sine/ProB
+ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 OUT = ROOT / "01_data" / "derived"
-RAW = Path("/home/sine/oa35/02_data/raw")
+RAW = pb_paths.RAW_ROOT
 DL = ROOT / "01_data" / "raw_download"
-PROA = Path("/home/sine/ProA/01_data/derived/responses.npz")
+PROA = pb_paths.PROA_RESPONSES
 
 
 def sha16(p):

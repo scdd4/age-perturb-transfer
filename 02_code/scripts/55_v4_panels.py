@@ -19,6 +19,7 @@ from __future__ import annotations
 import glob
 import gzip
 import json
+import sys
 import os
 import re
 import time
@@ -31,12 +32,14 @@ from scipy.stats import rankdata, spearmanr
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 OUT = ROOT / "04_results" / "tables"
 D = ROOT / "01_data" / "derived"
 EXT = ROOT / "01_data" / "raw_ext"
-AGE = Path("/home/sine/oa35/07_results/R8_01R/05_AGE")
-SUP = Path("/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables")
-G241 = Path("/home/sine/oa35/02_data/raw/GSE241933")
+AGE = pb_paths.AGE
+SUP = pb_paths.ZHU_SUPPL
+G241 = pb_paths.GSE241933_DIR
 CONDS = ["Rest", "Stim8hr", "Stim48hr"]
 AGE6 = ["Zhu_OneK1K", "GSE78840", "GSE275067_disc", "GSE271896_rep", "CIMA_CD4", "SoundLife_frozen"]
 REF2 = ["Th2Th1_Ota", "Th2Th1_Hollbacker"]
@@ -114,7 +117,7 @@ def main():
     sig["GSE271896_rep"] = t2.set_index("gene")["beta_per_decade"].reindex(sym).fillna(0).to_numpy(float)
     c = pd.read_parquet(AGE / "CD4_CIMA_AGE_EFFECTS_R2.parquet").drop_duplicates("gene_symbol")
     sig["CIMA_CD4"] = c.set_index("gene_symbol")["V2B_beta"].reindex(sym).fillna(0).to_numpy(float)
-    f = pd.read_csv("/home/sine/oa34/out/OPENAGE_FROZEN_AGE_GENE_SET.csv", usecols=["symbol", "beta"]).groupby("symbol")["beta"].mean()
+    f = pd.read_csv(pb_paths.FROZEN_CSV, usecols=["symbol", "beta"]).groupby("symbol")["beta"].mean()
     sig["SoundLife_frozen"] = f.reindex(sym).fillna(0).to_numpy(float)
     th = pd.read_csv(SUP / "Th2_Th1_polarization_signature_DE_results_full.suppl_table.csv")
     for con in th.contrast.unique():

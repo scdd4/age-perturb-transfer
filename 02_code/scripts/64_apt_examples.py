@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -19,9 +20,11 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 D = ROOT / "01_data" / "derived"
-AGE = Path("/home/sine/oa35/07_results/R8_01R/05_AGE")
-RAW = Path("/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables")
+AGE = pb_paths.AGE
+RAW = pb_paths.ZHU_SUPPL
 OUT = ROOT / "06_delivery" / "ismb_package" / "apt" / "examples" / "example_real"
 AGE6 = ["Zhu_OneK1K", "GSE78840", "GSE275067_disc", "GSE271896_rep", "CIMA_CD4", "SoundLife_frozen"]
 
@@ -37,7 +40,7 @@ def build_sig(sym):
     sig["GSE271896_rep"] = t2.set_index("gene")["beta_per_decade"].reindex(sym).fillna(0).to_numpy(float)
     c = pd.read_parquet(AGE / "CD4_CIMA_AGE_EFFECTS_R2.parquet").drop_duplicates("gene_symbol")
     sig["CIMA_CD4"] = c.set_index("gene_symbol")["V2B_beta"].reindex(sym).fillna(0).to_numpy(float)
-    f = pd.read_csv("/home/sine/oa34/out/OPENAGE_FROZEN_AGE_GENE_SET.csv", usecols=["symbol", "beta"]).groupby("symbol")["beta"].mean()
+    f = pd.read_csv(pb_paths.FROZEN_CSV, usecols=["symbol", "beta"]).groupby("symbol")["beta"].mean()
     sig["SoundLife_frozen"] = f.reindex(sym).fillna(0).to_numpy(float)
     return sig
 
@@ -69,11 +72,11 @@ def main():
             "panel22": "Freimer 2022 CD4 Perturb-seq, 3 donors x 22 targets; E = donor-mean signed log-fold-change vs control; "
                        "donors_Y2 = per-donor matrices; targets = common (22 TF names)",
             "signatures6": "six age signatures used in the paper, unit-normalised over the axis (columns s1..s6 = names)",
-            "modules_cd4_v2": "OpenAge CD4 age modules (module,gene); 10 modules, 130-200 genes each (some genes outside the axis dropped)",
+            "modules_cd4_v2": "OpenAge CD4 age modules (module,gene): frozen CD4_AGE_MODULES_V2 table from the OpenAge pipeline (GSE275067 discovery / GSE271896 replication); 10 modules, 44-126 genes on the 5,116-gene axis (874 gene-module memberships, 614 distinct genes; docs/module_provenance.md)",
             "zhu_rest_300targets": "first 300 targets (alphabetical) of the Zhu 2026 Rest DE matrix (signed effect = perturbation effect "
                                    "on gene expression); for a quick run of the genome-scale statistics only; the full 11,287-target "
                                    "matrix is available from the paper's data repository",
-            "provenance": "Freimer 2022 (GSE171677/GSE171736); Zhu 2026 (GSE314342); built by 02_code/scripts/64_apt_examples.py"}
+            "provenance": "Freimer 2022 (GSE171677/GSE171736); Zhu 2026 (GSE314342); CD4 age modules from the OpenAge pipeline (GSE275067/GSE271896); built by 02_code/scripts/64_apt_examples.py"}
     (OUT / "meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
     for f in OUT.iterdir():
         print(f.name, f.stat().st_size)

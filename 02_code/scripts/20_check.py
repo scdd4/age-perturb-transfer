@@ -1,6 +1,6 @@
 """Step 20 — reproduction of the trial results from arrays.npz + paired bootstrap CIs.
 
-Reads only /home/sine/ProB/01_data/derived/arrays.npz.
+Reads only <PROB_ROOT>/01_data/derived/arrays.npz.
 Outputs 04_results/tables/trial_repro.json
 """
 import json

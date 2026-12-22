@@ -25,13 +25,14 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "02_code" / "src"))
+import pb_paths  # noqa: E402
 from pb_core import unit  # noqa: E402
 
 OUT = ROOT / "04_results" / "tables"
-H5 = Path("/home/sine/oa35/02_data/raw/GSE314342_czi/GWCD4i.DE_stats.h5ad")
-RAW = Path("/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables")
-AGE = Path("/home/sine/oa35/07_results/R8_01R/05_AGE")
-FROZEN = Path("/home/sine/oa34/out/OPENAGE_FROZEN_AGE_GENE_SET.csv")
+H5 = pb_paths.H5AD
+RAW = pb_paths.ZHU_SUPPL
+AGE = pb_paths.AGE
+FROZEN = pb_paths.FROZEN_CSV
 CONDS = ["Rest", "Stim8hr", "Stim48hr"]
 CACHE = ROOT / "01_data" / "derived" / "screen_logfc_5116.npy"
 
