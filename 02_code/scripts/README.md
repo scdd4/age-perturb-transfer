@@ -33,9 +33,11 @@ with `apt.py` without rebuilding these inputs.
 | `53_reliability.py` | fills cross-condition reliability fields in `screen_method.json`, `screen_reliability.json` |
 | `54_v3_upgrades.py` | `screen_v3.json` (arcsin prediction, basis variants, replication strata, GSE271788 panel) |
 | `62_hier_eb.py` | `screen_v7.json` (spectrum, variance decomposition, 24-fold reliability, EB consensus, GSE179609 anchor, envelope simulation) |
-| `68_v8_robustness.py` | `screen_v8.json` (leave-one-source-out, split-half sources, rank/threshold/gene-subset sensitivity, anchor subsets) |
+| `68_v8_robustness.py` | `screen_v8.json` (leave-one-source-out, split-half sources, rank/threshold/gene-subset sensitivity, anchor subsets, extended envelope grid) |
 | `63_fig10_v7.py` | `04_results/figures/fig10_v7.{png,pdf}` |
 | `65_ismb_figs.py` | `04_results/figures/ismb_fig1.{png,pdf}`, `ismb_fig2.{png,pdf}` |
+| `69_fig11_v8.py` | `04_results/figures/ismb_fig3.{png,pdf}` (robustness figure; reads `screen_v7.json` and `screen_v8.json`) |
 | `64_apt_examples.py` | rebuilds `examples/example_real/` from the derived data |
-| `66_ismb_supp.py` | `05_manuscript/ismb2027/supp_tables.tex` (Tables S1–S30) |
+| `66_ismb_supp.py` | `05_manuscript/ismb2027/supp_tables.tex` (Tables S1–S39 generated from the stored result tables; S40–S41 are hand-written in the supplement) |
 | `67_xlsx_v7.py` | sheet `S40_v7_hierarchy_consensus` of the summary workbook |
+| `70_xlsx_v8.py` | sheet `S41_v8_robustness` of the summary workbook (called from `43_tables_xlsx.py`) |

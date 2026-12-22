@@ -8,8 +8,10 @@ Question: when population age-associated gene signatures are projected onto a ge
 perturbation screen to rank interventions ("age-program scores"), how reproducible is that ranking
 across signature sources? This repository contains the evaluation protocol, the closed-form
 prediction of the agreement matrix from the response covariance, the module-basis repair, the
-empirical-Bayes consensus / external-anchor tests, the design-envelope simulation and the
-`apt` command-line toolkit that implements them.
+empirical-Bayes consensus / external-anchor tests, the design-envelope simulation, the
+robustness analyses (leave-one-source-out, split-half sources, weight-subspace rank, weight
+truncation, gene subsets, anchor subsets, extended envelope grid) and the `apt` command-line
+toolkit that implements them.
 
 ## Quick start (no data download needed)
 
@@ -44,11 +46,11 @@ provenance of the example matrices.
 ## Repository layout
 
 ```
-apt.py, pyproject.toml, tests/, examples/     the apt toolkit (also mirrored at github.com/scdd4/apt)
+apt.py, pyproject.toml, tests/, examples/     the apt toolkit
 02_code/scripts/                              analysis scripts (see 02_code/scripts/README.md for inputs)
 02_code/src/pb_core.py                        small shared helpers
 04_results/tables/                            derived result tables (screen_v3.json … screen_v8.json, …)
-04_results/figures/                           figures of the paper (ismb_fig1/2, fig10_v7; PNG + PDF)
+04_results/figures/                           figures of the paper (ismb_fig1/2/3, fig10_v7; PNG + PDF)
 05_manuscript/ismb2027/                       LaTeX source of the proceedings paper and supplement
 ```
 
@@ -69,9 +71,10 @@ The full pipeline starts from public data:
 `screen_v7.json` (covariance spectrum, variance decomposition, reliability, EB consensus,
 GSE179609 anchor, design-envelope simulation); `68_v8_robustness.py` produces `screen_v8.json`
 (leave-one-source-out, split-half source subsets, module-rank / weight-threshold / gene-subset
-sensitivity, anchor-subset sensitivity, extended envelope); `63_fig10_v7.py` and `65_ismb_figs.py`
-draw the figures; `66_ismb_supp.py` writes the LaTeX supplementary tables; `67_xlsx_v7.py` writes
-the workbook. All scripts read results from `04_results/tables/` relative to the repository root.
+sensitivity, anchor-subset sensitivity, extended envelope); `63_fig10_v7.py`, `65_ismb_figs.py`
+and `69_fig11_v8.py` draw the figures; `66_ismb_supp.py` writes the LaTeX supplementary tables
+(Tables S1–S39, including the v8 robustness tables S31–S39); `67_xlsx_v7.py` and `70_xlsx_v8.py`
+write the workbook sheets. All scripts read results from `04_results/tables/` relative to the repository root.
 
 ## Data and code availability
 

@@ -59,12 +59,14 @@ def pair_lab(p):
     return f"{SHORT[a]}--{SHORT[b]}"
 
 
-def table(caption, label, colspec, header, rows, size=r"\small", mid=None, colsep=None):
+def table(caption, label, colspec, header, rows, size=r"\small", mid=None, colsep=None, stretch=None):
     """Build a booktabs table. header: list of cells; rows: list of row strings (already formatted)."""
     out = []
     out.append(r"\begin{table}[!htbp]")
     out.append(r"\centering")
     out.append(size)
+    if stretch:
+        out.append(rf"\renewcommand{{\arraystretch}}{{{stretch}}}")
     if colsep:
         out.append(rf"\setlength{{\tabcolsep}}{{{colsep}}}")
     out.append(rf"\caption{{{caption}}}")
@@ -498,9 +500,138 @@ def main():
     chunks.append(table(r"Equal-weight $z$-consensus: target-sampling reliability of the cross-source mean (raw and module-projected), "
                         r"correlation of the consensus with the six sources (minimum and maximum), predicted and observed "
                         r"consensus-versus-single agreement, and predicted and observed mean single-source agreement.",
-                        "tabS32", "lcccccccc",
+                        "tabS30", "lcccccccc",
                         ["Condition", r"$J$ raw", r"$J$ module", r"$\rho_{\mathrm{cons}}$ min", r"$\rho_{\mathrm{cons}}$ max",
                          "Pred. cons--single", "Obs. cons--single", "Pred. mean", "Obs. mean"], rows, size=r"\scriptsize", colsep="2pt"))
+
+    # ================= v8 robustness and sensitivity tables (S31-S39) =================
+    v8 = load("screen_v8.json")
+    C8 = v8["conditions"]
+    SH = ["Zhu_OneK1K", "GSE78840", "GSE275067_disc", "GSE271896_rep", "CIMA_CD4", "SoundLife_frozen"]
+
+    # Table S31: leave-one-source-out on the Zhu screen
+    rows = []
+    for c in C:
+        for kind, kl in [("loss_raw", "raw"), ("loss_mod", "module")]:
+            L = C8[c][kind]
+            rows.append(" & ".join([c, kl, f(L["mean"])] + [f(L["loss_out"][k]) for k in SH] +
+                                   [str(L["n_neg_pairs"]), f(L["eff_n_sources"], 2)]))
+    chunks.append(table(r"Leave-one-source-out on the Zhu 2026 screen: mean cross-source Spearman (15 pairs) with all six sources and after "
+                        r"dropping each of the six sources in turn, for raw and module-projected weights. Last two columns: number of "
+                        r"negative pairs among the 15 and effective number of sources (inverse Herfindahl of the eigenvalues of the "
+                        r"$6\times6$ correlation matrix).",
+                        "tabS31", "llcccccccccc",
+                        ["Condition", "Weights", "All six", "Drop Zhu", "Drop 78840", "Drop D275067", "Drop D271896", "Drop CIMA",
+                         "Drop SL-frozen", "Neg. pairs", r"$n_{\mathrm{eff}}$"], rows, size=r"\scriptsize", colsep="1.8pt"))
+
+    # Table S32: panel-level leave-one-source-out (13 panels x raw/module)
+    rows = []
+    for p in v8["panel_leave_one_source_out"]:
+        lo = list(p["loss_out"].values())
+        rows.append(" & ".join([p["panel"], "raw" if p["kind"] == "raw" else "module", f(p["mean"]), f(min(lo)), f(max(lo)),
+                                f(p["eff_n_sources"], 2), f(p["halfA"]), f(p["halfB"])]))
+    chunks.append(table(r"Panel-level leave-one-source-out: for each of the 13 panels and raw / module-projected weights, the full six-source "
+                        r"mean, the range of the mean after dropping one source (six values), the effective number of sources, and the "
+                        r"mean agreement within source half A (Zhu, GSE275067, CIMA) and half B (GSE78840, GSE271896, SoundLife frozen). "
+                        r"The Freimer row uses the cross-donor $\times$ cross-source statistic of Table 2 of the main text.",
+                        "tabS32", "llcccccc", ["Panel", "Weights", "Mean", "LOO min", "LOO max", r"$n_{\mathrm{eff}}$", "Half A", "Half B"],
+                        rows, size=r"\scriptsize", colsep="2pt"))
+
+    # Table S33: split-half sources per panel
+    sr, sm = v8["split_half_raw"], v8["split_half_mod"]
+    rows = []
+    for p in sr["halfA"]:
+        rows.append(" & ".join([p, f(sr["halfA"][p]), f(sr["halfB"][p]), f(sm["halfA"][p]), f(sm["halfB"][p])]))
+    chunks.append(table(r"Split-half sources: mean cross-source Spearman within half A (Zhu, GSE275067, CIMA) and half B (GSE78840, GSE271896, "
+                        r"SoundLife frozen) for raw and module-projected weights. Across the 13 panels the half-A and half-B means correlate "
+                        r"at Spearman " + f"{sr['panel_level_spearman']}" + r" (raw) and " + f"{sm['panel_level_spearman']}" + r" (module); "
+                        r"overall means: raw A " + f(sr['halfA_mean']) + r", B " + f(sr['halfB_mean']) + r"; module A " + f(sm['halfA_mean']) +
+                        r", B " + f(sm['halfB_mean']) + r".",
+                        "tabS33", "lcccc", ["Panel", "Raw half A", "Raw half B", "Module half A", "Module half B"], rows, size=r"\scriptsize"))
+
+    # Table S34: rank-k weight-subspace projection
+    rows = []
+    for c in C:
+        r3 = C8[c]["rank1_module_svd"]
+        for k in ["1", "2", "3", "4", "5", "6"]:
+            rows.append(" & ".join([c, k, f(r3["obs"][k])]))
+    chunks.append(table(r"Rank-$k$ projection of the centred weight vectors: each weight is replaced by the mean weight plus its projection on "
+                        r"the top-$k$ principal directions of the $6\times5{,}116$ weight matrix ($k=6$ is the full weights), mean cross-source "
+                        r"Spearman per condition. The top-1 direction (the common axis) alone gives 0.49--0.55.",
+                        "tabS34", "llc", ["Condition", "$k$", "Mean"], rows, size=r"\scriptsize"))
+
+    # Table S35: weight threshold
+    rows = []
+    qs = ["0.005", "0.01", "0.02", "0.05", "0.1", "0.2", "0.5", "1.0"]
+    for q in qs:
+        r = [q]
+        for c in C:
+            r += [f(C8[c]["weight_threshold"][q]["raw"]), f(C8[c]["weight_threshold"][q]["mod"])]
+        rows.append(" & ".join(r))
+    chunks.append(table(r"Weight truncation: each source keeps only the top-$q$ fraction of genes by $|w|$ (renormalised); mean cross-source "
+                        r"Spearman for raw weights and after module projection of the truncated weights.",
+                        "tabS35", "lcccccc", ["$q$", "Rest raw", "Rest mod.", "8 h raw", "8 h mod.", "48 h raw", "48 h mod."], rows, size=r"\scriptsize"))
+
+    # Table S36: gene subsets
+    rows = []
+    for c in C:
+        g = C8[c]["gene_half_random"]; lw = C8[c]["module_lowweight_genes"]
+        rows.append(" & ".join([c,
+                                f"{f(g['raw_mean'])} ({f(g['raw_sd'])}) [{f(g['raw_range'][0])}, {f(g['raw_range'][1])}]",
+                                f"{f(g['mod_mean'])} ({f(g['mod_sd'])}) [{f(g['mod_range'][0])}, {f(g['mod_range'][1])}]",
+                                f(lw["mod"]), f"{lw['n_genes_kept']:,}"]))
+    chunks.append(table(r"Gene-subset sensitivity. Random gene halves: 100 draws of 50\% of the 5,116 axis genes (same subset for all "
+                        r"sources); mean (SD) [range] of the raw and module-projected cross-source mean. Low-weight genes dropped: within each "
+                        r"module the 50\% of genes with the largest summed $|w|$ over sources are removed and the module mean recomputed on "
+                        r"the remaining genes (last column: number of genes kept).",
+                        "tabS36", "lccc c", ["Condition", "Raw, random halves", "Module, random halves", "Module, top $|w|$ genes dropped",
+                                             "Genes kept"], rows, size=r"\scriptsize", colsep="2pt"))
+
+    # Table S37: GSE179609 sensitivity
+    gse = C8["Rest"]["gse179609_sensitivity"]
+    rows = []
+    for key in gse:
+        sub, var = key.split("|")
+        r = [sub.replace("CD4_", "").replace("Bulk", ""), var.replace("_", " "), str(gse[key]["n"])]
+        for c in C:
+            e = C8[c]["gse179609_sensitivity"][key]
+            r += [pf(e["cons_z"]), pf(e["cons_mod"])]
+        rows.append(" & ".join(r))
+    chunks.append(table(r"GSE179609 external anchor, sensitivity variants: Spearman of the raw $z$-consensus and the module-projected "
+                        r"consensus with the adjusted age coefficients of each subset, for the full sample (all), CMV-negative donors only, "
+                        r"one site only (UPenn), and young vs old without covariate adjustment (binary contrast). $n$: donors.",
+                        "tabS37", "lllcccccc", ["Subset", "Variant", "$n$", "Rest raw", "Rest mod.", "8 h raw", "8 h mod.", "48 h raw", "48 h mod."],
+                        rows, size=r"\scriptsize", colsep="1.6pt"))
+
+    # Table S38: extended envelope summary by tau0 x het
+    env = v8["envelope_ext"]["rows"]
+    rows = []
+    for tau0 in [0.3, 0.45, 0.6, 0.75, 0.9]:
+        for het in [0, 0.4, 0.8]:
+            rs = [r for r in env if abs(r["tau0"] - tau0) < 1e-9 and abs(r["het"] - het) < 1e-9]
+            jp = [r["J_pop"] for r in rs]; jh = [r["J_hat"] for r in rs]; g = [r["oracle_gain"] for r in rs]
+            a1 = [r for r in rs if abs(r["align"] - 1.0) < 1e-9][0]
+            rows.append(" & ".join([f(tau0, 2), f(het, 1), f"{f(min(jp))} to {f(max(jp))}", f"{f(min(jh))} to {f(max(jh))}",
+                                    f"{pf(min(g))} to {pf(max(g))}", f(a1["c_z"]), f(a1["c_or"])]))
+    chunks.append(table(r"Extended design-envelope grid (75 cells: $\tau_0\in\{0.30,0.45,0.60,0.75,0.90\}$, $\eta\in\{0,0.4,0.8\}$, "
+                        r"$a\in\{0,0.25,0.5,0.75,1\}$, four replicates): range over $a$ of the predicted agreement $J_{\mathrm{pop}}$, the "
+                        r"observed mean target-level Spearman $\hat J$, and the oracle inverse-noise-variance gain over the $z$-consensus "
+                        r"($c_{\mathrm{or}}-c_z$); last two columns: $z$-consensus and oracle correlation with the latent truth at $a=1$.",
+                        "tabS38", "llccccc", [r"$\tau_0$", r"$\eta$", r"$J_{\mathrm{pop}}$", r"$\hat J$", "Oracle gain", r"$c_z$ ($a=1$)",
+                                              r"$c_{\mathrm{or}}$ ($a=1$)"], rows, size=r"\scriptsize", colsep="1.8pt"))
+
+    # Table S39: full extended envelope grid
+    rows = []
+    for r in env:
+        rows.append(" & ".join([f(r["tau0"], 2), f(r["het"], 1), f(r["align"], 2), f(r["J_true"]), f(r["J_pop"]), f(r["J_hat"]),
+                                f(r["c_z"]), f(r["c_or"]), pf(r["oracle_gain"])]))
+    chunks.append(table(r"Extended design-envelope grid, all 75 cells (mean over four replicates). $J_{\mathrm{true}}$: noiseless latent "
+                        r"agreement; $J_{\mathrm{pop}}$: agreement predicted from the observed directions; $\hat J$: mean target-level "
+                        r"Spearman; $c_z$: correlation of the $z$-consensus with the latent truth; $c_{\mathrm{or}}$: oracle inverse-noise-variance "
+                        r"consensus; gain $=c_{\mathrm{or}}-c_z$.",
+                        "tabS39", "lllcccccc", [r"$\tau_0$", r"$\eta$", r"$a$", r"$J_{\mathrm{true}}$", r"$J_{\mathrm{pop}}$", r"$\hat J$",
+                                                r"$c_z$", r"$c_{\mathrm{or}}$", "Gain"], rows, size=r"\tiny", colsep="1.5pt",
+                        stretch="0.86"))
 
     OUT.write_text("\n".join(chunks), encoding="utf-8")
     print("wrote", OUT, len(chunks), "blocks")

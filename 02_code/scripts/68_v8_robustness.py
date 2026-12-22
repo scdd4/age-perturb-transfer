@@ -159,6 +159,7 @@ def r1_r2_r8_panel_matrices():
     v4 = json.loads((OUT / "screen_v4.json").read_text())
     v6 = json.loads((OUT / "screen_v6.json").read_text())
     m = json.loads((OUT / "screen_method.json").read_text())
+    p22 = m["panel22"]
     out = []
     for c in CONDS:
         a = v7["conditions"][c]["agreement"]
@@ -183,8 +184,7 @@ def r1_r2_r8_panel_matrices():
     pc = v6["primary_cd4_gse278572"]
     for s in ["Resting-Teff", "Resting-Treg", "Stimulated-Teff", "Stimulated-Treg"]:
         out.append(dict(panel=f"GSE278572 {s}", raw=np.array(pc[s]["mat"]), mod=np.array(pc[s]["mod_mat"])))
-    p22 = m["panel22"]
-    out.append(dict(panel="Freimer 22-target", raw=np.array(p22["raw_mat"]), mod=np.array(p22["module_proj_mat"])))
+    # Freimer 22-target is filled in main() from Y2 as a cross-donor x cross-source matrix (same statistic as Table 2).
     return out
 
 
@@ -211,6 +211,22 @@ def main():
 
     # ---------- R1/R2/R8 on all 13 panel matrices ----------
     panels = r1_r2_r8_panel_matrices()
+    # Freimer 22-target: 6x6 cross-donor x cross-source Spearman matrix (mean over the 6 ordered donor pairs),
+    # identical in definition to panel22["raw_cross_donor_cross_source"] / ["module_proj_cross_donor_cross_source"] in Table 2.
+    Y2 = z["Y2"].astype(float)
+    S22r = Y2 @ W6.T
+    S22m = np.stack([Y2 @ (B.T @ (B @ W6[i])) for i in range(6)], 2)
+
+    def cross_donor_mat(S):
+        M = np.zeros((6, 6))
+        nd = S.shape[0]
+        for i in range(6):
+            for j in range(6):
+                v = [spearmanr(S[d1, :, i], S[d2, :, j]).statistic for d1 in range(nd) for d2 in range(nd) if d1 != d2]
+                M[i, j] = float(np.mean(v))
+        return M
+
+    panels.append(dict(panel="Freimer 22-target", raw=cross_donor_mat(S22r), mod=cross_donor_mat(S22m)))
     rows = []
     for p in panels:
         for kind in ("raw", "mod"):
@@ -443,7 +459,7 @@ def main():
     g = df.groupby(["tau0", "het", "align"]).agg(J_true=("J_true", "mean"), J_pop=("J_pop", "mean"), J_hat=("J_hat", "mean"),
                                                  c_z=("c_z", "mean"), c_or=("c_or", "mean"), n=("J_true", "size")).reset_index()
     g["oracle_gain"] = (g.c_or - g.c_z).round(4)
-    res["envelope_ext"] = dict(design="60 grid cells (tau0 x het x align) x 4 replicates, top-300 Rest PCs, n=11,287",
+    res["envelope_ext"] = dict(design="75 grid cells (tau0 x het x align) x 4 replicates, top-300 Rest PCs, n=11,287",
                                rows=g.round(4).to_dict("records"))
     # quality at which J_hat ~ 0.15 for align=1 (interpolate)
     res["runtime_s"] = round(time.time() - t0, 1)

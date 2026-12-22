@@ -626,7 +626,7 @@ CD8 SPECIFIC UP & 126 \\
 \scriptsize
 \setlength{\tabcolsep}{2pt}
 \caption{Equal-weight $z$-consensus: target-sampling reliability of the cross-source mean (raw and module-projected), correlation of the consensus with the six sources (minimum and maximum), predicted and observed consensus-versus-single agreement, and predicted and observed mean single-source agreement.}
-\label{tabS32}
+\label{tabS30}
 \begin{tabular}{lcccccccc}
 \toprule
 Condition & $J$ raw & $J$ module & $\rho_{\mathrm{cons}}$ min & $\rho_{\mathrm{cons}}$ max & Pred. cons--single & Obs. cons--single & Pred. mean & Obs. mean \\
@@ -634,6 +634,306 @@ Condition & $J$ raw & $J$ module & $\rho_{\mathrm{cons}}$ min & $\rho_{\mathrm{c
 Rest & 0.182 & 0.866 & 0.060 & 0.769 & 0.511 & 0.525 & 0.128 & 0.151 \\
 Stim8hr & 0.163 & 0.833 & 0.252 & 0.723 & 0.501 & 0.506 & 0.118 & 0.134 \\
 Stim48hr & 0.194 & 0.822 & 0.366 & 0.674 & 0.521 & 0.534 & 0.143 & 0.168 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.8pt}
+\caption{Leave-one-source-out on the Zhu 2026 screen: mean cross-source Spearman (15 pairs) with all six sources and after dropping each of the six sources in turn, for raw and module-projected weights. Last two columns: number of negative pairs among the 15 and effective number of sources (inverse Herfindahl of the eigenvalues of the $6\times6$ correlation matrix).}
+\label{tabS31}
+\begin{tabular}{llcccccccccc}
+\toprule
+Condition & Weights & All six & Drop Zhu & Drop 78840 & Drop D275067 & Drop D271896 & Drop CIMA & Drop SL-frozen & Neg. pairs & $n_{\mathrm{eff}}$ \\
+\midrule
+Rest & raw & 0.151 & 0.296 & 0.135 & 0.075 & 0.117 & 0.194 & 0.091 & 6 & 3.33 \\
+Rest & module & 0.736 & 0.846 & 0.699 & 0.700 & 0.712 & 0.762 & 0.696 & 0 & 1.53 \\
+Stim8hr & raw & 0.134 & 0.197 & 0.117 & 0.075 & 0.155 & 0.172 & 0.086 & 5 & 3.33 \\
+Stim8hr & module & 0.665 & 0.784 & 0.619 & 0.623 & 0.647 & 0.706 & 0.608 & 0 & 1.66 \\
+Stim48hr & raw & 0.168 & 0.216 & 0.140 & 0.130 & 0.202 & 0.192 & 0.127 & 5 & 3.41 \\
+Stim48hr & module & 0.673 & 0.779 & 0.627 & 0.633 & 0.661 & 0.717 & 0.619 & 0 & 1.66 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Panel-level leave-one-source-out: for each of the 13 panels and raw / module-projected weights, the full six-source mean, the range of the mean after dropping one source (six values), the effective number of sources, and the mean agreement within source half A (Zhu, GSE275067, CIMA) and half B (GSE78840, GSE271896, SoundLife frozen). The Freimer row uses the cross-donor $\times$ cross-source statistic of Table 2 of the main text.}
+\label{tabS32}
+\begin{tabular}{llcccccc}
+\toprule
+Panel & Weights & Mean & LOO min & LOO max & $n_{\mathrm{eff}}$ & Half A & Half B \\
+\midrule
+Zhu 2026 Rest & raw & 0.151 & 0.075 & 0.296 & 3.33 & 0.000 & 0.368 \\
+Zhu 2026 Rest & module & 0.736 & 0.696 & 0.846 & 1.53 & 0.621 & 0.955 \\
+Zhu 2026 Stim8hr & raw & 0.134 & 0.075 & 0.197 & 3.33 & 0.132 & 0.276 \\
+Zhu 2026 Stim8hr & module & 0.665 & 0.608 & 0.784 & 1.66 & 0.552 & 0.951 \\
+Zhu 2026 Stim48hr & raw & 0.168 & 0.127 & 0.216 & 3.41 & 0.143 & 0.257 \\
+Zhu 2026 Stim48hr & module & 0.673 & 0.619 & 0.779 & 1.66 & 0.568 & 0.938 \\
+GSE271788 bulk KO & raw & 0.077 & 0.019 & 0.233 & 3.23 & 0.141 & $-0.060$ \\
+GSE271788 bulk KO & module & 0.571 & 0.509 & 0.670 & 1.94 & 0.497 & 0.788 \\
+GSE218985 CD8 CRISPRi & raw & 0.271 & 0.179 & 0.465 & 2.87 & 0.615 & $-0.066$ \\
+GSE218985 CD8 CRISPRi & module & 0.804 & 0.771 & 0.894 & 1.38 & 0.770 & 0.926 \\
+GSE314342 bulk arrayed & raw & $-0.032$ & $-0.093$ & 0.023 & 3.19 & 0.361 & 0.267 \\
+GSE314342 bulk arrayed & module & 0.548 & 0.483 & 0.668 & 2.06 & 0.378 & 0.750 \\
+GSE249595 Jurkat untreated & raw & 0.160 & 0.106 & 0.223 & 4.19 & 0.285 & 0.140 \\
+GSE249595 Jurkat untreated & module & 0.786 & 0.751 & 0.866 & 1.42 & 0.717 & 0.937 \\
+GSE249595 Jurkat activated & raw & 0.184 & 0.130 & 0.261 & 4.00 & 0.332 & 0.151 \\
+GSE249595 Jurkat activated & module & 0.823 & 0.793 & 0.895 & 1.34 & 0.760 & 0.953 \\
+GSE278572 Resting-Teff & raw & 0.100 & 0.006 & 0.252 & 2.53 & $-0.033$ & $-0.036$ \\
+GSE278572 Resting-Teff & module & 0.793 & 0.758 & 0.924 & 1.38 & 0.691 & 0.953 \\
+GSE278572 Resting-Treg & raw & 0.276 & 0.210 & 0.362 & 3.38 & 0.307 & 0.125 \\
+GSE278572 Resting-Treg & module & 0.771 & 0.737 & 0.852 & 1.47 & 0.697 & 0.869 \\
+GSE278572 Stimulated-Teff & raw & 0.211 & 0.137 & 0.381 & 3.13 & 0.223 & 0.021 \\
+GSE278572 Stimulated-Teff & module & 0.602 & 0.549 & 0.695 & 1.91 & 0.508 & 0.746 \\
+GSE278572 Stimulated-Treg & raw & 0.455 & 0.401 & 0.621 & 2.38 & 0.521 & 0.323 \\
+GSE278572 Stimulated-Treg & module & 0.609 & 0.545 & 0.693 & 1.85 & 0.572 & 0.724 \\
+Freimer 22-target & raw & 0.138 & 0.102 & 0.189 & 2.92 & 0.099 & 0.146 \\
+Freimer 22-target & module & 0.343 & 0.302 & 0.422 & 2.09 & 0.278 & 0.534 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Split-half sources: mean cross-source Spearman within half A (Zhu, GSE275067, CIMA) and half B (GSE78840, GSE271896, SoundLife frozen) for raw and module-projected weights. Across the 13 panels the half-A and half-B means correlate at Spearman -0.0604 (raw) and 0.5585 (module); overall means: raw A 0.240, B 0.147; module A 0.585, B 0.848.}
+\label{tabS33}
+\begin{tabular}{lcccc}
+\toprule
+Panel & Raw half A & Raw half B & Module half A & Module half B \\
+\midrule
+Zhu 2026 Rest & 0.000 & 0.368 & 0.621 & 0.955 \\
+Zhu 2026 Stim8hr & 0.132 & 0.276 & 0.552 & 0.951 \\
+Zhu 2026 Stim48hr & 0.143 & 0.257 & 0.568 & 0.938 \\
+GSE271788 bulk KO & 0.141 & $-0.060$ & 0.497 & 0.788 \\
+GSE218985 CD8 CRISPRi & 0.615 & $-0.066$ & 0.770 & 0.926 \\
+GSE314342 bulk arrayed & 0.361 & 0.267 & 0.378 & 0.750 \\
+GSE249595 Jurkat untreated & 0.285 & 0.140 & 0.717 & 0.937 \\
+GSE249595 Jurkat activated & 0.332 & 0.151 & 0.760 & 0.953 \\
+GSE278572 Resting-Teff & $-0.033$ & $-0.036$ & 0.691 & 0.953 \\
+GSE278572 Resting-Treg & 0.307 & 0.125 & 0.697 & 0.869 \\
+GSE278572 Stimulated-Teff & 0.223 & 0.021 & 0.508 & 0.746 \\
+GSE278572 Stimulated-Treg & 0.521 & 0.323 & 0.572 & 0.724 \\
+Freimer 22-target & 0.099 & 0.146 & 0.278 & 0.534 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Rank-$k$ projection of the centred weight vectors: each weight is replaced by the mean weight plus its projection on the top-$k$ principal directions of the $6\times5{,}116$ weight matrix ($k=6$ is the full weights), mean cross-source Spearman per condition. The top-1 direction (the common axis) alone gives 0.49--0.55.}
+\label{tabS34}
+\begin{tabular}{llc}
+\toprule
+Condition & $k$ & Mean \\
+\midrule
+Rest & 1 & 0.518 \\
+Rest & 2 & 0.327 \\
+Rest & 3 & 0.263 \\
+Rest & 4 & 0.197 \\
+Rest & 5 & 0.195 \\
+Rest & 6 & 0.151 \\
+Stim8hr & 1 & 0.487 \\
+Stim8hr & 2 & 0.317 \\
+Stim8hr & 3 & 0.238 \\
+Stim8hr & 4 & 0.182 \\
+Stim8hr & 5 & 0.173 \\
+Stim8hr & 6 & 0.134 \\
+Stim48hr & 1 & 0.551 \\
+Stim48hr & 2 & 0.384 \\
+Stim48hr & 3 & 0.304 \\
+Stim48hr & 4 & 0.227 \\
+Stim48hr & 5 & 0.211 \\
+Stim48hr & 6 & 0.168 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Weight truncation: each source keeps only the top-$q$ fraction of genes by $|w|$ (renormalised); mean cross-source Spearman for raw weights and after module projection of the truncated weights.}
+\label{tabS35}
+\begin{tabular}{lcccccc}
+\toprule
+$q$ & Rest raw & Rest mod. & 8 h raw & 8 h mod. & 48 h raw & 48 h mod. \\
+\midrule
+0.005 & 0.263 & 0.673 & 0.204 & 0.621 & 0.233 & 0.633 \\
+0.01 & 0.231 & 0.695 & 0.188 & 0.645 & 0.200 & 0.664 \\
+0.02 & 0.261 & 0.739 & 0.211 & 0.682 & 0.228 & 0.694 \\
+0.05 & 0.266 & 0.738 & 0.224 & 0.668 & 0.223 & 0.676 \\
+0.1 & 0.238 & 0.724 & 0.193 & 0.658 & 0.201 & 0.668 \\
+0.2 & 0.205 & 0.724 & 0.173 & 0.653 & 0.203 & 0.664 \\
+0.5 & 0.166 & 0.742 & 0.143 & 0.673 & 0.178 & 0.681 \\
+1.0 & 0.151 & 0.736 & 0.134 & 0.665 & 0.168 & 0.673 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Gene-subset sensitivity. Random gene halves: 100 draws of 50\% of the 5,116 axis genes (same subset for all sources); mean (SD) [range] of the raw and module-projected cross-source mean. Low-weight genes dropped: within each module the 50\% of genes with the largest summed $|w|$ over sources are removed and the module mean recomputed on the remaining genes (last column: number of genes kept).}
+\label{tabS36}
+\begin{tabular}{lccc c}
+\toprule
+Condition & Raw, random halves & Module, random halves & Module, top $|w|$ genes dropped & Genes kept \\
+\midrule
+Rest & 0.168 (0.036) [0.070, 0.256] & 0.759 (0.060) [0.604, 0.869] & 0.283 & 4,828 \\
+Stim8hr & 0.147 (0.030) [0.087, 0.212] & 0.699 (0.061) [0.528, 0.827] & 0.219 & 4,828 \\
+Stim48hr & 0.179 (0.042) [0.090, 0.262] & 0.713 (0.052) [0.544, 0.860] & 0.235 & 4,828 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.6pt}
+\caption{GSE179609 external anchor, sensitivity variants: Spearman of the raw $z$-consensus and the module-projected consensus with the adjusted age coefficients of each subset, for the full sample (all), CMV-negative donors only, one site only (UPenn), and young vs old without covariate adjustment (binary contrast). $n$: donors.}
+\label{tabS37}
+\begin{tabular}{lllcccccc}
+\toprule
+Subset & Variant & $n$ & Rest raw & Rest mod. & 8 h raw & 8 h mod. & 48 h raw & 48 h mod. \\
+\midrule
+Naive & all & 17 & $-0.024$ & $-0.023$ & $-0.024$ & $-0.037$ & $-0.019$ & $-0.021$ \\
+Naive & cmv negative & 8 & $-0.015$ & $-0.013$ & $-0.027$ & $-0.033$ & $-0.021$ & $-0.022$ \\
+Naive & UPenn only & 12 & $-0.023$ & $-0.025$ & $-0.024$ & $-0.040$ & $-0.019$ & $-0.022$ \\
+Naive & young vs old no cov & 17 & $-0.033$ & $-0.013$ & $-0.018$ & $-0.031$ & $-0.032$ & $-0.025$ \\
+NonNaive & all & 18 & $-0.005$ & $-0.012$ & $-0.008$ & $-0.037$ & $+0.011$ & $+0.004$ \\
+NonNaive & cmv negative & 8 & $-0.013$ & $-0.012$ & $-0.021$ & $-0.028$ & $-0.003$ & $-0.002$ \\
+NonNaive & UPenn only & 12 & $-0.011$ & $-0.015$ & $-0.015$ & $-0.042$ & $+0.007$ & $+0.002$ \\
+NonNaive & young vs old no cov & 18 & $-0.019$ & $-0.031$ & $-0.024$ & $-0.058$ & $+0.002$ & $-0.005$ \\
+Treg & all & 17 & $-0.009$ & $-0.012$ & $-0.009$ & $-0.027$ & $-0.001$ & $+0.001$ \\
+Treg & cmv negative & 8 & $-0.016$ & $-0.022$ & $-0.015$ & $-0.035$ & $-0.009$ & $-0.014$ \\
+Treg & UPenn only & 12 & $-0.013$ & $-0.019$ & $-0.007$ & $-0.028$ & $-0.003$ & $-0.001$ \\
+Treg & young vs old no cov & 17 & $-0.013$ & $+0.000$ & $+0.004$ & $+0.000$ & $+0.004$ & $+0.006$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.8pt}
+\caption{Extended design-envelope grid (75 cells: $\tau_0\in\{0.30,0.45,0.60,0.75,0.90\}$, $\eta\in\{0,0.4,0.8\}$, $a\in\{0,0.25,0.5,0.75,1\}$, four replicates): range over $a$ of the predicted agreement $J_{\mathrm{pop}}$, the observed mean target-level Spearman $\hat J$, and the oracle inverse-noise-variance gain over the $z$-consensus ($c_{\mathrm{or}}-c_z$); last two columns: $z$-consensus and oracle correlation with the latent truth at $a=1$.}
+\label{tabS38}
+\begin{tabular}{llccccc}
+\toprule
+$\tau_0$ & $\eta$ & $J_{\mathrm{pop}}$ & $\hat J$ & Oracle gain & $c_z$ ($a=1$) & $c_{\mathrm{or}}$ ($a=1$) \\
+\midrule
+0.30 & 0.0 & $-0.010$ to 0.086 & $-0.009$ to 0.076 & $-0.005$ to $+0.000$ & 0.208 & 0.208 \\
+0.30 & 0.4 & 0.011 to 0.053 & 0.000 to 0.064 & $+0.004$ to $+0.079$ & 0.303 & 0.382 \\
+0.30 & 0.8 & $-0.009$ to 0.115 & $-0.004$ to 0.114 & $+0.041$ to $+0.261$ & 0.332 & 0.417 \\
+0.45 & 0.0 & 0.013 to 0.201 & $-0.006$ to 0.194 & $-0.013$ to $+0.000$ & 0.487 & 0.487 \\
+0.45 & 0.4 & 0.008 to 0.295 & 0.016 to 0.300 & $+0.030$ to $+0.086$ & 0.640 & 0.685 \\
+0.45 & 0.8 & $-0.024$ to 0.111 & $-0.017$ to 0.124 & $+0.117$ to $+0.277$ & 0.448 & 0.725 \\
+0.60 & 0.0 & 0.008 to 0.353 & 0.005 to 0.343 & $-0.013$ to $+0.000$ & 0.770 & 0.770 \\
+0.60 & 0.4 & 0.014 to 0.390 & 0.011 to 0.381 & $+0.009$ to $+0.153$ & 0.793 & 0.946 \\
+0.60 & 0.8 & $-0.024$ to 0.392 & $-0.022$ to 0.385 & $+0.072$ to $+0.201$ & 0.727 & 0.851 \\
+0.75 & 0.0 & $-0.025$ to 0.513 & $-0.008$ to 0.520 & $-0.019$ to $+0.000$ & 0.899 & 0.899 \\
+0.75 & 0.4 & $-0.009$ to 0.500 & 0.007 to 0.499 & $-0.037$ to $+0.105$ & 0.889 & 0.994 \\
+0.75 & 0.8 & 0.025 to 0.421 & 0.012 to 0.435 & $+0.041$ to $+0.159$ & 0.860 & 0.994 \\
+0.90 & 0.0 & 0.022 to 0.790 & 0.006 to 0.786 & $-0.029$ to $+0.000$ & 0.971 & 0.971 \\
+0.90 & 0.4 & $-0.014$ to 0.620 & $-0.000$ to 0.611 & $-0.063$ to $+0.076$ & 0.916 & 0.992 \\
+0.90 & 0.8 & $-0.006$ to 0.462 & $-0.007$ to 0.464 & $+0.066$ to $+0.142$ & 0.874 & 0.987 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\tiny
+\renewcommand{\arraystretch}{0.86}
+\setlength{\tabcolsep}{1.5pt}
+\caption{Extended design-envelope grid, all 75 cells (mean over four replicates). $J_{\mathrm{true}}$: noiseless latent agreement; $J_{\mathrm{pop}}$: agreement predicted from the observed directions; $\hat J$: mean target-level Spearman; $c_z$: correlation of the $z$-consensus with the latent truth; $c_{\mathrm{or}}$: oracle inverse-noise-variance consensus; gain $=c_{\mathrm{or}}-c_z$.}
+\label{tabS39}
+\begin{tabular}{lllcccccc}
+\toprule
+$\tau_0$ & $\eta$ & $a$ & $J_{\mathrm{true}}$ & $J_{\mathrm{pop}}$ & $\hat J$ & $c_z$ & $c_{\mathrm{or}}$ & Gain \\
+\midrule
+0.30 & 0.0 & 0.00 & 0.004 & $-0.010$ & $-0.009$ & 0.102 & 0.101 & $-0.001$ \\
+0.30 & 0.0 & 0.25 & 0.239 & $-0.006$ & $-0.000$ & 0.164 & 0.159 & $-0.005$ \\
+0.30 & 0.0 & 0.50 & 0.439 & 0.029 & 0.035 & 0.170 & 0.169 & $-0.001$ \\
+0.30 & 0.0 & 0.75 & 0.728 & 0.086 & 0.076 & 0.194 & 0.190 & $-0.004$ \\
+0.30 & 0.0 & 1.00 & 1.000 & 0.072 & 0.070 & 0.208 & 0.208 & $+0.000$ \\
+0.30 & 0.4 & 0.00 & 0.036 & 0.035 & 0.017 & 0.104 & 0.111 & $+0.006$ \\
+0.30 & 0.4 & 0.25 & 0.282 & 0.011 & 0.000 & 0.161 & 0.166 & $+0.005$ \\
+0.30 & 0.4 & 0.50 & 0.473 & 0.015 & 0.032 & 0.169 & 0.175 & $+0.006$ \\
+0.30 & 0.4 & 0.75 & 0.743 & 0.053 & 0.049 & 0.220 & 0.224 & $+0.004$ \\
+0.30 & 0.4 & 1.00 & 1.000 & 0.053 & 0.064 & 0.303 & 0.382 & $+0.079$ \\
+0.30 & 0.8 & 0.00 & $-0.017$ & $-0.009$ & $-0.004$ & 0.175 & 0.225 & $+0.050$ \\
+0.30 & 0.8 & 0.25 & 0.198 & 0.006 & 0.006 & 0.203 & 0.296 & $+0.093$ \\
+0.30 & 0.8 & 0.50 & 0.491 & 0.019 & 0.017 & 0.170 & 0.210 & $+0.041$ \\
+0.30 & 0.8 & 0.75 & 0.736 & 0.081 & 0.088 & 0.370 & 0.631 & $+0.261$ \\
+0.30 & 0.8 & 1.00 & 1.000 & 0.115 & 0.114 & 0.332 & 0.417 & $+0.084$ \\
+0.45 & 0.0 & 0.00 & 0.010 & 0.013 & $-0.006$ & 0.224 & 0.219 & $-0.006$ \\
+0.45 & 0.0 & 0.25 & 0.257 & 0.068 & 0.058 & 0.331 & 0.326 & $-0.005$ \\
+0.45 & 0.0 & 0.50 & 0.460 & 0.116 & 0.118 & 0.375 & 0.362 & $-0.013$ \\
+0.45 & 0.0 & 0.75 & 0.703 & 0.124 & 0.141 & 0.440 & 0.436 & $-0.004$ \\
+0.45 & 0.0 & 1.00 & 1.000 & 0.201 & 0.194 & 0.487 & 0.487 & $+0.000$ \\
+0.45 & 0.4 & 0.00 & 0.009 & 0.008 & 0.016 & 0.192 & 0.222 & $+0.030$ \\
+0.45 & 0.4 & 0.25 & 0.239 & 0.045 & 0.048 & 0.384 & 0.452 & $+0.068$ \\
+0.45 & 0.4 & 0.50 & 0.524 & 0.147 & 0.116 & 0.424 & 0.483 & $+0.059$ \\
+0.45 & 0.4 & 0.75 & 0.741 & 0.120 & 0.124 & 0.505 & 0.592 & $+0.086$ \\
+0.45 & 0.4 & 1.00 & 1.000 & 0.295 & 0.300 & 0.640 & 0.685 & $+0.045$ \\
+0.45 & 0.8 & 0.00 & $-0.015$ & $-0.024$ & $-0.017$ & 0.270 & 0.402 & $+0.132$ \\
+0.45 & 0.8 & 0.25 & 0.211 & 0.028 & 0.031 & 0.347 & 0.464 & $+0.117$ \\
+0.45 & 0.8 & 0.50 & 0.435 & 0.096 & 0.105 & 0.533 & 0.734 & $+0.201$ \\
+0.45 & 0.8 & 0.75 & 0.752 & 0.111 & 0.124 & 0.545 & 0.696 & $+0.151$ \\
+0.45 & 0.8 & 1.00 & 1.000 & 0.099 & 0.099 & 0.448 & 0.725 & $+0.277$ \\
+0.60 & 0.0 & 0.00 & $-0.016$ & 0.008 & 0.005 & 0.409 & 0.396 & $-0.013$ \\
+0.60 & 0.0 & 0.25 & 0.237 & 0.085 & 0.078 & 0.548 & 0.540 & $-0.008$ \\
+0.60 & 0.0 & 0.50 & 0.443 & 0.132 & 0.153 & 0.602 & 0.592 & $-0.010$ \\
+0.60 & 0.0 & 0.75 & 0.723 & 0.229 & 0.247 & 0.676 & 0.671 & $-0.004$ \\
+0.60 & 0.0 & 1.00 & 1.000 & 0.353 & 0.343 & 0.770 & 0.770 & $+0.000$ \\
+0.60 & 0.4 & 0.00 & 0.018 & 0.014 & 0.011 & 0.495 & 0.518 & $+0.023$ \\
+0.60 & 0.4 & 0.25 & 0.225 & 0.062 & 0.064 & 0.616 & 0.625 & $+0.009$ \\
+0.60 & 0.4 & 0.50 & 0.474 & 0.152 & 0.172 & 0.682 & 0.759 & $+0.077$ \\
+0.60 & 0.4 & 0.75 & 0.704 & 0.160 & 0.167 & 0.587 & 0.658 & $+0.070$ \\
+0.60 & 0.4 & 1.00 & 1.000 & 0.390 & 0.381 & 0.793 & 0.946 & $+0.153$ \\
+0.60 & 0.8 & 0.00 & $-0.030$ & $-0.024$ & $-0.022$ & 0.415 & 0.486 & $+0.072$ \\
+0.60 & 0.8 & 0.25 & 0.249 & 0.045 & 0.043 & 0.422 & 0.537 & $+0.115$ \\
+0.60 & 0.8 & 0.50 & 0.472 & 0.110 & 0.126 & 0.597 & 0.691 & $+0.095$ \\
+0.60 & 0.8 & 0.75 & 0.718 & 0.183 & 0.184 & 0.697 & 0.898 & $+0.201$ \\
+0.60 & 0.8 & 1.00 & 1.000 & 0.392 & 0.385 & 0.727 & 0.851 & $+0.124$ \\
+0.75 & 0.0 & 0.00 & $-0.004$ & $-0.025$ & $-0.008$ & 0.658 & 0.639 & $-0.019$ \\
+0.75 & 0.0 & 0.25 & 0.228 & 0.124 & 0.117 & 0.807 & 0.796 & $-0.011$ \\
+0.75 & 0.0 & 0.50 & 0.477 & 0.256 & 0.267 & 0.847 & 0.843 & $-0.004$ \\
+0.75 & 0.0 & 0.75 & 0.777 & 0.461 & 0.450 & 0.900 & 0.900 & $-0.001$ \\
+0.75 & 0.0 & 1.00 & 1.000 & 0.513 & 0.520 & 0.899 & 0.899 & $+0.000$ \\
+0.75 & 0.4 & 0.00 & $-0.001$ & $-0.009$ & 0.007 & 0.581 & 0.543 & $-0.037$ \\
+0.75 & 0.4 & 0.25 & 0.240 & 0.121 & 0.121 & 0.731 & 0.719 & $-0.013$ \\
+0.75 & 0.4 & 0.50 & 0.499 & 0.323 & 0.307 & 0.827 & 0.863 & $+0.037$ \\
+0.75 & 0.4 & 0.75 & 0.740 & 0.363 & 0.370 & 0.878 & 0.924 & $+0.047$ \\
+0.75 & 0.4 & 1.00 & 1.000 & 0.500 & 0.499 & 0.889 & 0.994 & $+0.105$ \\
+0.75 & 0.8 & 0.00 & 0.038 & 0.025 & 0.012 & 0.474 & 0.589 & $+0.115$ \\
+0.75 & 0.8 & 0.25 & 0.239 & 0.078 & 0.091 & 0.622 & 0.663 & $+0.041$ \\
+0.75 & 0.8 & 0.50 & 0.479 & 0.118 & 0.126 & 0.635 & 0.744 & $+0.109$ \\
+0.75 & 0.8 & 0.75 & 0.752 & 0.149 & 0.165 & 0.572 & 0.731 & $+0.159$ \\
+0.75 & 0.8 & 1.00 & 1.000 & 0.421 & 0.435 & 0.860 & 0.994 & $+0.134$ \\
+0.90 & 0.0 & 0.00 & 0.001 & 0.022 & 0.006 & 0.858 & 0.829 & $-0.029$ \\
+0.90 & 0.0 & 0.25 & 0.227 & 0.175 & 0.185 & 0.946 & 0.932 & $-0.014$ \\
+0.90 & 0.0 & 0.50 & 0.433 & 0.364 & 0.346 & 0.949 & 0.948 & $-0.001$ \\
+0.90 & 0.0 & 0.75 & 0.712 & 0.545 & 0.568 & 0.970 & 0.969 & $-0.001$ \\
+0.90 & 0.0 & 1.00 & 1.000 & 0.790 & 0.786 & 0.971 & 0.971 & $+0.000$ \\
+0.90 & 0.4 & 0.00 & 0.004 & $-0.014$ & $-0.000$ & 0.684 & 0.621 & $-0.063$ \\
+0.90 & 0.4 & 0.25 & 0.243 & 0.137 & 0.154 & 0.836 & 0.811 & $-0.025$ \\
+0.90 & 0.4 & 0.50 & 0.464 & 0.310 & 0.294 & 0.861 & 0.875 & $+0.014$ \\
+0.90 & 0.4 & 0.75 & 0.734 & 0.446 & 0.427 & 0.891 & 0.955 & $+0.064$ \\
+0.90 & 0.4 & 1.00 & 1.000 & 0.620 & 0.611 & 0.916 & 0.992 & $+0.076$ \\
+0.90 & 0.8 & 0.00 & 0.004 & $-0.006$ & $-0.007$ & 0.523 & 0.591 & $+0.068$ \\
+0.90 & 0.8 & 0.25 & 0.217 & 0.066 & 0.081 & 0.655 & 0.723 & $+0.068$ \\
+0.90 & 0.8 & 0.50 & 0.475 & 0.174 & 0.174 & 0.702 & 0.844 & $+0.142$ \\
+0.90 & 0.8 & 0.75 & 0.727 & 0.406 & 0.406 & 0.880 & 0.946 & $+0.066$ \\
+0.90 & 0.8 & 1.00 & 1.000 & 0.462 & 0.464 & 0.874 & 0.987 & $+0.112$ \\
 \bottomrule
 \end{tabular}
 \end{table}

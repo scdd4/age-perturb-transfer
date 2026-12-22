@@ -29,7 +29,7 @@ a closed-form metric prediction, module-basis repair and a design envelope}}
 \begin{document}
 \maketitle
 
-\noindent This supplement accompanies the main text. Section S1 gives protocol details on the Zhu 2026 CD4$^+$ T-cell screen (nulls, weight schemes, target QC strata, metric alignment, covariance spectrum and variance decomposition). Section S2 collects the further perturbation panels (per-donor and per-estimator statistics, cross-screen target-level correlations, single-target orthogonal tests, FACS phenotype readouts and robustness checks). Section S3 gives the target-sampling reliability analysis, Section S4 the empirical-Bayes consensus path and the external age-cohort anchor, Section S5 the design-envelope simulation grid, Section S6 the \texttt{apt} toolkit, and Section S7 the data accessions. All tables S1--S30 are generated directly from the stored result tables (\texttt{screen\_v3.json}--\texttt{screen\_v7.json}, \texttt{screen\_protocol.json}, \texttt{screen\_method.json}) by \texttt{02\_code/scripts/66\_ismb\_supp.py}; all values are copied, not re-estimated. Mean correlations are means over the 15 off-diagonal pairs of the six age signatures unless stated otherwise.
+\noindent This supplement accompanies the main text. Section S1 gives protocol details on the Zhu 2026 CD4$^+$ T-cell screen (nulls, weight schemes, target QC strata, metric alignment, covariance spectrum and variance decomposition). Section S2 collects the further perturbation panels (per-donor and per-estimator statistics, cross-screen target-level correlations, single-target orthogonal tests, FACS phenotype readouts and robustness checks). Section S3 gives the target-sampling reliability analysis, Section S4 the empirical-Bayes consensus path and the external age-cohort anchor, Section S5 the design-envelope simulation grid, Section S6 the robustness and sensitivity analyses (leave-one-source-out, split-half sources, weight-subspace rank, weight truncation, gene subsets, anchor subsets and an extended envelope grid), Section S7 the \texttt{apt} toolkit, and Section S8 the data accessions. Tables S1--S39 are generated directly from the stored result tables (\texttt{screen\_v3.json}--\texttt{screen\_v8.json}, \texttt{screen\_protocol.json}, \texttt{screen\_method.json}) by \texttt{02\_code/scripts/66\_ismb\_supp.py}; all values are copied, not re-estimated. Tables S40 and S41 are hand-written. Mean correlations are means over the 15 off-diagonal pairs of the six age signatures unless stated otherwise.
 
 \section{Evaluation protocol on the Zhu 2026 screen}
 
@@ -85,21 +85,45 @@ Table~\ref{tabS21} gives the GSE179609 anchor in detail: donors per group, mean 
 
 Table~\ref{tabS23} gives the 24 grid cells. $J_{\mathrm{true}}$ is the noiseless latent agreement; $J_{\mathrm{pop}}$ the agreement predicted from the observed directions through $(6/\pi)\arcsin(r/2)$; $\hat J$ the mean target-level Spearman; the bias $\hat J-J_{\mathrm{pop}}$ lies within $\pm 0.026$; the Fisher-$z$ fold SE (0.002--0.006) tracks the bootstrap SD. With $a=0$ (no shared direction) the observed agreement stays at $\approx 0$ for every quality; with $a=0.8$ it rises from 0.06 at $\tau_0=0.35$ to 0.50 at $\tau_0=0.80$ ($\eta=0$). The last four columns compare the correlation with the latent truth of a single source, the equal-weight $z$-consensus, the in-sample empirical-Bayes consensus (its selected $\lambda$ is in the last column) and the oracle inverse-noise-variance weighting; the in-sample EB gain over the $z$-consensus is at most 0.003, while the oracle gains 0.06--0.12 only when quality is heterogeneous ($\eta=0.4$).
 
+\section{Robustness and sensitivity analyses}
+
+The 13-panel summary, the closed-form prediction and the module-basis repair rest on six age signatures. This section asks how far the numbers depend on which sources, weight entries, genes and anchor donors are used. All tables are generated from the stored result table \texttt{screen\_v8.json} by the script \texttt{68\_v8\_robustness.py}.
+
+\subsection{Leave-one-source-out and split-half sources}
+
+Table~\ref{tabS31} drops each of the six signatures in turn on the Zhu screen. Raw agreement is sensitive to single sources: at Rest the six-source mean of 0.151 becomes 0.075 when GSE275067 is dropped and 0.296 when Zhu is dropped (Stim8hr 0.075--0.197, Stim48hr 0.127--0.216), because the 15 pairs contain 5--6 negative pairs (min $-0.55$, max 0.80) that pull the mean down or up depending on which source is removed; the effective number of sources (inverse Herfindahl of the $6\times6$ correlation eigenvalues) is 3.3--3.4. Module-projected agreement is insensitive: 0.696--0.846 at Rest (0.608--0.785, 0.619--0.779 in the stimulated conditions), with no negative pair in any condition and an effective number of sources of 1.5--1.7, i.e.\ the six module-projected signatures load on one dominant axis. Table~\ref{tabS32} repeats this on every panel: raw leave-one-out ranges run from $-0.09$--0.02 (the arrayed bulk screen GSE314342) and 0.02--0.23 (GSE271788) up to 0.40--0.62 (GSE278572 stimulated Treg; 0.10--0.19 on the 22-target panel), while module-projected ranges stay at 0.30--0.42 on the 22-target panel and 0.48--0.92 on the larger panels.
+
+Table~\ref{tabS33} splits the sources into two fixed halves, A (Zhu, GSE275067, CIMA) and B (GSE78840, GSE271896, SoundLife frozen), and computes the mean agreement within each half on every panel. For raw weights the half-A and half-B means of the 13 panels are essentially unrelated (Spearman $-0.06$, Pearson $-0.07$; half-A range $-0.03$ to 0.62, half-B $-0.07$ to 0.37): which panel shows higher raw agreement depends on which half of the sources is used. For module-projected weights the two halves agree on the ordering of panels (Spearman 0.56, Pearson 0.82; half-A 0.28--0.77, half-B 0.53--0.96). Raw agreement is therefore a property of particular source pairs rather than of the panel; the module-projected level is a property of the panel.
+
+\subsection{Weight subspace, weight truncation and gene subsets}
+
+Table~\ref{tabS34}: projecting every weight on the leading principal direction of the centred weight matrix (the common axis of the six signatures) gives 0.49--0.55, more than three times the full raw mean; adding directions lowers the agreement monotonically (Rest 0.518, 0.327, 0.263, 0.197, 0.195, 0.151 for $k=1\ldots6$). A single shared direction among the six signatures therefore already carries most of the raw agreement that exists.
+
+Table~\ref{tabS35}: keeping only the top 0.5--5\% of $|w|$ genes per source (renormalised) raises the raw mean to 0.20--0.27 in every condition and leaves the module-projected mean at 0.62--0.74 (e.g.\ Rest 0.673 at $q=0.005$ and 0.739 at $q=0.02$ versus 0.736 at $q=1$). The module-basis repair does not depend on the bulk of small weights.
+
+Table~\ref{tabS36}: drawing random halves of the 5,116 axis genes (100 draws, same subset for all sources) leaves both levels intact (Rest raw 0.168 $\pm$ 0.036, module 0.759 $\pm$ 0.060; Stim8hr 0.147 / 0.699; Stim48hr 0.179 / 0.713). In contrast, when the 50\% of genes per module with the largest summed $|w|$ are removed and the module means recomputed on the remaining genes, the module-projected mean falls to 0.283 / 0.219 / 0.235 (4,828 genes kept). The module gain is therefore carried by the genes that dominate the signatures, consistent with the truncation result above; it is not a generic averaging effect.
+
+\subsection{Anchor subsets and an extended design envelope}
+
+Table~\ref{tabS37} repeats the GSE179609 anchor test on 12 variants per condition (full sample, CMV-negative donors only, one site only, young versus old without covariate adjustment). Across all 36 condition-variant cells the raw $z$-consensus correlates between $-0.033$ and $+0.011$ with the adjusted age coefficients and the module-projected consensus between $-0.058$ and $+0.006$; no variant produces a positive anchor. The null anchor is not an artefact of the covariate model or of donor composition.
+
+Table~\ref{tabS38} and Table~\ref{tabS39} extend the design-envelope grid to 75 cells ($\tau_0\in\{0.30,0.45,0.60,0.75,0.90\}$, $\eta\in\{0,0.4,0.8\}$, $a\in\{0,0.25,0.5,0.75,1\}$, four replicates; top-300 Rest PCs, $n=11{,}287$). The prediction remains accurate: $|\hat J-J_{\mathrm{pop}}|\le 0.031$ over all cells. With homogeneous sources ($\eta=0$) the oracle inverse-noise-variance weighting never gains more than 0.00 over the $z$-consensus (range $-0.029$ to 0.000). With heterogeneous quality the oracle gain grows with heterogeneity and quality: up to 0.153 at $\eta=0.4$ ($\tau_0=0.60$, $a=1$) and up to 0.277 at $\eta=0.8$ ($\tau_0=0.45$, $a=1$; $c_z$ 0.448 $\to$ $c_{\mathrm{or}}$ 0.725), with positive gains in every $\eta=0.8$ cell (0.041--0.277). The qualitative conclusion of the main text is unchanged and sharpened: an oracle that knows each source's true noise variance would help only when quality differs strongly between sources, a regime that cannot be identified without an external criterion; the in-sample empirical-Bayes shrinkage gains at most 0.003.
+
 \clearpage
-\section*{Supplementary Tables S1--S30}
+\section*{Supplementary Tables S1--S41}
 
 \input{supp_tables.tex}
 
 \clearpage
 \section{The \texttt{apt} toolkit}
 
-The toolkit is a single module, \texttt{apt.py} (336 lines, numpy and scipy only), with command-line subcommands listed in Table~\ref{tabS31}. It is distributed with a unit-test file (\texttt{tests/test\_apt.py}, 70 lines), a \texttt{pyproject.toml} declaring the console script \texttt{apt}, an MIT licence, a synthetic toy example (\texttt{examples/}\allowbreak\texttt{toy\_*}, generated by \texttt{examples/}\allowbreak\texttt{make\_toy.py}) and a real-data example (\texttt{examples/}\allowbreak\texttt{example\_real/}): the 22-target Freimer panel, the six age signatures, the ten CD4 age modules and a 300-target slice of the Zhu 2026 Rest effect matrix. On that slice the subcommands \texttt{matrix} and \texttt{arcsin} reproduce the genome-scale numbers in direction and magnitude (raw mean 0.157, predicted 0.131, pair $r=0.998$; module-projected 0.745, predicted 0.733), so the protocol can be run end-to-end on the example data without downloading the full screen.
+The toolkit is a single module, \texttt{apt.py} (336 lines, numpy and scipy only), with command-line subcommands listed in Table~\ref{tabS41}. It is distributed with a unit-test file (\texttt{tests/test\_apt.py}, 70 lines), a \texttt{pyproject.toml} declaring the console script \texttt{apt}, an MIT licence, a synthetic toy example (\texttt{examples/}\allowbreak\texttt{toy\_*}, generated by \texttt{examples/}\allowbreak\texttt{make\_toy.py}) and a real-data example (\texttt{examples/}\allowbreak\texttt{example\_real/}): the 22-target Freimer panel, the six age signatures, the ten CD4 age modules and a 300-target slice of the Zhu 2026 Rest effect matrix. On that slice the subcommands \texttt{matrix} and \texttt{arcsin} reproduce the genome-scale numbers in direction and magnitude (raw mean 0.157, predicted 0.131, pair $r=0.998$; module-projected 0.745, predicted 0.733), so the protocol can be run end-to-end on the example data without downloading the full screen.
 
 \begin{table}[!htbp]
 \centering
 \small
 \caption{Subcommands of the \texttt{apt} toolkit.}
-\label{tabS31}
+\label{tabS41}
 \begin{tabular}{p{0.16\linewidth}p{0.76\linewidth}}
 \toprule
 Subcommand & Statistic \\
@@ -118,13 +142,13 @@ Subcommand & Statistic \\
 
 \section{Data accessions}
 
-Table~\ref{tabS33} lists the public datasets used. No individual-level data are redistributed; the files in the toolkit's example directory are derived summary matrices.
+Table~\ref{tabS42} lists the public datasets used. No individual-level data are redistributed; the files in the toolkit's example directory are derived summary matrices.
 
 \begin{table}[!htbp]
 \centering
 \scriptsize
 \caption{Public datasets and their role in the analysis.}
-\label{tabS33}
+\label{tabS42}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{p{0.16\linewidth}p{0.46\linewidth}p{0.29\linewidth}}
 \toprule

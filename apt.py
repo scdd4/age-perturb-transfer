@@ -2,8 +2,8 @@
 """apt - age-program perturbation-transfer toolkit.
 
 Reference implementation of the evaluation protocol described in the companion paper
-"Cross-source transfer of age-program perturbation scores: a genome-scale evaluation protocol,
-a closed-form metric prediction, and module-basis repair".
+"Cross-source transfer of age-program perturbation scores: a closed-form metric prediction,
+module-basis repair and a design envelope".
 
 Subcommands (plain .npy/.npz/.csv files; see README):
 
