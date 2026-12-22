@@ -1,0 +1,220 @@
+%% ISMB/ECCB 2027 proceedings submission -- OUP Bioinformatics template (two-column, modern, large)
+%% Compile: pdflatex -> bibtex -> pdflatex -> pdflatex
+%% NOTE TO AUTHORS: replace the author block (\author, \address, \corresp) and the repository URL in the
+%% Availability section with the final values before submission. The URLs below are the reserved project
+%% repositories (to be made public before the submission deadline).
+\documentclass[namedate,unnumsec,webpdf,modern,large]{oup-authoring-template}
+\newcommand{\societylogo}{}
+\graphicspath{{figures/}}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\begin{document}
+
+\journaltitle{Bioinformatics}
+\DOI{doi:10.1093/bioinformatics/xxxxxx}
+\copyrightyear{2027}
+\pubyear{2027}
+\vol{00}
+\issue{0}
+\access{Published: 2027}
+\appnotes{Proceedings Paper}
+\firstpage{1}
+
+\title[Closed-form prediction and module-basis repair of age-program scores]{Cross-source transfer of age-program perturbation scores: a closed-form metric prediction, module-basis repair and a design envelope}
+
+\author[1,$\ast$]{OpenAge Project B}
+\address[1]{\orgdiv{Project B}, \orgname{OpenAge}, \orgaddress{\street{Computational analysis}, \postcode{00000}, \state{Online}, \country{}}\vspace{2pt}}
+\corresp[$\ast$]{Corresponding author. \href{mailto:openage-project@example.org}{openage-project@example.org}}
+
+\abstract{%
+\textbf{Motivation:} Projecting population age-associated expression signatures onto perturbation transcriptomes ranks interventions by an ``age-program score''; whether such rankings reproduce across age-signature sources at genome scale was unknown.
+\textbf{Results:} On the Zhu 2026 CD4$^+$ T-cell genome-scale Perturb-seq (11,287 targets $\times$ 5,116 genes, three conditions) the mean cross-source Spearman among six age signatures is 0.133--0.168 (15 pairs). We show that the pairwise agreement is predicted in closed form, $\rho_{ij}=(6/\pi)\arcsin(r_{ij}/2)$ with $r_{ij}$ the response-covariance inner product of weights ($r=0.994$--$0.999$, RMSE 0.038--0.055), that the scores load on the leading PCs of the response covariance, and that projecting weights on 10 CD4 age modules lifts agreement to 0.665--0.736; the pattern replicates on seven further panels across five platforms. Target-sampling reliability of the cross-source mean is 0.004--0.005 (Fisher-$z$), so the weak agreement is not sampling noise. Reliability-weighted empirical-Bayes consensus and a design-envelope simulation show that shrinking sources toward the consensus cannot be calibrated on the available external anchor, and that observed agreement is governed by the fraction of shared direction among sources rather than by per-source quality.
+\textbf{Availability and Implementation:} The \texttt{apt} toolkit (Python, numpy/scipy; unit tests and example data) is at \url{https://github.com/scdd4/age-perturb-transfer}.
+\textbf{Contact:} \href{mailto:openage-project@example.org}{openage-project@example.org}
+\textbf{Supplementary Information:} Supplementary data are available online.}
+
+\keywords{perturb-seq, transcriptomic age signature, cross-source reproducibility, Spearman correlation, module basis, empirical Bayes}
+
+\maketitle
+
+\section{Introduction}
+
+Population-scale single-cell and array cohorts have produced many gene-level ``age signatures'' \citep{yazar2022,yin2026,zhu2026}. A common downstream use is to project such a weight vector onto a perturbation transcriptome: the inner product of an age-signature weight vector with each perturbation's differential-expression vector assigns every target an \emph{age-program score}, and the targets are then ranked as candidate rejuvenating or ageing interventions. The procedure is attractive because it needs no new experiment, and \citet{zhu2026} used it on primary CD4$^+$ T cells to nominate regulators of age-related programs.
+
+A ranking is only as useful as it is reproducible. If the ranking depends on which age signature is used as the weight vector, or on how the weights are treated, then ``top targets'' are an artefact of an arbitrary choice among correlated signatures. On a 22-target CD4 Perturb-seq panel \citep{freimer2022}, six age signatures agreed only weakly (mean cross-source Spearman 0.138), but 22 targets give wide intervals and cannot distinguish ``weakly reproducible'' from ``source-specific''. The release of genome-scale Perturb-seq differential-expression statistics for CD4$^+$ T cells \citep{zhu2026} makes the question well posed: across $>11{,}000$ targets, how large is the cross-source agreement of age-program rankings, what governs it, and can it be repaired in a principled way?
+
+Here we answer these questions with a genome-scale evaluation protocol and a set of analytical and constructive results. First, we show that cross-source agreement is real but weak (mean Spearman $\approx 0.13$--$0.17$) and is not a sampling artefact. Second, we show that the whole $6\times 6$ matrix of pairwise Spearman correlations is predicted, without free parameters, from the response covariance $C=\mathrm{cov}(A)$ via the bivariate-normal identity $\rho=(6/\pi)\arcsin(r/2)$, and decompose the variance of each score across the covariance eigenbasis. Third, we show that projecting the weights onto an age-module basis lifts agreement to 0.66--0.74 and replicates on seven further perturbation panels spanning five platforms, whereas generic gene-set bases do not. Fourth, we quantify the uncertainty of the cross-source mean by target-sampling reliability, test whether reliability-weighted empirical-Bayes consensus beats the equal-weight consensus on an independent external anchor \citep{zhu2026}, and map, by simulation, which configurations of source quality and shared direction can produce the observed level of agreement. We package the protocol in an open toolkit, \texttt{apt}.
+
+\section{Methods}
+
+\subsection{Perturbation readouts and age signatures}
+
+\paragraph{Genome-scale screen.}
+We use the perturbation $\log$ fold-change layer of the Zhu 2026 CD4$^+$ T-cell genome-scale Perturb-seq \citep{zhu2026} (four healthy donors, 12 samples), split by culture condition into Rest (11,287 targets), Stim8hr (11,415) and Stim48hr (11,281), restricted to the genes shared by all sources (a 5,116-gene axis). This gives, per condition $k$, a signed effect matrix $A_k\in\mathbb{R}^{n_k\times 5116}$ with one row per target and one column per gene. Scores of $K=6$ signatures are $S_k=A_k W^\top$, where row $w_i$ of $W$ is the unit-norm weight vector of signature $i$.
+
+\paragraph{Signatures.}
+Six age signatures are aligned to the axis with positive weights for genes up-regulated with age: the Zhu 2026 CD4 aging signature (derived from OneK1K, \citealp{yazar2022}), GSE78840 (CD4 array, age slope $t$-statistic), SoundLife discovery (GSE275067) and replication (GSE271896) cohorts, CIMA CD4 pseudobulk \citep{yin2026}, and the SoundLife frozen baseline. Two non-age reference vectors (Th2/Th1 polarisation contrasts, from \citealp{zhu2026}) serve as a second, real but non-age program.
+
+\paragraph{Further panels.}
+To test whether the pattern is a property of the protocol rather than of one screen we assembled seven further panels on the same gene axis: the Freimer 22-target CD4 Perturb-seq panel \citep{freimer2022} (three donors); GSE271788 bulk CRISPR knockout in primary CD4$^+$ T cells \citep{weinstock2024} (84 targets, donors 1 and 3 pooled); GSE218985 CD8$^+$ CRISPRi Perturb-seq \citep{mccutcheon2023} (24 targets, three donors pooled); arrayed bulk CRISPRi validation data from GSE314342 \citep{zhu2026} (9 targets, 3--7 donors); GSE249595 Jurkat CRISPRi Perturb-seq \citep{song2025} (5,083 targets across 16 channels; untreated and activated, pseudobulk ridge estimates); and GSE278572 primary CD4 Perturb-CITE-seq \citep{arce2025} (28 targets in each of four states: resting and stimulated effector T and regulatory T cells; 133,149 single-guide cells after QC and hashtag demultiplexing; effect $=$ target minus non-targeting guides). For the Jurkat panel we use three estimators (ridge, an scMAGeCK-like capsule, guide-level deconvolution); they give the same answer (Supplementary Section S2).
+
+\subsection{Evaluation protocol}
+
+\paragraph{Cross-source agreement.}
+For condition $k$ we compute Spearman correlations $\rho_S(s_i,s_j)$ between the target score vectors of each pair of signatures and summarise the $6\times 6$ matrix by its mean over the 15 off-diagonal pairs, $\bar\rho_k$. Uncertainty is assessed by three null/interval devices: a stratified gene permutation (600 draws; the six weight vectors are permuted jointly within $6\times 6$ strata of the control expression mean and SD, preserving the correspondence of weights across signatures), a target-label permutation (200 draws; target order permuted independently per source), and a target bootstrap (1,000 resamples) \citep{efron2001}.
+
+\paragraph{Closed-form prediction.}
+Let $\bar A=A-\mathbf{1}\bar a^\top$ and $C=\bar A^\top\bar A/(n-1)$. If the two score vectors were jointly normal with zero mean under target sampling, the expected Spearman correlation of ranks equals $(6/\pi)\arcsin(r/2)$ where $r$ is the Pearson correlation of the scores (the classical bivariate-normal identity). Writing $r_{ij}=w_i^\top C w_j/\sqrt{(w_i^\top C w_i)(w_j^\top C w_j)}$ gives a parameter-free prediction of each source pair from the weights and the response covariance alone, $\hat\rho_{ij}=(6/\pi)\arcsin(r_{ij}/2)$; the same formula with $w_i$ replaced by the module-projected weights predicts the repaired agreement. We report the Pearson correlation and RMSE across the 15 pairs between the predicted and observed $\rho_{ij}$.
+
+\paragraph{Variance decomposition.}
+With $C=\sum_m\lambda_m v_mv_m^\top$ (eigenvalues $\lambda_m$ descending), the share of the variance of a score $s_i=Aw_i$ carried by the top-$k$ principal components is $\sum_{m\le k}\lambda_m(v_m^\top w_i)^2/\sum_m\lambda_m(v_m^\top w_i)^2$. We also report the participation ratio $(\sum_m\lambda_m)^2/\sum_m\lambda_m^2$ of the spectrum and the share of $\|w_i\|^2$ falling on the top-10 eigenvectors, which measures the direct alignment of the weight vector with the leading response directions.
+
+\paragraph{Module-basis projection.}
+Let $B\in\mathbb{R}^{10\times 5116}$ be the indicator matrix of the ten CD4 age modules (CD4/CD8-shared, memory, naive, CD4-specific and CD8-specific, up and down; 44--126 genes on the axis), rows scaled by $1/\sqrt{|m|}$. The projected weights are $\tilde w_i=B^\top B w_i$, which retain only the module-mean component of each weight vector. Controls are: a random matched-size basis null (200 draws of random gene sets of the same sizes); leave-one-module-out; a shrinkage continuum $(1-\alpha)w_i+\alpha\tilde w_i$ for $\alpha\in\{0,0.25,0.5,0.75,1\}$; tier sensitivity (replicated vs discovery modules); and three generic gene-set libraries (MSigDB Hallmark \citealp{liberzon2015}, Reactome, GO-BP). We also test response-covariance ridge whitening, $w_i(\tau)\propto(C+\tau\,\overline{\mathrm{diag}\,C}\,I)^{-1}w_i$.
+
+\paragraph{Target-sampling reliability.}
+We split the targets into 24 folds, compute $\bar\rho$ within each fold, Fisher-$z$ transform it, and take $\mathrm{SE}=\mathrm{sd}(z_f)/\sqrt{24}$; the resulting estimate $J_{\mathrm{Fisher}}=\tanh(\bar z)$ is compared with the bootstrap SD of $\bar\rho$ over 1,000 target resamples.
+
+\paragraph{Empirical-Bayes consensus.}
+Standardise each source's scores across targets, $e_i$, with standard error $\sigma_i$ estimated from a 1,000-target bootstrap. The shrunk consensus replaces $e_i$ by $g_i=(1-\lambda_i)e_i+\lambda_i\bar e$, $\bar e=K^{-1}\sum_j e_j$, with $\lambda_i=\min(\lambda\,\sigma_i^2/\overline{\sigma^2},1)$ and a global $\lambda\in[0,1]$ ($\lambda=0$: plain $z$-mean). We score the consensus against an external anchor: the Zhu 2026 ageing-prediction regulator coefficients \citep{zhu2026} (2,492--2,518 screen targets per condition), and, independently, the age coefficients of sorted naive, non-naive and regulatory CD4$^+$ T-cell bulk RNA-seq from GSE179609 \citep{giles2022} (adjusted for sex, sequencing batch and location; 4,763 axis genes), which we also use as a seventh source.
+
+\paragraph{Design-envelope simulation.}
+On the top-300 PCs of the Rest covariance spectrum (eigenvalues $\lambda_m$, $n=11{,}287$ simulated targets) we generate six sources with latent PC-basis directions $G_i=\sqrt{a}\,h+\sqrt{1-a}\,\varepsilon_i$ ($h$ shared) and quality $\tau_i=\tau_0\exp(\eta z_i-\eta^2/2)$, clipped to $[0.05,0.99]$, observed directions $W_i=\tau_iG_i+\sqrt{1-\tau_i^2}U_i$, and target scores $s_i=\tau_i(g\odot\sqrt{\lambda})^\top G_i+\sqrt{1-\tau_i^2}(g'\odot\sqrt{\lambda})^\top U_i$ with $g,g'\sim N(0,I)$. For $\tau_0\in\{0.35,0.50,0.65,0.80\}$, heterogeneity $\eta\in\{0,0.4\}$ and shared-direction fraction $a\in\{0,0.5,0.8\}$ (eight replicates), $J_{\mathrm{true}}$ is the noiseless agreement of the latent score directions, $J_{\mathrm{pop}}$ the agreement predicted from the observed directions through $(6/\pi)\arcsin(r/2)$, and $\hat J$ the mean target-level Spearman. We also record the Fisher-$z$ fold SE of $\hat J$ and the target-level correlation of four estimators with the latent truth $T=(g\odot\sqrt\lambda)^\top\bar G$ (the mean latent direction): a single source, the $z$-mean consensus, the EB consensus with $\lambda$ chosen on the same targets (an optimistic bound), and an oracle inverse-noise-variance weighting, $\sum_i \hat V_i^{-1}z_i/\sum_i\hat V_i^{-1}$ with $\hat V_i$ the per-source noise variance proxy $(1-\tau_i^2)\sum_m\lambda_mG_{im}^2$.
+
+\section{Results}
+
+\subsection{Cross-source agreement at genome scale is real but weak}
+
+On the Zhu 2026 screen the mean cross-source Spearman among the six age signatures is $\bar\rho=0.151$ (Rest), 0.134 (Stim8hr) and 0.168 (Stim48hr) (Table~\ref{tab:main}; Fig.~\ref{fig:overview}a). The values exceed the stratified gene-permutation null (mean 0.009--0.026, $p=0.0017$ in all three conditions) and the target-label permutation null ($p=0.005$), but their absolute size is close to noise: the target-bootstrap 95\% intervals are 0.145--0.158, 0.127--0.141 and 0.160--0.176. Adding the two Th2/Th1 references lowers the 8-source mean to 0.078--0.105. The pairwise matrix is strongly structured rather than uniformly small: the Zhu and CIMA signatures agree (0.29 / 0.73 / 0.68), the SoundLife discovery, replication and frozen vectors form a tight block (0.52--0.80), and the Zhu signature is negatively correlated with GSE275067, GSE271896 and SoundLife ($-0.12$ to $-0.55$). In Rest, weight clipping to $\pm1$, quantile ranking and sign-only treatment lower the mean to 0.08--0.11, whereas keeping the top 1--20\% of $|w|$ genes raises it to 0.21--0.27; stricter target QC lowers the mean further (0.06--0.11 at $\ge 100$ DE genes) while sharpening the source clusters (Supplementary Section S1). The same near-0.15 level is seen on the 22-target Freimer panel (0.138).
+
+\begin{table}[!t]
+\caption{Cross-source agreement and its closed-form prediction on the Zhu 2026 screen (six age signatures, 15 pairs), and target-sampling reliability of the mean. Predictions use $\hat\rho_{ij}=(6/\pi)\arcsin(r_{ij}/2)$ with $C=\mathrm{cov}(A)$.}
+\label{tab:main}
+\small
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep\fill}lccc@{}}
+\toprule
+ & Rest & Stim8hr & Stim48hr \\
+\midrule
+Targets $n_k$ & 11,287 & 11,415 & 11,281 \\
+\midrule
+Observed $\bar\rho$ (raw) & 0.151 & 0.134 & 0.168 \\
+Bootstrap 95\% CI & 0.145--0.158 & 0.127--0.141 & 0.160--0.176 \\
+Predicted $\bar\rho$ (raw) & 0.128 & 0.118 & 0.144 \\
+Pair $r$ (raw) / RMSE & 0.999 / 0.038 & 0.994 / 0.055 & 0.996 / 0.051 \\
+\midrule
+Observed $\bar\rho$ (module) & 0.736 & 0.665 & 0.673 \\
+Predicted $\bar\rho$ (module) & 0.717 & 0.625 & 0.643 \\
+Pair $r$ (module) / RMSE & 1.000 / 0.026 & 0.999 / 0.057 & 1.000 / 0.043 \\
+\midrule
+$J_{\mathrm{Fisher}}$ (SE), raw & 0.183 (0.005) & 0.163 (0.004) & 0.194 (0.005) \\
+$J_{\mathrm{Fisher}}$ (SE), module & 0.866 (0.009) & 0.833 (0.009) & 0.822 (0.008) \\
+Bootstrap SD (raw) & 0.0035 & 0.0037 & 0.0040 \\
+\midrule
+Top-10 PC share of $C$ & 0.162 & 0.156 & 0.153 \\
+Top-300 PC share of $C$ & 0.541 & 0.542 & 0.551 \\
+Participation ratio & 203 & 223 & 236 \\
+\botrule
+\end{tabular*}
+\end{table}
+
+\subsection{The agreement matrix is predicted in closed form from the response covariance}
+
+The covariance $C=\mathrm{cov}(A)$ of the perturbation responses has a slowly decaying spectrum: the top eigenvector carries 4.1--4.3\% of the variance, the top 10 carry 15.3--16.2\%, the top 50 27.4--27.8\% and the top 300 54.1--55.1\%, with a participation ratio of 203--236 out of 5,116 genes (Fig.~\ref{fig:overview}c, inset). The pairwise source agreement is nevertheless almost entirely determined by how the weight vectors sit relative to this covariance: across the 15 pairs and the three conditions, observed Spearman correlations track the parameter-free prediction $(6/\pi)\arcsin(r_{ij}/2)$ with $r=0.994$--$0.999$ and RMSE 0.038--0.055 for raw weights, and $r=0.999$--$1.000$ with RMSE 0.026--0.057 after module projection (Fig.~\ref{fig:overview}b; Table~\ref{tab:main}). Plain Pearson correlation of the weight vectors has essentially no predictive power (correlation with the observed matrix $-0.02$ to $-0.09$). The prediction also holds on the 22-target panel (per-donor $r=0.96$--$0.99$, 0.996 pooled) and on the Jurkat and primary CD4 panels (raw $r=0.96$--$0.999$), whereas on GSE218985 (24 targets) it is weaker ($r=0.90$; predicted mean 0.42 versus observed 0.27), as expected when a handful of pairs is dominated by one or two entries.
+
+The variance decomposition explains the weakness of raw agreement. For the raw signatures, the top 10 PCs of $C$ carry 50--82\% (Rest), 36--91\% (Stim8hr) and 42--79\% (Stim48hr) of $\mathrm{Var}(Aw_i)$, and the top 50 PCs carry 48--95\% across conditions (Fig.~\ref{fig:overview}c). The weight vectors are not themselves aligned with the leading eigenvectors---only 1--18\% of $\|w_i\|^2$ lies on the top-10 PCs---but the covariance metric $C$ reweights them so that the score is dominated by a handful of high-variance response directions. Agreement is therefore controlled by the overlap of the weights in the metric $C$, which for raw signatures is small and sign-mixed; projecting the weights on the age-module basis (next section) changes $w_i$ to $B^\top Bw_i$ and raises the predicted agreement to 0.62--0.72, matching the observed 0.66--0.74.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{ismb_fig1.pdf}
+\figalttext[Overview of cross-source agreement across panels, closed-form prediction and variance decomposition]{Panel a is a dot plot of the mean cross-source Spearman correlation between six age signatures for thirteen perturbation panels: raw signatures (grey circles) lie between minus 0.03 and 0.46, module-projected signatures (coloured squares) rise to 0.55 to 0.83 on every panel. Panel b is a scatter plot of observed versus predicted pairwise Spearman correlations for the three Zhu conditions, 45 points lying on the diagonal. Panel c shows the share of the variance of the age-program score carried by the top-k principal components of the response covariance for raw (grey) and module-projected (blue) signatures as a function of k, with an inset showing the cumulative variance spectrum of the covariance itself.}
+\caption{Weak raw agreement, its closed-form prediction, and the covariance geometry. (a) Mean cross-source Spearman correlation (15 pairs, six age signatures) for raw and module-projected weights across thirteen panels and five platforms. (b) Observed versus predicted source-pair Spearman correlation, $\hat\rho_{ij}=(6/\pi)\arcsin(r_{ij}/2)$, raw weights, three conditions. (c) Share of $\mathrm{Var}(Aw_i)$ carried by the top-$k$ PCs of $C=\mathrm{cov}(A)$ (Rest) for the six raw and six module-projected signatures; inset, cumulative variance share of the top-$k$ PCs of $C$ for the three conditions.}
+\label{fig:overview}
+\end{figure*}
+
+\subsection{Module-basis projection repairs agreement, and the repair replicates across platforms}
+
+Projecting the six signatures on ten CD4 age modules raises the cross-source mean from 0.151 to 0.736 (Rest), 0.134 to 0.665 (Stim8hr) and 0.168 to 0.673 (Stim48hr), with Rest pair values 0.38--1.00. This is not a generic consequence of aggregating genes: a random basis of matched module sizes gives a null mean of $-0.12$ (95th percentile $-0.06$, $p=0.005$), and projecting on MSigDB Hallmark (Rest mean $-0.053$), Reactome ($-0.055$) or GO-BP ($-0.088$) gives no gain. Leaving out any one module still yields 0.60--0.81 (Rest); the shrinkage continuum gives 0.151 $\to$ 0.215 $\to$ 0.324 $\to$ 0.504 $\to$ 0.736 for $\alpha=0,0.25,0.5,0.75,1$; replicated-tier modules alone give 0.797 and discovery-tier modules 0.593; and dropping the two cohorts that defined the modules still gives raw 0.074 and module-projected 0.679. A CD4-only basis (0.827) and a continuous discovery-$\beta$ basis (0.841) are slightly stronger still, while sign-split top-gene bases reach only 0.33--0.49. Response-covariance ridge whitening gives a modest gain (in-sample 0.22--0.27 at Rest), and low-rank SVD reconstruction of $A$ gives no gain.
+
+The same qualitative pattern---weak raw agreement, strong module-projected agreement---holds on every further panel and platform (Fig.~\ref{fig:overview}a): GSE271788 bulk CRISPR knockout 0.077 $\to$ 0.571; GSE218985 CD8$^+$ CRISPRi Perturb-seq 0.270 $\to$ 0.804; arrayed bulk CRISPRi 0.548 from $-0.032$ (bootstrap 95\% CI 0.40--0.69); Jurkat GSE249595 0.167/0.192 $\to$ 0.791/0.828; primary CD4 Perturb-CITE-seq GSE278572 0.10/0.28/0.21/0.46 $\to$ 0.79/0.77/0.60/0.61 across the four states; and the Freimer 22-target panel 0.138 $\to$ 0.343 (Table~\ref{tab:panels}). The closed form predicts the Jurkat pairs at $r=0.999$ (RMSE 0.005--0.014) and the GSE278572 pairs at $r=0.96$--0.98 raw and $0.95$--0.997 module-projected. Three negative results bound the interpretation. Target rankings do not transfer across screens: on the 22 targets shared by Zhu and GSE218985 the raw six-source consensus of one screen correlates $-0.07$ to $-0.13$ with the other; on $\sim$4,700 targets shared by Zhu and Jurkat the same-source correlation is $-0.006$ to 0.011 and the top-10 overlap is 0; and the primary CD4 panel's consensus correlates at most 0.41 (raw) and 0.50 (module) with the screen consensus, with only resting Treg reaching $p<0.05$ (module, $\rho=0.46$--$0.50$ in two conditions). On 11 shared targets, however, the GSE218985 and Zhu six-source consensuses agree (Spearman 0.75 / 0.69 / 0.66, $p=0.008$ / 0.018 / 0.035), with KLF2, BHLHE40 and BATF at the bottom in both platforms. FACS-based readouts (IL2RA, CCR7) fail their positive control and provide no validation, and single-target orthogonal perturbations (BATF3 overexpression, BATF knockdown) do not correlate with any signature (Supplementary Section S2). We therefore treat single targets as hypotheses; the reproducible object is the agreement structure itself.
+
+\begin{table}[!t]
+\caption{Cross-source mean Spearman (six age signatures, 15 pairs) for raw and module-projected weights across panels. $n$: number of targets; $n_{\mathrm{don}}$: donors pooled or averaged.}
+\label{tab:panels}
+\small
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep\fill}lccccc@{}}
+\toprule
+Panel & Platform & $n$ & $n_{\mathrm{don}}$ & Raw & Module \\
+\midrule
+Zhu 2026 Rest & Perturb-seq & 11,287 & 4 & 0.151 & 0.736 \\
+Zhu 2026 Stim8hr & Perturb-seq & 11,415 & 4 & 0.134 & 0.665 \\
+Zhu 2026 Stim48hr & Perturb-seq & 11,281 & 4 & 0.168 & 0.673 \\
+GSE271788 & bulk CRISPR-KO & 84 & 2 & 0.077 & 0.571 \\
+GSE218985 & CD8 CRISPRi P-seq & 24 & 3 & 0.270 & 0.804 \\
+GSE314342 & arrayed CRISPRi & 9 & 3--7 & $-0.032$ & 0.548 \\
+GSE249595 untreated & Jurkat CRISPRi & 5,083 & 16 ch. & 0.167 & 0.791 \\
+GSE249595 activated & Jurkat CRISPRi & 5,083 & 16 ch. & 0.192 & 0.828 \\
+GSE278572 resting Teff & Perturb-CITE & 28 & 2 & 0.100 & 0.793 \\
+GSE278572 resting Treg & Perturb-CITE & 28 & 2 & 0.276 & 0.771 \\
+GSE278572 stim. Teff & Perturb-CITE & 28 & 2 & 0.211 & 0.602 \\
+GSE278572 stim. Treg & Perturb-CITE & 28 & 2 & 0.455 & 0.609 \\
+Freimer 22-target & Perturb-seq & 22 & 3 & 0.138 & 0.343 \\
+\botrule
+\end{tabular*}
+\end{table}
+
+\subsection{The weak agreement is precisely estimated; reliability weighting does not help}
+
+Splitting the targets into 24 folds and Fisher-$z$ transforming the cross-source mean gives $J_{\mathrm{Fisher}}=0.183\pm0.005$ (Rest), $0.163\pm0.004$ (Stim8hr) and $0.194\pm0.005$ (Stim48hr), with Wald statistics of 37--39; the bootstrap SD over 1,000 target resamples is 0.0035--0.0040 (Fig.~\ref{fig:consensus}b). The module-projected means have $J=0.866\pm0.009$, $0.833\pm0.009$ and $0.822\pm0.008$. The weak raw agreement is therefore a stable property of the screen's targets and not the product of a few influential targets.
+
+Because the cross-source mean is so precise, a natural question is whether a better combination of the six sources can be built. The equal-weight $z$-mean consensus correlates with the individual sources at 0.06--0.77 (mean 0.51--0.53; predicted single-source mean 0.13 and consensus-versus-single mean 0.51--0.52; Fig.~\ref{fig:consensus}a) and correlates with the Zhu 2026 ageing-prediction regulator coefficients at 0.402 / 0.407 / 0.398 (raw) and 0.407 / 0.416 / 0.433 (module-projected consensus); the mean single-source correlation with the anchor is 0.20--0.21. Down-weighting low-reliability sources through the empirical-Bayes scheme does not improve on this: as $\lambda$ moves from 0 to 1, the anchor correlation of the raw consensus falls from 0.402 to 0.372 in every condition (0.407 to 0.378 for Stim8hr; 0.398 to 0.369 for Stim48hr), with the best $\lambda=0$ everywhere (Fig.~\ref{fig:consensus}c). Although reliability weighting raises the predicted cross-source agreement of the weighted scores (predicted mean 0.13 $\to$ 0.53 $\to$ 0.82 for $\lambda=0,0.5,1$; observed 0.15 $\to$ 0.56 $\to$ 0.83 at Rest), the gain is agreement on the dominant directions the sources already share, not agreement with the external criterion: it shrinks every source toward the consensus, raising pairwise correlations without making the consensus more aligned with the anchor. Top-50 overlap with the anchor's strongest coefficients is 0 for the consensus at every $\lambda$.
+
+\subsection{An independent age cohort does not anchor the screen scores}
+
+The six signatures are not independent: several share cohorts or processing. We therefore used an independent CD4$^+$ T-cell age cohort with sorted subsets, GSE179609 \citep{giles2022} (naive 9 young vs 8 old, non-naive 9 vs 9, regulatory T 9 vs 8 donors), adjusting for sex, batch and location. Its age coefficients correlate with the six signatures (mean $\rho$ 0.19, 0.16 and 0.17 across the three subsets; single signatures up to 0.45), confirming that it measures an age program. Its correlation with the screen scores is nevertheless null: the raw $z$-consensus correlates $-0.024$ ($p=0.10$) in naive cells, $-0.005$ ($p=0.73$) in non-naive and $-0.009$ ($p=0.55$) in Treg; the module-projected consensus $-0.023$, $-0.012$ and $-0.012$; and across the two stimulated conditions $|\rho|\le 0.04$, small negative values that reach $p<0.01$ only for the module-projected consensus in naive and non-naive cells (Fig.~\ref{fig:consensus}d). Adding the cohort's age coefficient as a seventh source raises the module-projected cross-source mean from 0.736 to 0.773 (Rest; 0.665 to 0.710, 0.673 to 0.718) because it agrees with the existing sources at the module level (mean $\rho$ 0.81--0.86). Gene-level alignment with an external age cohort therefore does not imply, and here does not produce, transfer of the perturbation ranking.
+
+\subsection{A design envelope for cross-source agreement}
+
+To interpret an observed mean agreement of $\sim$0.15 we simulated six sources on the top-300 PCs of the Rest spectrum across a grid of per-source quality $\tau_0$, quality heterogeneity $\eta$ and shared-direction fraction $a$ (Fig.~\ref{fig:consensus}e,f). Three results emerge. (i) When sources share no direction ($a=0$), both the latent and the observed agreement are $\approx 0$ regardless of quality: even six high-quality sources ($\tau_0=0.8$) with independent directions give $J_{\mathrm{pop}}\approx 0.00$. (ii) When a shared direction exists ($a=0.8$), the latent agreement is high (0.76--0.80) at every quality, but the observed agreement rises steeply with quality, from 0.06 at $\tau_0=0.35$ to 0.50 at $\tau_0=0.80$ ($\eta=0$; 0.10 to 0.40 with $\eta=0.4$). The observed 0.15 is thus compatible with sources of moderate quality ($\tau_0\approx 0.45$) carrying a strong shared direction, or with noisier sources sharing a weaker direction; it cannot arise from high-quality sources with independent directions. (iii) The estimator is well behaved: the bias $\hat J-J_{\mathrm{pop}}$ is within $\pm0.026$ and the Fisher-$z$ fold SE (0.002--0.006) tracks the bootstrap SD. Optimistic in-sample shrinkage (EB with the $\lambda$ chosen on the same targets) gains at most 0.003 over the equal-weight $z$-consensus in correlation with the latent truth and is identical to two decimals in every grid cell. An oracle inverse-noise-variance weighting does better only when quality is heterogeneous: it gains up to 0.06--0.12 at $\tau_0=0.65$--0.80, $\eta=0.4$, $a=0.8$ (0.77/0.82 versus an oracle 0.89/0.88), about 0.09 at $\tau_0=0.5$, and nothing when sources are homogeneous (gain $-0.02$ to 0.00) or of low quality ($\tau_0=0.35$: $\le 0.03$). This is consistent with the anchor result: with $\tau_0$ in the range implied by the data and heterogeneity that cannot be estimated without an external criterion, empirical-Bayes shrinkage has nothing to calibrate on.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{ismb_fig2.pdf}
+\figalttext[Consensus, reliability, external anchor and design envelope]{Panel a shows mean Spearman correlations between the equal-weight z-consensus and single sources, predicted and observed, and the single-source and module-projected levels. Panel b shows the cross-source mean with Fisher-z fold error bars and bootstrap intervals for raw and module-projected signatures in three conditions. Panel c shows the correlation of the empirical-Bayes consensus with the external anchor coefficients as a function of the shrinkage parameter lambda, decreasing with lambda. Panel d shows that the GSE179609 age coefficients correlate positively with the six signatures but near zero with the screen consensus in all three T-cell subsets. Panel e shows simulated observed and latent cross-source agreement versus source quality for shared-direction fractions 0, 0.5 and 0.8. Panel f compares single-source, z-consensus, empirical-Bayes and oracle weighted consensus correlations with the latent truth.}
+\caption{Consensus, reliability, external anchors and the design envelope. (a) Agreement of the equal-weight $z$-consensus with single sources: predicted from the covariance metric (bars) and observed (black ticks), with the single-source raw and module-projected levels. (b) Target-sampling reliability: Fisher-$z$ fold estimate $\pm$ SE (24 folds) for raw and module-projected cross-source means; black ticks, bootstrap 95\% intervals. (c) Empirical-Bayes consensus on the Zhu 2026 anchor: Spearman with the anchor coefficients versus shrinkage $\lambda$ (solid, raw; dashed, module-projected). (d) GSE179609 age coefficients versus the six signatures (mean, grey) and versus the screen consensus (raw and module-projected) in naive, non-naive and regulatory T cells (Rest condition). (e) Design envelope: simulated latent $J_{\mathrm{true}}$ (dashed) and population $J_{\mathrm{pop}}$ (solid) versus source quality $\tau_0$ for shared-direction fractions 0, 0.5 and 0.8 ($\eta=0$). (f) Correlation with the latent truth of a single source, the $z$-consensus, the EB consensus and an oracle inverse-noise-variance consensus ($\eta=0.4$, $a=0.8$).}
+\label{fig:consensus}
+\end{figure*}
+
+\section{Discussion}
+
+At genome scale, the age-program ranking of >11,000 perturbations reproduces across six age signatures only weakly: mean pairwise Spearman 0.13--0.17, with the signature pairs falling into agreeing and anti-correlated clusters. This is not an artefact of sampling (SE 0.004), of the estimator used to obtain perturbation effects (ridge, capsule and guide-level deconvolution agree), of the number of targets (the 22-target panel gives the same 0.14), or of one platform (the range is $-0.03$ to 0.46 across thirteen panels). It is a consequence of geometry: the perturbation-response covariance has a heavy spectrum, the age-program score concentrates on its leading directions, and the raw signature weights project onto those directions with little overlap. The closed-form identity $(6/\pi)\arcsin(r/2)$ turns this into a quantitative, parameter-free prediction of the entire agreement matrix, and the variance decomposition quantifies where the score's variance goes. Both are computed from a single matrix product with the response covariance.
+
+The repair follows from the same geometry. Projecting the weights onto a 10-module CD4 age basis raises the overlap in the $C$ metric by an order of magnitude, and the predicted agreement after projection matches the observed 0.66--0.74 on the screen and 0.55--0.83 on twelve further panels. The repair is basis-specific: random matched-size bases and generic MSigDB collections do not work, and the discovery-tier modules alone lose half the gain. The repair does not, however, make target rankings transfer: the same target scores are essentially uncorrelated across screens, so what replicates is the structure of agreement, not the identity of the top targets. Combined with the null results of four independent population age-cohort contrasts (two of which were reported earlier; in the two used here the screen consensus correlates at most $|\rho|=0.024$), FACS readouts and single-target orthogonal perturbations, this suggests that current age signatures share population-level directions that a module basis captures, but that the perturbation-level correspondence between a population age program and specific interventions remains to be demonstrated.
+
+Our reliability and design-envelope analyses close two tempting escape routes. First, the weak agreement is not due to a few unreliable targets: the target-sampling SE is 0.004, an order of magnitude smaller than the mean. Second, the weakness cannot be fixed by weighting sources by their reliability: with the anchor as the only available external criterion the optimal empirical-Bayes shrinkage is $\lambda=0$ in all three conditions, and the simulation shows that even an oracle inverse-noise weighting would gain only 0.06--0.12 in correlation with the latent truth, and only when source quality is heterogeneous; the in-sample empirical-Bayes shrinkage gains at most 0.003. Agreement, not accuracy, is what reliability weighting improves.
+
+For practice, we suggest a three-part admission gate for age-program scores: report the covariance spectrum and the closed-form predicted agreement before any target list; require the observed cross-source mean to exceed the stratified null, with the closed-form prediction checked as a sanity condition; and if the aim is a reproducible score, project the weights on the age-module basis and state that the ranking is module-level. The protocol is implemented in the \texttt{apt} toolkit (\texttt{matrix}, \texttt{null}, \texttt{arcsin}, \texttt{module}, \texttt{eb}, \texttt{reliability}, \texttt{envelope}), which reproduces the screen statistics on a 300-target slice of the real data.
+
+\section{Limitations}
+
+The six signatures are correlated among themselves and partly share cohorts; the GSE179609 cohort was the only independent age anchor available and is small (8--9 donors per side). Module projection discards within-module gene variation and yields a coarser score; its gain on small panels (22--28 targets) is smaller and its null exceedance is state-dependent. The design envelope is a stylised model on the empirical spectrum and does not include donor or guide-level correlation between targets. The single-target and FACS validations are negative for this protocol, which limits claims about any individual target; we make none.
+
+\section{Data and code availability}
+
+\paragraph{Code.}
+The \texttt{apt} toolkit, the scripts reproducing the screen statistics (\texttt{62\_hier\_eb.py}, \texttt{63\_fig10\_v7.py}, \texttt{65\_ismb\_figs.py}) and the example data are at \url{https://github.com/scdd4/age-perturb-transfer}; the toolkit package is also mirrored at \url{https://github.com/scdd4/apt}. The analysis relies on numpy and scipy only.
+
+\paragraph{Data.}
+Zhu 2026 Perturb-seq statistics (GSE314342; \citealp{zhu2026}); GSE171677 and GSE171736 (\citealp{freimer2022}); GSE271788 (\citealp{weinstock2024}); GSE218985 (\citealp{mccutcheon2023}); GSE249595 (\citealp{song2025}); GSE278572 (\citealp{arce2025}); GSE179609 (\citealp{giles2022}); GSE78840, GSE275067, GSE271896 and CIMA (\citealp{yazar2022,yin2026}). All are public. Derived matrices and result tables are in the repository.
+
+\section{CRediT author statement}
+
+\textbf{OpenAge Project B:} Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Writing -- original draft, Writing -- review and editing. \emph{Conflict of interest:} none declared. \emph{Funding:} none.
+
+\bibliographystyle{oup-plain}
+\bibliography{refs}
+
+\end{document}

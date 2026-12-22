@@ -1,0 +1,86 @@
+{
+  "Rest": {
+    "reliability": {
+      "Zhu_OneK1K": 0.44,
+      "GSE78840": 0.327,
+      "GSE275067_disc": 0.572,
+      "GSE271896_rep": 0.516,
+      "CIMA_CD4": 0.464,
+      "SoundLife_frozen": 0.438
+    },
+    "weights": [
+      0.16,
+      0.119,
+      0.207,
+      0.187,
+      0.168,
+      0.159
+    ],
+    "rwc_anchor": 0.402,
+    "rwc_vs_sources": [
+      -0.003,
+      0.517,
+      0.814,
+      0.687,
+      0.372,
+      0.754
+    ],
+    "cons_cross_condition_rho": 0.484
+  },
+  "Stim8hr": {
+    "reliability": {
+      "Zhu_OneK1K": 0.458,
+      "GSE78840": 0.357,
+      "GSE275067_disc": 0.582,
+      "GSE271896_rep": 0.529,
+      "CIMA_CD4": 0.539,
+      "SoundLife_frozen": 0.432
+    },
+    "weights": [
+      0.158,
+      0.123,
+      0.201,
+      0.183,
+      0.186,
+      0.149
+    ],
+    "rwc_anchor": 0.41,
+    "rwc_vs_sources": [
+      0.222,
+      0.501,
+      0.759,
+      0.507,
+      0.337,
+      0.695
+    ],
+    "cons_cross_condition_rho": 0.505
+  },
+  "Stim48hr": {
+    "reliability": {
+      "Zhu_OneK1K": 0.451,
+      "GSE78840": 0.311,
+      "GSE275067_disc": 0.551,
+      "GSE271896_rep": 0.499,
+      "CIMA_CD4": 0.442,
+      "SoundLife_frozen": 0.406
+    },
+    "weights": [
+      0.17,
+      0.117,
+      0.207,
+      0.188,
+      0.166,
+      0.153
+    ],
+    "rwc_anchor": 0.408,
+    "rwc_vs_sources": [
+      0.305,
+      0.552,
+      0.724,
+      0.505,
+      0.405,
+      0.695
+    ],
+    "cons_cross_condition_rho": 0.478
+  }
+}

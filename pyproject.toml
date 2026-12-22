@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apt-transfer"
+version = "0.1.0"
+description = "Evaluation protocol and repair tools for cross-source transfer of age-program perturbation scores"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.22", "scipy>=1.8"]
+
+[project.scripts]
+apt = "apt:main"
+
+[tool.setuptools]
+py-modules = ["apt"]
