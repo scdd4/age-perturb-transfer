@@ -1,0 +1,3051 @@
+{
+  "meta": {
+    "seed": 20261225,
+    "nboot": 2000,
+    "nperm": 2000,
+    "elapsed_sec": 149.2
+  },
+  "part1_tierC_power_analysis": {
+    "Rest": {
+      "GenAge_Human|abs": {
+        "n_pos": 221,
+        "n_neg": 11066,
+        "null_SE_A05": 0.0196,
+        "min_detectable_AUROC_80pct_alpha05": 0.5565,
+        "min_detectable_AUROC_80pct_familyBH": 0.5786,
+        "methods": {
+          "C1": {
+            "auroc": 0.535,
+            "boot_ci95": [
+              0.4945,
+              0.5757
+            ],
+            "boot_se": 0.0206,
+            "hanley_mcneil_se": 0.02
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5117,
+            "boot_ci95": [
+              0.4717,
+              0.5515
+            ],
+            "boot_se": 0.0204,
+            "hanley_mcneil_se": 0.0198
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5129,
+            "boot_ci95": [
+              0.4727,
+              0.5515
+            ],
+            "boot_se": 0.0202,
+            "hanley_mcneil_se": 0.0198
+          }
+        }
+      },
+      "GenAge_Models|abs": {
+        "n_pos": 530,
+        "n_neg": 10757,
+        "null_SE_A05": 0.0128,
+        "min_detectable_AUROC_80pct_alpha05": 0.5367,
+        "min_detectable_AUROC_80pct_familyBH": 0.551,
+        "methods": {
+          "C1": {
+            "auroc": 0.489,
+            "boot_ci95": [
+              0.4655,
+              0.5151
+            ],
+            "boot_se": 0.0129,
+            "hanley_mcneil_se": 0.0128
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.482,
+            "boot_ci95": [
+              0.4578,
+              0.5078
+            ],
+            "boot_se": 0.0128,
+            "hanley_mcneil_se": 0.0127
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.4822,
+            "boot_ci95": [
+              0.457,
+              0.5064
+            ],
+            "boot_se": 0.0127,
+            "hanley_mcneil_se": 0.0127
+          }
+        }
+      },
+      "CellAge|abs": {
+        "n_pos": 620,
+        "n_neg": 10667,
+        "null_SE_A05": 0.0119,
+        "min_detectable_AUROC_80pct_alpha05": 0.534,
+        "min_detectable_AUROC_80pct_familyBH": 0.5473,
+        "methods": {
+          "C1": {
+            "auroc": 0.5258,
+            "boot_ci95": [
+              0.5029,
+              0.5485
+            ],
+            "boot_se": 0.012,
+            "hanley_mcneil_se": 0.0121
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5186,
+            "boot_ci95": [
+              0.4945,
+              0.5418
+            ],
+            "boot_se": 0.0123,
+            "hanley_mcneil_se": 0.012
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5186,
+            "boot_ci95": [
+              0.4945,
+              0.5435
+            ],
+            "boot_se": 0.0125,
+            "hanley_mcneil_se": 0.012
+          }
+        }
+      },
+      "SenMayo|abs": {
+        "n_pos": 78,
+        "n_neg": 11209,
+        "null_SE_A05": 0.0328,
+        "min_detectable_AUROC_80pct_alpha05": 0.5954,
+        "min_detectable_AUROC_80pct_familyBH": 0.6322,
+        "methods": {
+          "C1": {
+            "auroc": 0.4609,
+            "boot_ci95": [
+              0.3979,
+              0.5193
+            ],
+            "boot_se": 0.0312,
+            "hanley_mcneil_se": 0.0318
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.4629,
+            "boot_ci95": [
+              0.4017,
+              0.5244
+            ],
+            "boot_se": 0.0313,
+            "hanley_mcneil_se": 0.0319
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.4649,
+            "boot_ci95": [
+              0.4093,
+              0.5221
+            ],
+            "boot_se": 0.0298,
+            "hanley_mcneil_se": 0.0319
+          }
+        }
+      },
+      "Longevity_GWAS_union|abs": {
+        "n_pos": 114,
+        "n_neg": 11173,
+        "null_SE_A05": 0.0272,
+        "min_detectable_AUROC_80pct_alpha05": 0.5788,
+        "min_detectable_AUROC_80pct_familyBH": 0.6095,
+        "methods": {
+          "C1": {
+            "auroc": 0.4952,
+            "boot_ci95": [
+              0.44,
+              0.5487
+            ],
+            "boot_se": 0.0277,
+            "hanley_mcneil_se": 0.0271
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5022,
+            "boot_ci95": [
+              0.4473,
+              0.5564
+            ],
+            "boot_se": 0.0285,
+            "hanley_mcneil_se": 0.0272
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5032,
+            "boot_ci95": [
+              0.4434,
+              0.5622
+            ],
+            "boot_se": 0.0296,
+            "hanley_mcneil_se": 0.0272
+          }
+        }
+      },
+      "Drug_Targets|dir_neg": {
+        "n_pos": 17,
+        "n_neg": 11270,
+        "null_SE_A05": 0.0701,
+        "min_detectable_AUROC_80pct_alpha05": 0.6999,
+        "min_detectable_AUROC_80pct_familyBH": 0.7633,
+        "methods": {
+          "C1": {
+            "auroc": 0.5971,
+            "boot_ci95": [
+              0.4554,
+              0.7361
+            ],
+            "boot_se": 0.0714,
+            "hanley_mcneil_se": 0.0728
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.552,
+            "boot_ci95": [
+              0.4213,
+              0.6892
+            ],
+            "boot_se": 0.0687,
+            "hanley_mcneil_se": 0.072
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5521,
+            "boot_ci95": [
+              0.4173,
+              0.6881
+            ],
+            "boot_se": 0.0689,
+            "hanley_mcneil_se": 0.072
+          }
+        }
+      },
+      "Drug_Targets|abs": {
+        "n_pos": 17,
+        "n_neg": 11270,
+        "null_SE_A05": 0.0701,
+        "min_detectable_AUROC_80pct_alpha05": 0.6999,
+        "min_detectable_AUROC_80pct_familyBH": 0.7633,
+        "methods": {
+          "C1": {
+            "auroc": 0.524,
+            "boot_ci95": [
+              0.3553,
+              0.6848
+            ],
+            "boot_se": 0.0843,
+            "hanley_mcneil_se": 0.0711
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5008,
+            "boot_ci95": [
+              0.3633,
+              0.6312
+            ],
+            "boot_se": 0.0699,
+            "hanley_mcneil_se": 0.0701
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5004,
+            "boot_ci95": [
+              0.3691,
+              0.6355
+            ],
+            "boot_se": 0.0697,
+            "hanley_mcneil_se": 0.0701
+          }
+        }
+      },
+      "Reactome_Cellular_Senescence|abs": {
+        "n_pos": 126,
+        "n_neg": 11161,
+        "null_SE_A05": 0.0259,
+        "min_detectable_AUROC_80pct_alpha05": 0.5749,
+        "min_detectable_AUROC_80pct_familyBH": 0.6042,
+        "methods": {
+          "C1": {
+            "auroc": 0.4736,
+            "boot_ci95": [
+              0.423,
+              0.5231
+            ],
+            "boot_se": 0.0255,
+            "hanley_mcneil_se": 0.0254
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.4753,
+            "boot_ci95": [
+              0.4277,
+              0.5258
+            ],
+            "boot_se": 0.0248,
+            "hanley_mcneil_se": 0.0254
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.4749,
+            "boot_ci95": [
+              0.4243,
+              0.5231
+            ],
+            "boot_se": 0.0252,
+            "hanley_mcneil_se": 0.0254
+          }
+        }
+      }
+    },
+    "Stim8hr": {
+      "GenAge_Human|abs": {
+        "n_pos": 226,
+        "n_neg": 11189,
+        "null_SE_A05": 0.0194,
+        "min_detectable_AUROC_80pct_alpha05": 0.5558,
+        "min_detectable_AUROC_80pct_familyBH": 0.5778,
+        "methods": {
+          "C1": {
+            "auroc": 0.5058,
+            "boot_ci95": [
+              0.4662,
+              0.5475
+            ],
+            "boot_se": 0.0213,
+            "hanley_mcneil_se": 0.0195
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.526,
+            "boot_ci95": [
+              0.4872,
+              0.563
+            ],
+            "boot_se": 0.02,
+            "hanley_mcneil_se": 0.0197
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5262,
+            "boot_ci95": [
+              0.4897,
+              0.5652
+            ],
+            "boot_se": 0.0199,
+            "hanley_mcneil_se": 0.0197
+          }
+        }
+      },
+      "GenAge_Models|abs": {
+        "n_pos": 545,
+        "n_neg": 10870,
+        "null_SE_A05": 0.0127,
+        "min_detectable_AUROC_80pct_alpha05": 0.5362,
+        "min_detectable_AUROC_80pct_familyBH": 0.5503,
+        "methods": {
+          "C1": {
+            "auroc": 0.4837,
+            "boot_ci95": [
+              0.4579,
+              0.509
+            ],
+            "boot_se": 0.0131,
+            "hanley_mcneil_se": 0.0125
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.4863,
+            "boot_ci95": [
+              0.4614,
+              0.5119
+            ],
+            "boot_se": 0.0127,
+            "hanley_mcneil_se": 0.0126
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.4866,
+            "boot_ci95": [
+              0.4601,
+              0.5117
+            ],
+            "boot_se": 0.013,
+            "hanley_mcneil_se": 0.0126
+          }
+        }
+      },
+      "CellAge|abs": {
+        "n_pos": 630,
+        "n_neg": 10785,
+        "null_SE_A05": 0.0118,
+        "min_detectable_AUROC_80pct_alpha05": 0.5337,
+        "min_detectable_AUROC_80pct_familyBH": 0.5469,
+        "methods": {
+          "C1": {
+            "auroc": 0.5221,
+            "boot_ci95": [
+              0.4982,
+              0.5443
+            ],
+            "boot_se": 0.0115,
+            "hanley_mcneil_se": 0.012
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5264,
+            "boot_ci95": [
+              0.5031,
+              0.5503
+            ],
+            "boot_se": 0.0121,
+            "hanley_mcneil_se": 0.012
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.527,
+            "boot_ci95": [
+              0.5047,
+              0.551
+            ],
+            "boot_se": 0.0119,
+            "hanley_mcneil_se": 0.012
+          }
+        }
+      },
+      "SenMayo|abs": {
+        "n_pos": 79,
+        "n_neg": 11336,
+        "null_SE_A05": 0.0326,
+        "min_detectable_AUROC_80pct_alpha05": 0.5948,
+        "min_detectable_AUROC_80pct_familyBH": 0.6313,
+        "methods": {
+          "C1": {
+            "auroc": 0.5286,
+            "boot_ci95": [
+              0.4692,
+              0.5889
+            ],
+            "boot_se": 0.0305,
+            "hanley_mcneil_se": 0.0331
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5372,
+            "boot_ci95": [
+              0.4775,
+              0.5945
+            ],
+            "boot_se": 0.0293,
+            "hanley_mcneil_se": 0.0333
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5382,
+            "boot_ci95": [
+              0.4796,
+              0.5937
+            ],
+            "boot_se": 0.0294,
+            "hanley_mcneil_se": 0.0333
+          }
+        }
+      },
+      "Longevity_GWAS_union|abs": {
+        "n_pos": 115,
+        "n_neg": 11300,
+        "null_SE_A05": 0.0271,
+        "min_detectable_AUROC_80pct_alpha05": 0.5784,
+        "min_detectable_AUROC_80pct_familyBH": 0.609,
+        "methods": {
+          "C1": {
+            "auroc": 0.4738,
+            "boot_ci95": [
+              0.4238,
+              0.5259
+            ],
+            "boot_se": 0.0265,
+            "hanley_mcneil_se": 0.0265
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.4914,
+            "boot_ci95": [
+              0.4394,
+              0.5417
+            ],
+            "boot_se": 0.0259,
+            "hanley_mcneil_se": 0.0269
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.4922,
+            "boot_ci95": [
+              0.4419,
+              0.5445
+            ],
+            "boot_se": 0.0259,
+            "hanley_mcneil_se": 0.0269
+          }
+        }
+      },
+      "Drug_Targets|dir_neg": {
+        "n_pos": 18,
+        "n_neg": 11397,
+        "null_SE_A05": 0.0681,
+        "min_detectable_AUROC_80pct_alpha05": 0.6948,
+        "min_detectable_AUROC_80pct_familyBH": 0.7574,
+        "methods": {
+          "C1": {
+            "auroc": 0.5195,
+            "boot_ci95": [
+              0.3815,
+              0.6576
+            ],
+            "boot_se": 0.0708,
+            "hanley_mcneil_se": 0.0689
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5435,
+            "boot_ci95": [
+              0.3959,
+              0.684
+            ],
+            "boot_se": 0.073,
+            "hanley_mcneil_se": 0.0697
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5464,
+            "boot_ci95": [
+              0.4016,
+              0.6926
+            ],
+            "boot_se": 0.0735,
+            "hanley_mcneil_se": 0.0698
+          }
+        }
+      },
+      "Drug_Targets|abs": {
+        "n_pos": 18,
+        "n_neg": 11397,
+        "null_SE_A05": 0.0681,
+        "min_detectable_AUROC_80pct_alpha05": 0.6948,
+        "min_detectable_AUROC_80pct_familyBH": 0.7574,
+        "methods": {
+          "C1": {
+            "auroc": 0.5347,
+            "boot_ci95": [
+              0.4109,
+              0.6576
+            ],
+            "boot_se": 0.0646,
+            "hanley_mcneil_se": 0.0694
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5472,
+            "boot_ci95": [
+              0.4028,
+              0.692
+            ],
+            "boot_se": 0.0722,
+            "hanley_mcneil_se": 0.0698
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5463,
+            "boot_ci95": [
+              0.412,
+              0.6859
+            ],
+            "boot_se": 0.0705,
+            "hanley_mcneil_se": 0.0698
+          }
+        }
+      },
+      "Reactome_Cellular_Senescence|abs": {
+        "n_pos": 130,
+        "n_neg": 11285,
+        "null_SE_A05": 0.0255,
+        "min_detectable_AUROC_80pct_alpha05": 0.5737,
+        "min_detectable_AUROC_80pct_familyBH": 0.6026,
+        "methods": {
+          "C1": {
+            "auroc": 0.4947,
+            "boot_ci95": [
+              0.4455,
+              0.5438
+            ],
+            "boot_se": 0.0254,
+            "hanley_mcneil_se": 0.0254
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.4808,
+            "boot_ci95": [
+              0.4314,
+              0.5314
+            ],
+            "boot_se": 0.0253,
+            "hanley_mcneil_se": 0.0251
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.4802,
+            "boot_ci95": [
+              0.4329,
+              0.5297
+            ],
+            "boot_se": 0.0249,
+            "hanley_mcneil_se": 0.0251
+          }
+        }
+      }
+    },
+    "Stim48hr": {
+      "GenAge_Human|abs": {
+        "n_pos": 224,
+        "n_neg": 11057,
+        "null_SE_A05": 0.0195,
+        "min_detectable_AUROC_80pct_alpha05": 0.5561,
+        "min_detectable_AUROC_80pct_familyBH": 0.5781,
+        "methods": {
+          "C1": {
+            "auroc": 0.5369,
+            "boot_ci95": [
+              0.5002,
+              0.5749
+            ],
+            "boot_se": 0.0192,
+            "hanley_mcneil_se": 0.0199
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5494,
+            "boot_ci95": [
+              0.5114,
+              0.5863
+            ],
+            "boot_se": 0.0191,
+            "hanley_mcneil_se": 0.02
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5495,
+            "boot_ci95": [
+              0.5122,
+              0.5856
+            ],
+            "boot_se": 0.0186,
+            "hanley_mcneil_se": 0.02
+          }
+        }
+      },
+      "GenAge_Models|abs": {
+        "n_pos": 535,
+        "n_neg": 10746,
+        "null_SE_A05": 0.0128,
+        "min_detectable_AUROC_80pct_alpha05": 0.5365,
+        "min_detectable_AUROC_80pct_familyBH": 0.5508,
+        "methods": {
+          "C1": {
+            "auroc": 0.5263,
+            "boot_ci95": [
+              0.501,
+              0.5507
+            ],
+            "boot_se": 0.0128,
+            "hanley_mcneil_se": 0.013
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5206,
+            "boot_ci95": [
+              0.4962,
+              0.5455
+            ],
+            "boot_se": 0.0128,
+            "hanley_mcneil_se": 0.0129
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5203,
+            "boot_ci95": [
+              0.4943,
+              0.5459
+            ],
+            "boot_se": 0.0132,
+            "hanley_mcneil_se": 0.0129
+          }
+        }
+      },
+      "CellAge|abs": {
+        "n_pos": 616,
+        "n_neg": 10665,
+        "null_SE_A05": 0.012,
+        "min_detectable_AUROC_80pct_alpha05": 0.5341,
+        "min_detectable_AUROC_80pct_familyBH": 0.5474,
+        "methods": {
+          "C1": {
+            "auroc": 0.5234,
+            "boot_ci95": [
+              0.4996,
+              0.5473
+            ],
+            "boot_se": 0.0124,
+            "hanley_mcneil_se": 0.0121
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5222,
+            "boot_ci95": [
+              0.4976,
+              0.5452
+            ],
+            "boot_se": 0.0124,
+            "hanley_mcneil_se": 0.0121
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5214,
+            "boot_ci95": [
+              0.4976,
+              0.5454
+            ],
+            "boot_se": 0.0121,
+            "hanley_mcneil_se": 0.0121
+          }
+        }
+      },
+      "SenMayo|abs": {
+        "n_pos": 79,
+        "n_neg": 11202,
+        "null_SE_A05": 0.0326,
+        "min_detectable_AUROC_80pct_alpha05": 0.5948,
+        "min_detectable_AUROC_80pct_familyBH": 0.6313,
+        "methods": {
+          "C1": {
+            "auroc": 0.4326,
+            "boot_ci95": [
+              0.3704,
+              0.4945
+            ],
+            "boot_se": 0.0314,
+            "hanley_mcneil_se": 0.0308
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.4427,
+            "boot_ci95": [
+              0.3823,
+              0.5029
+            ],
+            "boot_se": 0.0304,
+            "hanley_mcneil_se": 0.0311
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.4438,
+            "boot_ci95": [
+              0.3812,
+              0.5024
+            ],
+            "boot_se": 0.0313,
+            "hanley_mcneil_se": 0.0311
+          }
+        }
+      },
+      "Longevity_GWAS_union|abs": {
+        "n_pos": 115,
+        "n_neg": 11166,
+        "null_SE_A05": 0.0271,
+        "min_detectable_AUROC_80pct_alpha05": 0.5784,
+        "min_detectable_AUROC_80pct_familyBH": 0.609,
+        "methods": {
+          "C1": {
+            "auroc": 0.5153,
+            "boot_ci95": [
+              0.4626,
+              0.5683
+            ],
+            "boot_se": 0.0272,
+            "hanley_mcneil_se": 0.0273
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5336,
+            "boot_ci95": [
+              0.4813,
+              0.5857
+            ],
+            "boot_se": 0.0268,
+            "hanley_mcneil_se": 0.0276
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5343,
+            "boot_ci95": [
+              0.4837,
+              0.5882
+            ],
+            "boot_se": 0.027,
+            "hanley_mcneil_se": 0.0276
+          }
+        }
+      },
+      "Drug_Targets|dir_neg": {
+        "n_pos": 18,
+        "n_neg": 11263,
+        "null_SE_A05": 0.0681,
+        "min_detectable_AUROC_80pct_alpha05": 0.6948,
+        "min_detectable_AUROC_80pct_familyBH": 0.7574,
+        "methods": {
+          "C1": {
+            "auroc": 0.5833,
+            "boot_ci95": [
+              0.4352,
+              0.7316
+            ],
+            "boot_se": 0.074,
+            "hanley_mcneil_se": 0.0706
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5841,
+            "boot_ci95": [
+              0.4422,
+              0.7321
+            ],
+            "boot_se": 0.0739,
+            "hanley_mcneil_se": 0.0706
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5837,
+            "boot_ci95": [
+              0.4425,
+              0.7278
+            ],
+            "boot_se": 0.0725,
+            "hanley_mcneil_se": 0.0706
+          }
+        }
+      },
+      "Drug_Targets|abs": {
+        "n_pos": 18,
+        "n_neg": 11263,
+        "null_SE_A05": 0.0681,
+        "min_detectable_AUROC_80pct_alpha05": 0.6948,
+        "min_detectable_AUROC_80pct_familyBH": 0.7574,
+        "methods": {
+          "C1": {
+            "auroc": 0.6004,
+            "boot_ci95": [
+              0.4912,
+              0.7008
+            ],
+            "boot_se": 0.0535,
+            "hanley_mcneil_se": 0.0708
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5724,
+            "boot_ci95": [
+              0.4516,
+              0.6872
+            ],
+            "boot_se": 0.0605,
+            "hanley_mcneil_se": 0.0704
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5699,
+            "boot_ci95": [
+              0.4481,
+              0.6872
+            ],
+            "boot_se": 0.0609,
+            "hanley_mcneil_se": 0.0704
+          }
+        }
+      },
+      "Reactome_Cellular_Senescence|abs": {
+        "n_pos": 129,
+        "n_neg": 11152,
+        "null_SE_A05": 0.0256,
+        "min_detectable_AUROC_80pct_alpha05": 0.574,
+        "min_detectable_AUROC_80pct_familyBH": 0.603,
+        "methods": {
+          "C1": {
+            "auroc": 0.4966,
+            "boot_ci95": [
+              0.4475,
+              0.5493
+            ],
+            "boot_se": 0.0267,
+            "hanley_mcneil_se": 0.0255
+          },
+          "PerturbGLS_Closed": {
+            "auroc": 0.5017,
+            "boot_ci95": [
+              0.4494,
+              0.5504
+            ],
+            "boot_se": 0.0253,
+            "hanley_mcneil_se": 0.0256
+          },
+          "PerturbGLS_FA": {
+            "auroc": 0.5018,
+            "boot_ci95": [
+              0.4509,
+              0.5474
+            ],
+            "boot_se": 0.0249,
+            "hanley_mcneil_se": 0.0256
+          }
+        }
+      }
+    },
+    "mean3_summary": {
+      "GenAge_Human|abs": {
+        "n_pos_Rest": 221,
+        "min_detectable_AUROC_80pct_alpha05": 0.5565,
+        "min_detectable_AUROC_80pct_familyBH": 0.5786,
+        "C1_auroc_mean3": 0.5259,
+        "PerturbGLS_FA_auroc_mean3": 0.5295
+      },
+      "GenAge_Models|abs": {
+        "n_pos_Rest": 530,
+        "min_detectable_AUROC_80pct_alpha05": 0.5367,
+        "min_detectable_AUROC_80pct_familyBH": 0.551,
+        "C1_auroc_mean3": 0.4997,
+        "PerturbGLS_FA_auroc_mean3": 0.4964
+      },
+      "CellAge|abs": {
+        "n_pos_Rest": 620,
+        "min_detectable_AUROC_80pct_alpha05": 0.534,
+        "min_detectable_AUROC_80pct_familyBH": 0.5473,
+        "C1_auroc_mean3": 0.5238,
+        "PerturbGLS_FA_auroc_mean3": 0.5223
+      },
+      "SenMayo|abs": {
+        "n_pos_Rest": 78,
+        "min_detectable_AUROC_80pct_alpha05": 0.5954,
+        "min_detectable_AUROC_80pct_familyBH": 0.6322,
+        "C1_auroc_mean3": 0.474,
+        "PerturbGLS_FA_auroc_mean3": 0.4823
+      },
+      "Longevity_GWAS_union|abs": {
+        "n_pos_Rest": 114,
+        "min_detectable_AUROC_80pct_alpha05": 0.5788,
+        "min_detectable_AUROC_80pct_familyBH": 0.6095,
+        "C1_auroc_mean3": 0.4948,
+        "PerturbGLS_FA_auroc_mean3": 0.5099
+      },
+      "Drug_Targets|dir_neg": {
+        "n_pos_Rest": 17,
+        "min_detectable_AUROC_80pct_alpha05": 0.6999,
+        "min_detectable_AUROC_80pct_familyBH": 0.7633,
+        "C1_auroc_mean3": 0.5666,
+        "PerturbGLS_FA_auroc_mean3": 0.5607
+      },
+      "Drug_Targets|abs": {
+        "n_pos_Rest": 17,
+        "min_detectable_AUROC_80pct_alpha05": 0.6999,
+        "min_detectable_AUROC_80pct_familyBH": 0.7633,
+        "C1_auroc_mean3": 0.553,
+        "PerturbGLS_FA_auroc_mean3": 0.5389
+      },
+      "Reactome_Cellular_Senescence|abs": {
+        "n_pos_Rest": 126,
+        "min_detectable_AUROC_80pct_alpha05": 0.5749,
+        "min_detectable_AUROC_80pct_familyBH": 0.6042,
+        "C1_auroc_mean3": 0.4883,
+        "PerturbGLS_FA_auroc_mean3": 0.4856
+      }
+    }
+  },
+  "part2_suite4_subgroup_decomposition": {
+    "Rest": {
+      "Stemness_NaiveCM": {
+        "n_pos": 9,
+        "expected_sign": 1,
+        "genes_present": [
+          "TCF7",
+          "LEF1",
+          "FOXO1",
+          "MYB",
+          "BACH2",
+          "KLF2",
+          "SATB1",
+          "ID3",
+          "CCR7"
+        ],
+        "methods": {
+          "C0": {
+            "signed_auroc": 0.4168,
+            "signed_ci95": [
+              0.1983,
+              0.6273
+            ],
+            "signed_p_dual": 0.8001,
+            "abs_auroc": 0.5836,
+            "abs_ci95": [
+              0.3448,
+              0.8182
+            ],
+            "abs_p_dual": 0.18241
+          },
+          "C1": {
+            "signed_auroc": 0.4229,
+            "signed_ci95": [
+              0.1934,
+              0.6439
+            ],
+            "signed_p_dual": 0.77061,
+            "abs_auroc": 0.6062,
+            "abs_ci95": [
+              0.3584,
+              0.8448
+            ],
+            "abs_p_dual": 0.14493
+          },
+          "PerturbGLS_Closed": {
+            "signed_auroc": 0.4219,
+            "signed_ci95": [
+              0.199,
+              0.6563
+            ],
+            "signed_p_dual": 0.76812,
+            "abs_auroc": 0.6046,
+            "abs_ci95": [
+              0.3344,
+              0.8518
+            ],
+            "abs_p_dual": 0.15142
+          },
+          "PerturbGLS_FA": {
+            "signed_auroc": 0.4194,
+            "signed_ci95": [
+              0.1934,
+              0.66
+            ],
+            "signed_p_dual": 0.77361,
+            "abs_auroc": 0.608,
+            "abs_ci95": [
+              0.3538,
+              0.8503
+            ],
+            "abs_p_dual": 0.14493
+          },
+          "C_Oblique6_C1": {
+            "signed_auroc": 0.379,
+            "signed_ci95": [
+              0.1957,
+              0.5794
+            ],
+            "signed_p_dual": 0.89405,
+            "abs_auroc": 0.4845,
+            "abs_ci95": [
+              0.2227,
+              0.7505
+            ],
+            "abs_p_dual": 0.58471
+          },
+          "C_Oblique6_PerturbGLS_FA": {
+            "signed_auroc": 0.3581,
+            "signed_ci95": [
+              0.1767,
+              0.5468
+            ],
+            "signed_p_dual": 0.90905,
+            "abs_auroc": 0.5242,
+            "abs_ci95": [
+              0.3002,
+              0.7544
+            ],
+            "abs_p_dual": 0.43928
+          }
+        }
+      },
+      "Effector_Exhaustion_TFs": {
+        "n_pos": 10,
+        "expected_sign": -1,
+        "genes_present": [
+          "TOX",
+          "BATF",
+          "IRF4",
+          "BHLHE40",
+          "ZEB2",
+          "EOMES",
+          "TBX21",
+          "NR4A1",
+          "NR4A2",
+          "NR4A3"
+        ],
+        "methods": {
+          "C0": {
+            "signed_auroc": 0.7393,
+            "signed_ci95": [
+              0.5875,
+              0.889
+            ],
+            "signed_p_dual": 0.0055,
+            "abs_auroc": 0.6157,
+            "abs_ci95": [
+              0.4256,
+              0.7944
+            ],
+            "abs_p_dual": 0.1914
+          },
+          "C1": {
+            "signed_auroc": 0.7274,
+            "signed_ci95": [
+              0.5616,
+              0.8804
+            ],
+            "signed_p_dual": 0.007,
+            "abs_auroc": 0.626,
+            "abs_ci95": [
+              0.4371,
+              0.7995
+            ],
+            "abs_p_dual": 0.15142
+          },
+          "PerturbGLS_Closed": {
+            "signed_auroc": 0.7793,
+            "signed_ci95": [
+              0.6348,
+              0.9029
+            ],
+            "signed_p_dual": 0.002,
+            "abs_auroc": 0.6325,
+            "abs_ci95": [
+              0.4354,
+              0.8174
+            ],
+            "abs_p_dual": 0.16292
+          },
+          "PerturbGLS_FA": {
+            "signed_auroc": 0.7778,
+            "signed_ci95": [
+              0.6465,
+              0.9089
+            ],
+            "signed_p_dual": 0.002,
+            "abs_auroc": 0.629,
+            "abs_ci95": [
+              0.4293,
+              0.8095
+            ],
+            "abs_p_dual": 0.17691
+          },
+          "C_Oblique6_C1": {
+            "signed_auroc": 0.5939,
+            "signed_ci95": [
+              0.4092,
+              0.7529
+            ],
+            "signed_p_dual": 0.12344,
+            "abs_auroc": 0.504,
+            "abs_ci95": [
+              0.3277,
+              0.6565
+            ],
+            "abs_p_dual": 0.58421
+          },
+          "C_Oblique6_PerturbGLS_FA": {
+            "signed_auroc": 0.5795,
+            "signed_ci95": [
+              0.3875,
+              0.7656
+            ],
+            "signed_p_dual": 0.16942,
+            "abs_auroc": 0.5497,
+            "abs_ci95": [
+              0.3701,
+              0.7326
+            ],
+            "abs_p_dual": 0.3958
+          }
+        }
+      },
+      "Senescence_CellCycle_mTOR_NFkB": {
+        "n_pos": 7,
+        "expected_sign": -1,
+        "genes_present": [
+          "RPTOR",
+          "EZH2",
+          "CDKN2A",
+          "TP53",
+          "NFKB1",
+          "RELA",
+          "CDKN1A"
+        ],
+        "methods": {
+          "C0": {
+            "signed_auroc": 0.6877,
+            "signed_ci95": [
+              0.4317,
+              0.9094
+            ],
+            "signed_p_dual": 0.03698,
+            "abs_auroc": 0.7162,
+            "abs_ci95": [
+              0.5066,
+              0.8889
+            ],
+            "abs_p_dual": 0.09145
+          },
+          "C1": {
+            "signed_auroc": 0.7079,
+            "signed_ci95": [
+              0.4626,
+              0.9118
+            ],
+            "signed_p_dual": 0.02099,
+            "abs_auroc": 0.6917,
+            "abs_ci95": [
+              0.4437,
+              0.8783
+            ],
+            "abs_p_dual": 0.13043
+          },
+          "PerturbGLS_Closed": {
+            "signed_auroc": 0.6564,
+            "signed_ci95": [
+              0.3769,
+              0.9056
+            ],
+            "signed_p_dual": 0.07796,
+            "abs_auroc": 0.7789,
+            "abs_ci95": [
+              0.634,
+              0.913
+            ],
+            "abs_p_dual": 0.02599
+          },
+          "PerturbGLS_FA": {
+            "signed_auroc": 0.6531,
+            "signed_ci95": [
+              0.3692,
+              0.9047
+            ],
+            "signed_p_dual": 0.08296,
+            "abs_auroc": 0.776,
+            "abs_ci95": [
+              0.6266,
+              0.9136
+            ],
+            "abs_p_dual": 0.02749
+          },
+          "C_Oblique6_C1": {
+            "signed_auroc": 0.7564,
+            "signed_ci95": [
+              0.5349,
+              0.9405
+            ],
+            "signed_p_dual": 0.008,
+            "abs_auroc": 0.7147,
+            "abs_ci95": [
+              0.519,
+              0.886
+            ],
+            "abs_p_dual": 0.07246
+          },
+          "C_Oblique6_PerturbGLS_FA": {
+            "signed_auroc": 0.7622,
+            "signed_ci95": [
+              0.5578,
+              0.926
+            ],
+            "signed_p_dual": 0.0075,
+            "abs_auroc": 0.6634,
+            "abs_ci95": [
+              0.4303,
+              0.8482
+            ],
+            "abs_p_dual": 0.16842
+          }
+        }
+      }
+    },
+    "Stim8hr": {
+      "Stemness_NaiveCM": {
+        "n_pos": 10,
+        "expected_sign": 1,
+        "genes_present": [
+          "TCF7",
+          "LEF1",
+          "FOXO1",
+          "MYB",
+          "BACH2",
+          "KLF2",
+          "SATB1",
+          "ID3",
+          "IL7R",
+          "CCR7"
+        ],
+        "methods": {
+          "C0": {
+            "signed_auroc": 0.4562,
+            "signed_ci95": [
+              0.2905,
+              0.6289
+            ],
+            "signed_p_dual": 0.71164,
+            "abs_auroc": 0.4598,
+            "abs_ci95": [
+              0.2883,
+              0.6677
+            ],
+            "abs_p_dual": 0.8026
+          },
+          "C1": {
+            "signed_auroc": 0.4225,
+            "signed_ci95": [
+              0.2593,
+              0.5986
+            ],
+            "signed_p_dual": 0.81009,
+            "abs_auroc": 0.5078,
+            "abs_ci95": [
+              0.3385,
+              0.6807
+            ],
+            "abs_p_dual": 0.6042
+          },
+          "PerturbGLS_Closed": {
+            "signed_auroc": 0.4006,
+            "signed_ci95": [
+              0.2177,
+              0.5822
+            ],
+            "signed_p_dual": 0.86057,
+            "abs_auroc": 0.555,
+            "abs_ci95": [
+              0.3866,
+              0.7268
+            ],
+            "abs_p_dual": 0.41779
+          },
+          "PerturbGLS_FA": {
+            "signed_auroc": 0.4004,
+            "signed_ci95": [
+              0.2158,
+              0.582
+            ],
+            "signed_p_dual": 0.86207,
+            "abs_auroc": 0.5547,
+            "abs_ci95": [
+              0.386,
+              0.7227
+            ],
+            "abs_p_dual": 0.42329
+          },
+          "C_Oblique6_C1": {
+            "signed_auroc": 0.4852,
+            "signed_ci95": [
+              0.2647,
+              0.6991
+            ],
+            "signed_p_dual": 0.56022,
+            "abs_auroc": 0.6731,
+            "abs_ci95": [
+              0.5479,
+              0.7998
+            ],
+            "abs_p_dual": 0.05747
+          },
+          "C_Oblique6_PerturbGLS_FA": {
+            "signed_auroc": 0.4725,
+            "signed_ci95": [
+              0.2462,
+              0.6898
+            ],
+            "signed_p_dual": 0.58821,
+            "abs_auroc": 0.6554,
+            "abs_ci95": [
+              0.5117,
+              0.7995
+            ],
+            "abs_p_dual": 0.08746
+          }
+        }
+      },
+      "Effector_Exhaustion_TFs": {
+        "n_pos": 10,
+        "expected_sign": -1,
+        "genes_present": [
+          "TOX",
+          "BATF",
+          "IRF4",
+          "BHLHE40",
+          "ZEB2",
+          "EOMES",
+          "TBX21",
+          "NR4A1",
+          "NR4A2",
+          "NR4A3"
+        ],
+        "methods": {
+          "C0": {
+            "signed_auroc": 0.706,
+            "signed_ci95": [
+              0.5584,
+              0.8551
+            ],
+            "signed_p_dual": 0.01349,
+            "abs_auroc": 0.5451,
+            "abs_ci95": [
+              0.3571,
+              0.7523
+            ],
+            "abs_p_dual": 0.45527
+          },
+          "C1": {
+            "signed_auroc": 0.6765,
+            "signed_ci95": [
+              0.5026,
+              0.8424
+            ],
+            "signed_p_dual": 0.02449,
+            "abs_auroc": 0.525,
+            "abs_ci95": [
+              0.329,
+              0.7422
+            ],
+            "abs_p_dual": 0.54523
+          },
+          "PerturbGLS_Closed": {
+            "signed_auroc": 0.6666,
+            "signed_ci95": [
+              0.5077,
+              0.8297
+            ],
+            "signed_p_dual": 0.03348,
+            "abs_auroc": 0.5214,
+            "abs_ci95": [
+              0.3155,
+              0.7306
+            ],
+            "abs_p_dual": 0.54373
+          },
+          "PerturbGLS_FA": {
+            "signed_auroc": 0.6651,
+            "signed_ci95": [
+              0.5096,
+              0.8292
+            ],
+            "signed_p_dual": 0.03498,
+            "abs_auroc": 0.5207,
+            "abs_ci95": [
+              0.3222,
+              0.7372
+            ],
+            "abs_p_dual": 0.54673
+          },
+          "C_Oblique6_C1": {
+            "signed_auroc": 0.6186,
+            "signed_ci95": [
+              0.4284,
+              0.8036
+            ],
+            "signed_p_dual": 0.06847,
+            "abs_auroc": 0.5806,
+            "abs_ci95": [
+              0.3847,
+              0.7555
+            ],
+            "abs_p_dual": 0.28336
+          },
+          "C_Oblique6_PerturbGLS_FA": {
+            "signed_auroc": 0.6043,
+            "signed_ci95": [
+              0.414,
+              0.7799
+            ],
+            "signed_p_dual": 0.08996,
+            "abs_auroc": 0.5591,
+            "abs_ci95": [
+              0.3771,
+              0.744
+            ],
+            "abs_p_dual": 0.37931
+          }
+        }
+      },
+      "Senescence_CellCycle_mTOR_NFkB": {
+        "n_pos": 8,
+        "expected_sign": -1,
+        "genes_present": [
+          "MTOR",
+          "RPTOR",
+          "EZH2",
+          "CDKN2A",
+          "TP53",
+          "NFKB1",
+          "RELA",
+          "CDKN1A"
+        ],
+        "methods": {
+          "C0": {
+            "signed_auroc": 0.6795,
+            "signed_ci95": [
+              0.4219,
+              0.8826
+            ],
+            "signed_p_dual": 0.04298,
+            "abs_auroc": 0.7491,
+            "abs_ci95": [
+              0.6408,
+              0.8685
+            ],
+            "abs_p_dual": 0.03748
+          },
+          "C1": {
+            "signed_auroc": 0.6611,
+            "signed_ci95": [
+              0.4334,
+              0.8508
+            ],
+            "signed_p_dual": 0.06297,
+            "abs_auroc": 0.6606,
+            "abs_ci95": [
+              0.5197,
+              0.8039
+            ],
+            "abs_p_dual": 0.17491
+          },
+          "PerturbGLS_Closed": {
+            "signed_auroc": 0.6355,
+            "signed_ci95": [
+              0.3934,
+              0.8576
+            ],
+            "signed_p_dual": 0.10045,
+            "abs_auroc": 0.7415,
+            "abs_ci95": [
+              0.5988,
+              0.8666
+            ],
+            "abs_p_dual": 0.04048
+          },
+          "PerturbGLS_FA": {
+            "signed_auroc": 0.636,
+            "signed_ci95": [
+              0.3575,
+              0.865
+            ],
+            "signed_p_dual": 0.09845,
+            "abs_auroc": 0.7437,
+            "abs_ci95": [
+              0.5978,
+              0.8708
+            ],
+            "abs_p_dual": 0.03848
+          },
+          "C_Oblique6_C1": {
+            "signed_auroc": 0.7817,
+            "signed_ci95": [
+              0.6359,
+              0.8985
+            ],
+            "signed_p_dual": 0.0065,
+            "abs_auroc": 0.6118,
+            "abs_ci95": [
+              0.3863,
+              0.8217
+            ],
+            "abs_p_dual": 0.32434
+          },
+          "C_Oblique6_PerturbGLS_FA": {
+            "signed_auroc": 0.81,
+            "signed_ci95": [
+              0.682,
+              0.9198
+            ],
+            "signed_p_dual": 0.003,
+            "abs_auroc": 0.6243,
+            "abs_ci95": [
+              0.3767,
+              0.8437
+            ],
+            "abs_p_dual": 0.29585
+          }
+        }
+      }
+    },
+    "Stim48hr": {
+      "Stemness_NaiveCM": {
+        "n_pos": 10,
+        "expected_sign": 1,
+        "genes_present": [
+          "TCF7",
+          "LEF1",
+          "FOXO1",
+          "MYB",
+          "BACH2",
+          "KLF2",
+          "SATB1",
+          "ID3",
+          "IL7R",
+          "CCR7"
+        ],
+        "methods": {
+          "C0": {
+            "signed_auroc": 0.4079,
+            "signed_ci95": [
+              0.2218,
+              0.6008
+            ],
+            "signed_p_dual": 0.88356,
+            "abs_auroc": 0.5765,
+            "abs_ci95": [
+              0.391,
+              0.7578
+            ],
+            "abs_p_dual": 0.31034
+          },
+          "C1": {
+            "signed_auroc": 0.4229,
+            "signed_ci95": [
+              0.2405,
+              0.6178
+            ],
+            "signed_p_dual": 0.85107,
+            "abs_auroc": 0.5469,
+            "abs_ci95": [
+              0.3668,
+              0.7304
+            ],
+            "abs_p_dual": 0.41229
+          },
+          "PerturbGLS_Closed": {
+            "signed_auroc": 0.4141,
+            "signed_ci95": [
+              0.2294,
+              0.6029
+            ],
+            "signed_p_dual": 0.87206,
+            "abs_auroc": 0.5769,
+            "abs_ci95": [
+              0.4056,
+              0.7387
+            ],
+            "abs_p_dual": 0.28036
+          },
+          "PerturbGLS_FA": {
+            "signed_auroc": 0.4133,
+            "signed_ci95": [
+              0.2416,
+              0.6096
+            ],
+            "signed_p_dual": 0.87256,
+            "abs_auroc": 0.5771,
+            "abs_ci95": [
+              0.4107,
+              0.739
+            ],
+            "abs_p_dual": 0.28186
+          },
+          "C_Oblique6_C1": {
+            "signed_auroc": 0.485,
+            "signed_ci95": [
+              0.3148,
+              0.6576
+            ],
+            "signed_p_dual": 0.63218,
+            "abs_auroc": 0.4803,
+            "abs_ci95": [
+              0.3034,
+              0.6704
+            ],
+            "abs_p_dual": 0.69165
+          },
+          "C_Oblique6_PerturbGLS_FA": {
+            "signed_auroc": 0.5015,
+            "signed_ci95": [
+              0.3184,
+              0.6853
+            ],
+            "signed_p_dual": 0.56172,
+            "abs_auroc": 0.5115,
+            "abs_ci95": [
+              0.3304,
+              0.7064
+            ],
+            "abs_p_dual": 0.58971
+          }
+        }
+      },
+      "Effector_Exhaustion_TFs": {
+        "n_pos": 10,
+        "expected_sign": -1,
+        "genes_present": [
+          "TOX",
+          "BATF",
+          "IRF4",
+          "BHLHE40",
+          "ZEB2",
+          "EOMES",
+          "TBX21",
+          "NR4A1",
+          "NR4A2",
+          "NR4A3"
+        ],
+        "methods": {
+          "C0": {
+            "signed_auroc": 0.6035,
+            "signed_ci95": [
+              0.4121,
+              0.8086
+            ],
+            "signed_p_dual": 0.09595,
+            "abs_auroc": 0.6125,
+            "abs_ci95": [
+              0.4422,
+              0.7832
+            ],
+            "abs_p_dual": 0.15092
+          },
+          "C1": {
+            "signed_auroc": 0.5999,
+            "signed_ci95": [
+              0.3903,
+              0.7983
+            ],
+            "signed_p_dual": 0.10395,
+            "abs_auroc": 0.6263,
+            "abs_ci95": [
+              0.4416,
+              0.8001
+            ],
+            "abs_p_dual": 0.10995
+          },
+          "PerturbGLS_Closed": {
+            "signed_auroc": 0.5946,
+            "signed_ci95": [
+              0.3812,
+              0.7979
+            ],
+            "signed_p_dual": 0.12044,
+            "abs_auroc": 0.6127,
+            "abs_ci95": [
+              0.4139,
+              0.8037
+            ],
+            "abs_p_dual": 0.15342
+          },
+          "PerturbGLS_FA": {
+            "signed_auroc": 0.5948,
+            "signed_ci95": [
+              0.3924,
+              0.8002
+            ],
+            "signed_p_dual": 0.12044,
+            "abs_auroc": 0.6106,
+            "abs_ci95": [
+              0.4146,
+              0.8056
+            ],
+            "abs_p_dual": 0.16042
+          },
+          "C_Oblique6_C1": {
+            "signed_auroc": 0.6353,
+            "signed_ci95": [
+              0.4427,
+              0.7969
+            ],
+            "signed_p_dual": 0.05547,
+            "abs_auroc": 0.5899,
+            "abs_ci95": [
+              0.3992,
+              0.7459
+            ],
+            "abs_p_dual": 0.21839
+          },
+          "C_Oblique6_PerturbGLS_FA": {
+            "signed_auroc": 0.611,
+            "signed_ci95": [
+              0.4294,
+              0.7968
+            ],
+            "signed_p_dual": 0.08396,
+            "abs_auroc": 0.609,
+            "abs_ci95": [
+              0.4495,
+              0.75
+            ],
+            "abs_p_dual": 0.18191
+          }
+        }
+      },
+      "Senescence_CellCycle_mTOR_NFkB": {
+        "n_pos": 8,
+        "expected_sign": -1,
+        "genes_present": [
+          "MTOR",
+          "RPTOR",
+          "EZH2",
+          "CDKN2A",
+          "TP53",
+          "NFKB1",
+          "RELA",
+          "CDKN1A"
+        ],
+        "methods": {
+          "C0": {
+            "signed_auroc": 0.7008,
+            "signed_ci95": [
+              0.5249,
+              0.862
+            ],
+            "signed_p_dual": 0.01699,
+            "abs_auroc": 0.5538,
+            "abs_ci95": [
+              0.3236,
+              0.7803
+            ],
+            "abs_p_dual": 0.57371
+          },
+          "C1": {
+            "signed_auroc": 0.7085,
+            "signed_ci95": [
+              0.526,
+              0.8694
+            ],
+            "signed_p_dual": 0.01399,
+            "abs_auroc": 0.5621,
+            "abs_ci95": [
+              0.3204,
+              0.7934
+            ],
+            "abs_p_dual": 0.53973
+          },
+          "PerturbGLS_Closed": {
+            "signed_auroc": 0.6893,
+            "signed_ci95": [
+              0.5025,
+              0.8679
+            ],
+            "signed_p_dual": 0.02249,
+            "abs_auroc": 0.5604,
+            "abs_ci95": [
+              0.3607,
+              0.7801
+            ],
+            "abs_p_dual": 0.54823
+          },
+          "PerturbGLS_FA": {
+            "signed_auroc": 0.688,
+            "signed_ci95": [
+              0.5066,
+              0.8644
+            ],
+            "signed_p_dual": 0.02449,
+            "abs_auroc": 0.5589,
+            "abs_ci95": [
+              0.3475,
+              0.7745
+            ],
+            "abs_p_dual": 0.55472
+          },
+          "C_Oblique6_C1": {
+            "signed_auroc": 0.7618,
+            "signed_ci95": [
+              0.5615,
+              0.9137
+            ],
+            "signed_p_dual": 0.0035,
+            "abs_auroc": 0.7006,
+            "abs_ci95": [
+              0.5352,
+              0.8388
+            ],
+            "abs_p_dual": 0.08096
+          },
+          "C_Oblique6_PerturbGLS_FA": {
+            "signed_auroc": 0.7647,
+            "signed_ci95": [
+              0.5639,
+              0.9201
+            ],
+            "signed_p_dual": 0.0035,
+            "abs_auroc": 0.7086,
+            "abs_ci95": [
+              0.5273,
+              0.881
+            ],
+            "abs_p_dual": 0.07646
+          }
+        }
+      }
+    }
+  },
+  "part2_suite4_per_gene_table": {
+    "Rest": [
+      {
+        "gene": "TCF7",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -1.017,
+        "C1_percentile": 13.5,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.679,
+        "PerturbGLS_FA_percentile": 21.9,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 15.7
+      },
+      {
+        "gene": "LEF1",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.041,
+        "C1_percentile": 49.0,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.078,
+        "PerturbGLS_FA_percentile": 54.6,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 13.297
+      },
+      {
+        "gene": "FOXO1",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -3.206,
+        "C1_percentile": 0.2,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -2.992,
+        "PerturbGLS_FA_percentile": 0.5,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 28.95
+      },
+      {
+        "gene": "MYB",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 2.297,
+        "C1_percentile": 98.4,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 2.032,
+        "PerturbGLS_FA_percentile": 97.3,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 25.79
+      },
+      {
+        "gene": "BACH2",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 0.136,
+        "C1_percentile": 57.2,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.149,
+        "PerturbGLS_FA_percentile": 44.1,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 17.971
+      },
+      {
+        "gene": "KLF2",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -2.18,
+        "C1_percentile": 1.4,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -2.012,
+        "PerturbGLS_FA_percentile": 2.2,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 27.187
+      },
+      {
+        "gene": "SATB1",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 1.093,
+        "C1_percentile": 88.0,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 2.234,
+        "PerturbGLS_FA_percentile": 98.1,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 37.209
+      },
+      {
+        "gene": "ID3",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.991,
+        "C1_percentile": 14.1,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -1.133,
+        "PerturbGLS_FA_percentile": 10.3,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 15.437
+      },
+      {
+        "gene": "IL7R",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": false
+      },
+      {
+        "gene": "CCR7",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 0.175,
+        "C1_percentile": 58.9,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.052,
+        "PerturbGLS_FA_percentile": 48.5,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 14.906
+      },
+      {
+        "gene": "TOX",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.639,
+        "C1_percentile": 24.7,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.824,
+        "PerturbGLS_FA_percentile": 17.7,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 14.119
+      },
+      {
+        "gene": "PRDM1",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": false
+      },
+      {
+        "gene": "BATF",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.582,
+        "C1_percentile": 4.6,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -2.269,
+        "PerturbGLS_FA_percentile": 1.4,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 34.223
+      },
+      {
+        "gene": "IRF4",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.738,
+        "C1_percentile": 3.3,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -1.876,
+        "PerturbGLS_FA_percentile": 2.7,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 19.54
+      },
+      {
+        "gene": "BHLHE40",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -2.757,
+        "C1_percentile": 0.5,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -2.657,
+        "PerturbGLS_FA_percentile": 0.9,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 25.11
+      },
+      {
+        "gene": "ZEB2",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.643,
+        "C1_percentile": 24.5,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.611,
+        "PerturbGLS_FA_percentile": 24.2,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 25.1
+      },
+      {
+        "gene": "EOMES",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.637,
+        "C1_percentile": 76.5,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.092,
+        "PerturbGLS_FA_percentile": 55.2,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 16.435
+      },
+      {
+        "gene": "TBX21",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.89,
+        "C1_percentile": 2.2,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -2.874,
+        "PerturbGLS_FA_percentile": 0.6,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 26.329
+      },
+      {
+        "gene": "NR4A1",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.08,
+        "C1_percentile": 54.6,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.698,
+        "PerturbGLS_FA_percentile": 21.3,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 20.295
+      },
+      {
+        "gene": "NR4A2",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.276,
+        "C1_percentile": 63.0,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.283,
+        "PerturbGLS_FA_percentile": 63.7,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 13.721
+      },
+      {
+        "gene": "NR4A3",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.819,
+        "C1_percentile": 18.9,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.356,
+        "PerturbGLS_FA_percentile": 34.8,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 21.218
+      },
+      {
+        "gene": "MTOR",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": false
+      },
+      {
+        "gene": "RPTOR",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.397,
+        "C1_percentile": 6.7,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -1.895,
+        "PerturbGLS_FA_percentile": 2.6,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 26.325
+      },
+      {
+        "gene": "EZH2",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 1.797,
+        "C1_percentile": 96.2,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 2.694,
+        "PerturbGLS_FA_percentile": 99.1,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 38.283
+      },
+      {
+        "gene": "CDKN2A",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.027,
+        "C1_percentile": 13.3,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.492,
+        "PerturbGLS_FA_percentile": 28.7,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 16.951
+      },
+      {
+        "gene": "TP53",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -2.999,
+        "C1_percentile": 0.4,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -1.943,
+        "PerturbGLS_FA_percentile": 2.5,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 18.497
+      },
+      {
+        "gene": "NFKB1",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.033,
+        "C1_percentile": 52.4,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.847,
+        "PerturbGLS_FA_percentile": 83.3,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 24.428
+      },
+      {
+        "gene": "RELA",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.179,
+        "C1_percentile": 10.1,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.746,
+        "PerturbGLS_FA_percentile": 19.9,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 23.079
+      },
+      {
+        "gene": "CDKN1A",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.609,
+        "C1_percentile": 25.5,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -1.369,
+        "PerturbGLS_FA_percentile": 6.8,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 19.629
+      },
+      {
+        "gene": "CDKN2B",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": false
+      }
+    ],
+    "Stim8hr": [
+      {
+        "gene": "TCF7",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.197,
+        "C1_percentile": 42.8,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.295,
+        "PerturbGLS_FA_percentile": 38.3,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 15.849
+      },
+      {
+        "gene": "LEF1",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.286,
+        "C1_percentile": 38.7,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.144,
+        "PerturbGLS_FA_percentile": 46.0,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 14.142
+      },
+      {
+        "gene": "FOXO1",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -1.572,
+        "C1_percentile": 3.8,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -1.451,
+        "PerturbGLS_FA_percentile": 4.8,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 24.407
+      },
+      {
+        "gene": "MYB",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 0.422,
+        "C1_percentile": 71.4,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 0.673,
+        "PerturbGLS_FA_percentile": 79.9,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 23.195
+      },
+      {
+        "gene": "BACH2",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 0.895,
+        "C1_percentile": 85.8,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 0.718,
+        "PerturbGLS_FA_percentile": 81.2,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 17.352
+      },
+      {
+        "gene": "KLF2",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -2.807,
+        "C1_percentile": 0.2,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -2.339,
+        "PerturbGLS_FA_percentile": 0.8,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 24.604
+      },
+      {
+        "gene": "SATB1",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.617,
+        "C1_percentile": 24.4,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.573,
+        "PerturbGLS_FA_percentile": 26.1,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 27.491
+      },
+      {
+        "gene": "ID3",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 0.099,
+        "C1_percentile": 57.4,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.201,
+        "PerturbGLS_FA_percentile": 43.1,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 16.165
+      },
+      {
+        "gene": "IL7R",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.626,
+        "C1_percentile": 24.1,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -1.457,
+        "PerturbGLS_FA_percentile": 4.7,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 44.343
+      },
+      {
+        "gene": "CCR7",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 0.503,
+        "C1_percentile": 74.1,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 0.54,
+        "PerturbGLS_FA_percentile": 75.7,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 15.212
+      },
+      {
+        "gene": "TOX",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.225,
+        "C1_percentile": 63.3,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.469,
+        "PerturbGLS_FA_percentile": 73.3,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 14.633
+      },
+      {
+        "gene": "PRDM1",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": false
+      },
+      {
+        "gene": "BATF",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -2.859,
+        "C1_percentile": 0.2,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -3.314,
+        "PerturbGLS_FA_percentile": 0.1,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 31.669
+      },
+      {
+        "gene": "IRF4",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.084,
+        "C1_percentile": 10.6,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.781,
+        "PerturbGLS_FA_percentile": 18.3,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 20.262
+      },
+      {
+        "gene": "BHLHE40",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -4.531,
+        "C1_percentile": 0.0,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -4.631,
+        "PerturbGLS_FA_percentile": 0.0,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 28.65
+      },
+      {
+        "gene": "ZEB2",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.378,
+        "C1_percentile": 34.4,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.157,
+        "PerturbGLS_FA_percentile": 45.5,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 23.801
+      },
+      {
+        "gene": "EOMES",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.322,
+        "C1_percentile": 67.4,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.082,
+        "PerturbGLS_FA_percentile": 49.0,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 15.859
+      },
+      {
+        "gene": "TBX21",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.704,
+        "C1_percentile": 2.8,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -2.802,
+        "PerturbGLS_FA_percentile": 0.3,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 28.584
+      },
+      {
+        "gene": "NR4A1",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.324,
+        "C1_percentile": 36.9,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.305,
+        "PerturbGLS_FA_percentile": 37.9,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 18.319
+      },
+      {
+        "gene": "NR4A2",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.15,
+        "C1_percentile": 45.0,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.268,
+        "PerturbGLS_FA_percentile": 39.7,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 14.622
+      },
+      {
+        "gene": "NR4A3",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.222,
+        "C1_percentile": 63.1,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.406,
+        "PerturbGLS_FA_percentile": 71.0,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 21.643
+      },
+      {
+        "gene": "MTOR",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.657,
+        "C1_percentile": 22.9,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -1.142,
+        "PerturbGLS_FA_percentile": 9.3,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 35.917
+      },
+      {
+        "gene": "RPTOR",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.575,
+        "C1_percentile": 26.2,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.653,
+        "PerturbGLS_FA_percentile": 22.9,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 25.632
+      },
+      {
+        "gene": "EZH2",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.521,
+        "C1_percentile": 74.7,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 1.863,
+        "PerturbGLS_FA_percentile": 96.5,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 34.572
+      },
+      {
+        "gene": "CDKN2A",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.772,
+        "C1_percentile": 18.6,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.391,
+        "PerturbGLS_FA_percentile": 33.8,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 16.382
+      },
+      {
+        "gene": "TP53",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.844,
+        "C1_percentile": 2.1,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -1.343,
+        "PerturbGLS_FA_percentile": 6.2,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 15.412
+      },
+      {
+        "gene": "NFKB1",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 1.231,
+        "C1_percentile": 91.9,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 1.659,
+        "PerturbGLS_FA_percentile": 95.6,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 24.426
+      },
+      {
+        "gene": "RELA",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.902,
+        "C1_percentile": 1.9,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -1.493,
+        "PerturbGLS_FA_percentile": 4.4,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 24.842
+      },
+      {
+        "gene": "CDKN1A",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.413,
+        "C1_percentile": 32.9,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.665,
+        "PerturbGLS_FA_percentile": 22.6,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 19.573
+      },
+      {
+        "gene": "CDKN2B",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": false
+      }
+    ],
+    "Stim48hr": [
+      {
+        "gene": "TCF7",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.264,
+        "C1_percentile": 39.9,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.414,
+        "PerturbGLS_FA_percentile": 33.2,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 13.877
+      },
+      {
+        "gene": "LEF1",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.307,
+        "C1_percentile": 37.9,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.396,
+        "PerturbGLS_FA_percentile": 34.1,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 11.341
+      },
+      {
+        "gene": "FOXO1",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 0.264,
+        "C1_percentile": 62.8,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 0.37,
+        "PerturbGLS_FA_percentile": 67.6,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 22.073
+      },
+      {
+        "gene": "MYB",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 1.421,
+        "C1_percentile": 93.0,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 1.135,
+        "PerturbGLS_FA_percentile": 88.8,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 21.097
+      },
+      {
+        "gene": "BACH2",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": 1.216,
+        "C1_percentile": 90.1,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 1.397,
+        "PerturbGLS_FA_percentile": 92.5,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 14.518
+      },
+      {
+        "gene": "KLF2",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -3.414,
+        "C1_percentile": 0.2,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -3.153,
+        "PerturbGLS_FA_percentile": 0.2,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 19.757
+      },
+      {
+        "gene": "SATB1",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -1.298,
+        "C1_percentile": 7.9,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -1.269,
+        "PerturbGLS_FA_percentile": 8.1,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 25.023
+      },
+      {
+        "gene": "ID3",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.663,
+        "C1_percentile": 23.9,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.673,
+        "PerturbGLS_FA_percentile": 23.3,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 13.745
+      },
+      {
+        "gene": "IL7R",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.724,
+        "C1_percentile": 21.7,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.79,
+        "PerturbGLS_FA_percentile": 19.4,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 35.894
+      },
+      {
+        "gene": "CCR7",
+        "subgroup": "Stemness_NaiveCM",
+        "expected_sign": 1,
+        "present": true,
+        "C1_zscore": -0.128,
+        "C1_percentile": 45.6,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": -0.128,
+        "PerturbGLS_FA_percentile": 46.2,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 13.416
+      },
+      {
+        "gene": "TOX",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.081,
+        "C1_percentile": 47.9,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.104,
+        "PerturbGLS_FA_percentile": 47.3,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 13.056
+      },
+      {
+        "gene": "PRDM1",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": false
+      },
+      {
+        "gene": "BATF",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -2.043,
+        "C1_percentile": 1.7,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -2.593,
+        "PerturbGLS_FA_percentile": 0.6,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 30.835
+      },
+      {
+        "gene": "IRF4",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.492,
+        "C1_percentile": 71.7,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.69,
+        "PerturbGLS_FA_percentile": 78.4,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 18.639
+      },
+      {
+        "gene": "BHLHE40",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -3.932,
+        "C1_percentile": 0.1,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -4.103,
+        "PerturbGLS_FA_percentile": 0.1,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 26.587
+      },
+      {
+        "gene": "ZEB2",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.956,
+        "C1_percentile": 14.8,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.587,
+        "PerturbGLS_FA_percentile": 26.4,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 17.729
+      },
+      {
+        "gene": "EOMES",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.595,
+        "C1_percentile": 75.5,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.282,
+        "PerturbGLS_FA_percentile": 64.1,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 13.072
+      },
+      {
+        "gene": "TBX21",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.645,
+        "C1_percentile": 3.9,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -2.174,
+        "PerturbGLS_FA_percentile": 1.3,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 26.343
+      },
+      {
+        "gene": "NR4A1",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.515,
+        "C1_percentile": 72.6,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.358,
+        "PerturbGLS_FA_percentile": 67.1,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 16.431
+      },
+      {
+        "gene": "NR4A2",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.638,
+        "C1_percentile": 24.7,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.645,
+        "PerturbGLS_FA_percentile": 24.1,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 12.612
+      },
+      {
+        "gene": "NR4A3",
+        "subgroup": "Effector_Exhaustion_TFs",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 1.06,
+        "C1_percentile": 87.5,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 1.75,
+        "PerturbGLS_FA_percentile": 96.0,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 21.924
+      },
+      {
+        "gene": "MTOR",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -4.014,
+        "C1_percentile": 0.1,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -4.032,
+        "PerturbGLS_FA_percentile": 0.1,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 38.757
+      },
+      {
+        "gene": "RPTOR",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.672,
+        "C1_percentile": 23.4,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.529,
+        "PerturbGLS_FA_percentile": 28.6,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 23.221
+      },
+      {
+        "gene": "EZH2",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.104,
+        "C1_percentile": 46.6,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 0.18,
+        "PerturbGLS_FA_percentile": 59.8,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 29.453
+      },
+      {
+        "gene": "CDKN2A",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.025,
+        "C1_percentile": 50.7,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": 0.188,
+        "PerturbGLS_FA_percentile": 60.2,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 14.748
+      },
+      {
+        "gene": "TP53",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -2.238,
+        "C1_percentile": 1.2,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -1.852,
+        "PerturbGLS_FA_percentile": 2.5,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 14.495
+      },
+      {
+        "gene": "NFKB1",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -1.085,
+        "C1_percentile": 11.8,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -1.063,
+        "PerturbGLS_FA_percentile": 12.1,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 20.354
+      },
+      {
+        "gene": "RELA",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": -0.71,
+        "C1_percentile": 22.1,
+        "C1_sign_match": true,
+        "PerturbGLS_FA_zscore": -0.849,
+        "PerturbGLS_FA_percentile": 17.6,
+        "PerturbGLS_FA_sign_match": true,
+        "target_L2_norm": 20.727
+      },
+      {
+        "gene": "CDKN1A",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": true,
+        "C1_zscore": 0.656,
+        "C1_percentile": 77.5,
+        "C1_sign_match": false,
+        "PerturbGLS_FA_zscore": 0.402,
+        "PerturbGLS_FA_percentile": 68.8,
+        "PerturbGLS_FA_sign_match": false,
+        "target_L2_norm": 16.664
+      },
+      {
+        "gene": "CDKN2B",
+        "subgroup": "Senescence_CellCycle_mTOR_NFkB",
+        "expected_sign": -1,
+        "present": false
+      }
+    ]
+  },
+  "part3_exact_signflip_and_v13_housekeeping": {
+    "exact_signflip_audit": {
+      "mix": {
+        "K": 11,
+        "n_exact_sign_vectors": 2048,
+        "null_hypothesis": "H0: paired per-cohort marginal gain d_k = mean_{j!=k}(rho_C1(k,j) - rho_C0(k,j)) is symmetric about 0 under independent sign flips s_k in {-1,+1}",
+        "test_statistic": "T = mean_k(d_k) == exact mean pairwise delta(C1 - C0)",
+        "obs_delta_mean3": 0.1488,
+        "per_cohort_d_k": [
+          0.1596,
+          0.0415,
+          0.1734,
+          0.1261,
+          0.1457,
+          0.419,
+          0.1109,
+          0.0992,
+          0.1006,
+          0.1153,
+          0.1454
+        ],
+        "n_cohorts_positive_d_k": 11,
+        "exact_p_onesided": 0.000488,
+        "exact_p_twosided": 0.000977,
+        "jackknife_se": 0.0647,
+        "v13_4_recorded_signflip": null
+      },
+      "unif": {
+        "K": 8,
+        "n_exact_sign_vectors": 256,
+        "null_hypothesis": "H0: paired per-cohort marginal gain d_k = mean_{j!=k}(rho_C1(k,j) - rho_C0(k,j)) is symmetric about 0 under independent sign flips s_k in {-1,+1}",
+        "test_statistic": "T = mean_k(d_k) == exact mean pairwise delta(C1 - C0)",
+        "obs_delta_mean3": 0.1715,
+        "per_cohort_d_k": [
+          0.0417,
+          0.1575,
+          0.4579,
+          0.1456,
+          0.1281,
+          0.1439,
+          0.138,
+          0.1596
+        ],
+        "n_cohorts_positive_d_k": 8,
+        "exact_p_onesided": 0.003906,
+        "exact_p_twosided": 0.007812,
+        "jackknife_se": 0.1004,
+        "v13_4_recorded_signflip": null
+      }
+    },
+    "housekeeping_4items": {
+      "item1_Kared_LoTartaro_Shetty_in_01_data": {
+        "kared": [],
+        "tartaro": [],
+        "shetty": []
+      },
+      "item2_Suite3_min_q_exact": {
+        "cond": "all",
+        "test": "S3_summary",
+        "method": "all",
+        "exact_q": 0.67657,
+        "rounded_3dp": 0.677,
+        "rounded_4dp": 0.6766
+      },
+      "item3_Stim48hr_mix_neg_pairs": {
+        "C0_neg_count": "19/55",
+        "C0_neg_pct_exact": 34.55,
+        "C1_neg_count": "2/55",
+        "C1_neg_pct_exact": 3.64
+      },
+      "item4_Zhu_OneK1K_naming_provenance": "Cohort ID 'Zhu_OneK1K' in frozen manifests refers to the OneK1K population PBMC cohort (Yazar et al., Science 2022; n=981 healthy donors), originally pre-aligned to the Zhu 2026 Perturb-seq 5,116-gene axis in our v10/v11 preprocessing; in the manuscript it is labeled 'OneK1K' (Yazar et al. 2022) to avoid confusion with the Zhu 2026 Perturb-seq screen."
+    }
+  }
+}

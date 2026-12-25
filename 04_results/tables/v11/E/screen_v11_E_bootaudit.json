@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "script": "02_code/scripts/v11/E/01_audit_old_boot.py",
+  "git_hash": "019d798490f789f2eca6066e8fc2122659b11d02",
+  "prereg_sha256": "71f54b9a354044192aedf7e56aa9e1e051347f6ed8fd23ebd27406d43f7caf32",
+  "seed": 20261223,
+  "inputs": [
+   {
+    "path": "/home/sine/ProB/01_data/derived/arrays.npz",
+    "size": 5238758,
+    "md5": "1f5db5386c6a3149025b1877d7083e07",
+    "sha16": "e4f6d2b85c1b9f96"
+   }
+  ],
+  "runtime_s": 44.3,
+  "definitions_version": "v11.0",
+  "note": "synthetic audit of v10 cohort_bootstrap; n_rep=200 n_targets=2000"
+ },
+ "truth": {
+  "within": 0.65,
+  "between": 0.0,
+  "cohort_sizes": [
+   1,
+   1,
+   3,
+   1
+  ]
+ },
+ "old": {
+  "mean_est": 0.1481,
+  "bias": 0.1481,
+  "sd_across_reps": 0.0072,
+  "ci_coverage_of_zero": 0.885,
+  "mean_ci_width": 0.4947,
+  "nan_drop_fraction": 0.0118
+ },
+ "new": {
+  "mean_est": -0.0007,
+  "bias": -0.0007,
+  "sd_across_reps": 0.0086,
+  "ci_coverage_of_zero": 0.985,
+  "mean_ci_width": 0.0579,
+  "single_cohort_draw_fraction": 0.01595
+ },
+ "new2_signature_cross_cohort": {
+  "mean_est": -0.0004,
+  "sd_across_reps": 0.0084
+ },
+ "exact_enumeration_example_rep0": {
+  "mean": 0.012284063459163124,
+  "sd": 0.012803476578490076,
+  "q025": -0.012711827354068483,
+  "q975": 0.03971105796241692,
+  "p_single_cohort": 0.015625,
+  "n_draws": 252
+ },
+ "unit_test_new_bias_lt_0_01": true
+}

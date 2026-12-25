@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "script": "02_code/scripts/v11/B/03_pdf_audit.py",
+  "git_hash": "019d798490f789f2eca6066e8fc2122659b11d02",
+  "prereg_sha256": "71f54b9a354044192aedf7e56aa9e1e051347f6ed8fd23ebd27406d43f7caf32",
+  "seed": 20261223,
+  "inputs": [
+   {
+    "path": "/home/sine/ProB/05_manuscript/ismb2027/ismb2027_main.pdf",
+    "size": 235669,
+    "md5": "8551dc98176bf75e4d78961d30e31218",
+    "sha16": "13a5f5f659fae86b"
+   },
+   {
+    "path": "/home/sine/ProB/05_manuscript/ismb2027/ismb2027_supplement.pdf",
+    "size": 191867,
+    "md5": "1a67367202623794628fcec5989fa56d",
+    "sha16": "8e22ffdd5f29b8e6"
+   }
+  ],
+  "runtime_s": 0.8,
+  "definitions_version": "v11.0",
+  "note": "B3 compiled-PDF text audit"
+ },
+ "pdfs": {
+  "main": {
+   "path": "/home/sine/ProB/05_manuscript/ismb2027/ismb2027_main.pdf",
+   "n_pages": 9,
+   "n_chars": 51666,
+   "control_chars_lt32_excl_ws": 0,
+   "ctrl_codepoints": [],
+   "n_question_pairs": 0,
+   "n_replacement_char": 0,
+   "header_lines": [
+    "Bioinformatics, 2027, , 1–9",
+    "Bioinformatics, 2027, Volume , Issue"
+   ],
+   "lines_with_11k": [
+    "across > 11,000 targets, how large is the cross-source agreement",
+    ">11,000"
+   ],
+   "lines_with_11000": [],
+   "tab_suspect_lines": [
+    "is a frame operator, not an orthogonal projection (idempotency"
+   ],
+   "repr_11k": [
+    "'across > 11,000 targets, how large is the cross-source agreement'",
+    "'>11,000'"
+   ],
+   "repr_header": [
+    "'Bioinformatics, 2027, Volume , Issue'",
+    "'Bioinformatics, 2027, Volume , Issue'",
+    "'Bioinformatics, 2027, Volume , Issue'",
+    "'Bioinformatics, 2027, Volume , Issue'",
+    "'Bioinformatics, 2027, Volume , Issue'"
+   ],
+   "pages_with_S40_or_idempotency": [
+    3,
+    4
+   ],
+   "s40_excerpt": "'ts\\nat p\\n<\\n0.05,\\nand the top 200 genes per direction and\\ngroup; three of the six signatures therefore share the cohort\\nthat\\ndefined\\nthe\\nmodules\\n(Supplementary\\nSection\\nS10.1;\\ndocs/module_provenance.md).\\nRows of B are scaled by\\n1/\\n√\\n|m|. Modules overlap (213 genes belong to more than one\\nmodule, at most three; 15 of the 45 pairs share genes), so B⊤B\\nis a frame operator, not an orthogonal projection (idempotency\\nerror 0.025; eigenvalues of BB⊤0.34–1.89). The orthogonal\\nprojection onto the row space of B is P = B⊤(BB⊤)+B\\n((·)+ the Moore–Penrose inverse), which equals QQ⊤for an\\northonormal basis Q of that row space (maximum difference\\n3×10−17). The projected weights are ˜wi = Pwi, and all results\\nuse P; the frame operator is kept only in the audit. Controls\\n(Supplementary Section S9) are the fra'",
+   "suspicious_words": []
+  },
+  "supplement": {
+   "path": "/home/sine/ProB/05_manuscript/ismb2027/ismb2027_supplement.pdf",
+   "n_pages": 29,
+   "n_chars": 94336,
+   "control_chars_lt32_excl_ws": 0,
+   "ctrl_codepoints": [],
+   "n_question_pairs": 0,
+   "n_replacement_char": 0,
+   "header_lines": [],
+   "lines_with_11k": [],
+   "lines_with_11000": [],
+   "tab_suspect_lines": [
+    "module sizes 874; eigenvalues of BB⊤0.340–1.889; idempotency error max |(B⊤B)2 −B⊤B| = 0.0251 vs 0 for"
+   ],
+   "repr_11k": [],
+   "repr_header": [],
+   "pages_with_S40_or_idempotency": [
+    1,
+    2,
+    17,
+    25
+   ],
+   "s40_excerpt": null,
+   "suspicious_words": []
+  }
+ }
+}

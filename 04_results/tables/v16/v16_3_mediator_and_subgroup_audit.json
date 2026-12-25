@@ -1,0 +1,2540 @@
+{
+  "meta": {
+    "seed": 20261225,
+    "nperm": 2000,
+    "nboot": 2000,
+    "elapsed_sec": 204.6
+  },
+  "part1_confounder_vs_mediator": {
+    "Rest": {
+      "Unresidualized": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 9,
+            "auroc": 0.4229,
+            "boot_ci95": [
+              0.2011,
+              0.6582
+            ],
+            "boot_se": 0.1173,
+            "p_dual": 0.78061
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 9,
+            "auroc": 0.4207,
+            "boot_ci95": [
+              0.1993,
+              0.6568
+            ],
+            "boot_se": 0.1168,
+            "p_dual": 0.78961
+          },
+          "PG_FA": {
+            "n_pos": 9,
+            "auroc": 0.4194,
+            "boot_ci95": [
+              0.2032,
+              0.6595
+            ],
+            "boot_se": 0.1193,
+            "p_dual": 0.78661
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.7274,
+            "boot_ci95": [
+              0.5542,
+              0.8789
+            ],
+            "boot_se": 0.0841,
+            "p_dual": 0.004
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.7582,
+            "boot_ci95": [
+              0.5967,
+              0.8937
+            ],
+            "boot_se": 0.0783,
+            "p_dual": 0.0015
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.7778,
+            "boot_ci95": [
+              0.6329,
+              0.9023
+            ],
+            "boot_se": 0.0683,
+            "p_dual": 0.001
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 7,
+            "auroc": 0.7079,
+            "boot_ci95": [
+              0.4583,
+              0.9092
+            ],
+            "boot_se": 0.1175,
+            "p_dual": 0.02549
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 7,
+            "auroc": 0.7101,
+            "boot_ci95": [
+              0.439,
+              0.9211
+            ],
+            "boot_se": 0.1255,
+            "p_dual": 0.02649
+          },
+          "PG_FA": {
+            "n_pos": 7,
+            "auroc": 0.6531,
+            "boot_ci95": [
+              0.3541,
+              0.9037
+            ],
+            "boot_se": 0.1417,
+            "p_dual": 0.07646
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 108,
+            "auroc": 0.6304,
+            "boot_ci95": [
+              0.572,
+              0.6908
+            ],
+            "boot_se": 0.03,
+            "p_dual": 0.0035
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 108,
+            "auroc": 0.646,
+            "boot_ci95": [
+              0.5865,
+              0.7071
+            ],
+            "boot_se": 0.03,
+            "p_dual": 0.001
+          },
+          "PG_FA": {
+            "n_pos": 108,
+            "auroc": 0.6601,
+            "boot_ci95": [
+              0.5998,
+              0.7159
+            ],
+            "boot_se": 0.0294,
+            "p_dual": 0.0005
+          }
+        }
+      },
+      "NM_only_2vec": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 9,
+            "auroc": 0.3571,
+            "boot_ci95": [
+              0.182,
+              0.5547
+            ],
+            "boot_se": 0.0955,
+            "p_dual": 0.93153
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 9,
+            "auroc": 0.3452,
+            "boot_ci95": [
+              0.1744,
+              0.5383
+            ],
+            "boot_se": 0.0941,
+            "p_dual": 0.94103
+          },
+          "PG_FA": {
+            "n_pos": 9,
+            "auroc": 0.3347,
+            "boot_ci95": [
+              0.1601,
+              0.5276
+            ],
+            "boot_se": 0.094,
+            "p_dual": 0.95552
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.5781,
+            "boot_ci95": [
+              0.4143,
+              0.7168
+            ],
+            "boot_se": 0.0793,
+            "p_dual": 0.16492
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.6012,
+            "boot_ci95": [
+              0.4094,
+              0.7567
+            ],
+            "boot_se": 0.0883,
+            "p_dual": 0.11794
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.5839,
+            "boot_ci95": [
+              0.396,
+              0.7515
+            ],
+            "boot_se": 0.0939,
+            "p_dual": 0.14843
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 7,
+            "auroc": 0.758,
+            "boot_ci95": [
+              0.5531,
+              0.9477
+            ],
+            "boot_se": 0.1075,
+            "p_dual": 0.0085
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 7,
+            "auroc": 0.8087,
+            "boot_ci95": [
+              0.6261,
+              0.9547
+            ],
+            "boot_se": 0.0868,
+            "p_dual": 0.0025
+          },
+          "PG_FA": {
+            "n_pos": 7,
+            "auroc": 0.7673,
+            "boot_ci95": [
+              0.5768,
+              0.9298
+            ],
+            "boot_se": 0.0931,
+            "p_dual": 0.008
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 108,
+            "auroc": 0.575,
+            "boot_ci95": [
+              0.5157,
+              0.6303
+            ],
+            "boot_se": 0.0298,
+            "p_dual": 0.11394
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 108,
+            "auroc": 0.5466,
+            "boot_ci95": [
+              0.4861,
+              0.6064
+            ],
+            "boot_se": 0.0304,
+            "p_dual": 0.46077
+          },
+          "PG_FA": {
+            "n_pos": 108,
+            "auroc": 0.5541,
+            "boot_ci95": [
+              0.4973,
+              0.6075
+            ],
+            "boot_se": 0.0288,
+            "p_dual": 0.3918
+          }
+        }
+      },
+      "Base4_NM_Act": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 9,
+            "auroc": 0.3628,
+            "boot_ci95": [
+              0.1921,
+              0.5614
+            ],
+            "boot_se": 0.0942,
+            "p_dual": 0.92204
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 9,
+            "auroc": 0.3502,
+            "boot_ci95": [
+              0.1823,
+              0.5515
+            ],
+            "boot_se": 0.0928,
+            "p_dual": 0.93753
+          },
+          "PG_FA": {
+            "n_pos": 9,
+            "auroc": 0.3436,
+            "boot_ci95": [
+              0.1689,
+              0.5396
+            ],
+            "boot_se": 0.0937,
+            "p_dual": 0.94803
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.5863,
+            "boot_ci95": [
+              0.4211,
+              0.7418
+            ],
+            "boot_se": 0.0822,
+            "p_dual": 0.14393
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.603,
+            "boot_ci95": [
+              0.4204,
+              0.7584
+            ],
+            "boot_se": 0.0897,
+            "p_dual": 0.11444
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.5886,
+            "boot_ci95": [
+              0.3956,
+              0.7614
+            ],
+            "boot_se": 0.0961,
+            "p_dual": 0.13743
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 7,
+            "auroc": 0.769,
+            "boot_ci95": [
+              0.5666,
+              0.9496
+            ],
+            "boot_se": 0.1032,
+            "p_dual": 0.005
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 7,
+            "auroc": 0.7928,
+            "boot_ci95": [
+              0.6038,
+              0.9571
+            ],
+            "boot_se": 0.0954,
+            "p_dual": 0.003
+          },
+          "PG_FA": {
+            "n_pos": 7,
+            "auroc": 0.7617,
+            "boot_ci95": [
+              0.558,
+              0.9296
+            ],
+            "boot_se": 0.0982,
+            "p_dual": 0.0075
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 108,
+            "auroc": 0.5744,
+            "boot_ci95": [
+              0.5122,
+              0.6336
+            ],
+            "boot_se": 0.0308,
+            "p_dual": 0.12144
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 108,
+            "auroc": 0.5505,
+            "boot_ci95": [
+              0.4956,
+              0.6097
+            ],
+            "boot_se": 0.0296,
+            "p_dual": 0.41829
+          },
+          "PG_FA": {
+            "n_pos": 108,
+            "auroc": 0.559,
+            "boot_ci95": [
+              0.5029,
+              0.6124
+            ],
+            "boot_se": 0.0282,
+            "p_dual": 0.34533
+          }
+        }
+      },
+      "Expanded6_All": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 9,
+            "auroc": 0.3793,
+            "boot_ci95": [
+              0.1836,
+              0.5736
+            ],
+            "boot_se": 0.0973,
+            "p_dual": 0.89805
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 9,
+            "auroc": 0.3699,
+            "boot_ci95": [
+              0.1749,
+              0.5588
+            ],
+            "boot_se": 0.0969,
+            "p_dual": 0.90205
+          },
+          "PG_FA": {
+            "n_pos": 9,
+            "auroc": 0.3574,
+            "boot_ci95": [
+              0.185,
+              0.5504
+            ],
+            "boot_se": 0.0929,
+            "p_dual": 0.92104
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.5949,
+            "boot_ci95": [
+              0.4277,
+              0.7583
+            ],
+            "boot_se": 0.0856,
+            "p_dual": 0.13093
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.6013,
+            "boot_ci95": [
+              0.4238,
+              0.7594
+            ],
+            "boot_se": 0.088,
+            "p_dual": 0.12144
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.58,
+            "boot_ci95": [
+              0.395,
+              0.7643
+            ],
+            "boot_se": 0.0941,
+            "p_dual": 0.15992
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 7,
+            "auroc": 0.7558,
+            "boot_ci95": [
+              0.5412,
+              0.9433
+            ],
+            "boot_se": 0.1073,
+            "p_dual": 0.0095
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 7,
+            "auroc": 0.7857,
+            "boot_ci95": [
+              0.5955,
+              0.9487
+            ],
+            "boot_se": 0.0923,
+            "p_dual": 0.0045
+          },
+          "PG_FA": {
+            "n_pos": 7,
+            "auroc": 0.7626,
+            "boot_ci95": [
+              0.5648,
+              0.9241
+            ],
+            "boot_se": 0.0949,
+            "p_dual": 0.009
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 108,
+            "auroc": 0.5683,
+            "boot_ci95": [
+              0.5069,
+              0.6249
+            ],
+            "boot_se": 0.0304,
+            "p_dual": 0.15492
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 108,
+            "auroc": 0.556,
+            "boot_ci95": [
+              0.4977,
+              0.6111
+            ],
+            "boot_se": 0.0293,
+            "p_dual": 0.32034
+          },
+          "PG_FA": {
+            "n_pos": 108,
+            "auroc": 0.5539,
+            "boot_ci95": [
+              0.5004,
+              0.6077
+            ],
+            "boot_se": 0.0278,
+            "p_dual": 0.37931
+          }
+        }
+      }
+    },
+    "Stim8hr": {
+      "Unresidualized": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.4225,
+            "boot_ci95": [
+              0.2496,
+              0.597
+            ],
+            "boot_se": 0.0899,
+            "p_dual": 0.7931
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.4175,
+            "boot_ci95": [
+              0.2413,
+              0.5932
+            ],
+            "boot_se": 0.0898,
+            "p_dual": 0.81059
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.4004,
+            "boot_ci95": [
+              0.2188,
+              0.5836
+            ],
+            "boot_se": 0.0943,
+            "p_dual": 0.85707
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.6765,
+            "boot_ci95": [
+              0.5108,
+              0.8398
+            ],
+            "boot_se": 0.0848,
+            "p_dual": 0.02899
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.6608,
+            "boot_ci95": [
+              0.5016,
+              0.8325
+            ],
+            "boot_se": 0.0862,
+            "p_dual": 0.03848
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.6651,
+            "boot_ci95": [
+              0.5048,
+              0.8192
+            ],
+            "boot_se": 0.0819,
+            "p_dual": 0.03298
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 8,
+            "auroc": 0.6611,
+            "boot_ci95": [
+              0.4341,
+              0.8492
+            ],
+            "boot_se": 0.1072,
+            "p_dual": 0.06247
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 8,
+            "auroc": 0.6546,
+            "boot_ci95": [
+              0.3946,
+              0.874
+            ],
+            "boot_se": 0.1224,
+            "p_dual": 0.06847
+          },
+          "PG_FA": {
+            "n_pos": 8,
+            "auroc": 0.636,
+            "boot_ci95": [
+              0.3774,
+              0.8549
+            ],
+            "boot_se": 0.1246,
+            "p_dual": 0.10545
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 112,
+            "auroc": 0.6258,
+            "boot_ci95": [
+              0.5702,
+              0.6825
+            ],
+            "boot_se": 0.0293,
+            "p_dual": 0.0045
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 112,
+            "auroc": 0.626,
+            "boot_ci95": [
+              0.5657,
+              0.681
+            ],
+            "boot_se": 0.0297,
+            "p_dual": 0.0045
+          },
+          "PG_FA": {
+            "n_pos": 112,
+            "auroc": 0.6256,
+            "boot_ci95": [
+              0.5664,
+              0.6831
+            ],
+            "boot_se": 0.029,
+            "p_dual": 0.0045
+          }
+        }
+      },
+      "NM_only_2vec": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.4789,
+            "boot_ci95": [
+              0.263,
+              0.6992
+            ],
+            "boot_se": 0.1118,
+            "p_dual": 0.6042
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.4771,
+            "boot_ci95": [
+              0.2488,
+              0.7082
+            ],
+            "boot_se": 0.1152,
+            "p_dual": 0.5987
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.4607,
+            "boot_ci95": [
+              0.246,
+              0.6656
+            ],
+            "boot_se": 0.1082,
+            "p_dual": 0.64818
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.6318,
+            "boot_ci95": [
+              0.4459,
+              0.8015
+            ],
+            "boot_se": 0.0927,
+            "p_dual": 0.06297
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.6166,
+            "boot_ci95": [
+              0.4301,
+              0.7915
+            ],
+            "boot_se": 0.0921,
+            "p_dual": 0.07446
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.5928,
+            "boot_ci95": [
+              0.4121,
+              0.7724
+            ],
+            "boot_se": 0.0924,
+            "p_dual": 0.12794
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 8,
+            "auroc": 0.7713,
+            "boot_ci95": [
+              0.6294,
+              0.9004
+            ],
+            "boot_se": 0.0698,
+            "p_dual": 0.003
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 8,
+            "auroc": 0.8079,
+            "boot_ci95": [
+              0.6575,
+              0.9297
+            ],
+            "boot_se": 0.0716,
+            "p_dual": 0.0015
+          },
+          "PG_FA": {
+            "n_pos": 8,
+            "auroc": 0.8055,
+            "boot_ci95": [
+              0.6816,
+              0.9157
+            ],
+            "boot_se": 0.0612,
+            "p_dual": 0.0015
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 112,
+            "auroc": 0.6124,
+            "boot_ci95": [
+              0.5551,
+              0.6666
+            ],
+            "boot_se": 0.0286,
+            "p_dual": 0.0065
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 112,
+            "auroc": 0.6077,
+            "boot_ci95": [
+              0.5538,
+              0.6635
+            ],
+            "boot_se": 0.0276,
+            "p_dual": 0.01249
+          },
+          "PG_FA": {
+            "n_pos": 112,
+            "auroc": 0.5809,
+            "boot_ci95": [
+              0.5265,
+              0.6347
+            ],
+            "boot_se": 0.028,
+            "p_dual": 0.08946
+          }
+        }
+      },
+      "Base4_NM_Act": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.4802,
+            "boot_ci95": [
+              0.2727,
+              0.6914
+            ],
+            "boot_se": 0.109,
+            "p_dual": 0.5942
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.4783,
+            "boot_ci95": [
+              0.2641,
+              0.6963
+            ],
+            "boot_se": 0.1133,
+            "p_dual": 0.58921
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.463,
+            "boot_ci95": [
+              0.2436,
+              0.6765
+            ],
+            "boot_se": 0.1089,
+            "p_dual": 0.63318
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.6149,
+            "boot_ci95": [
+              0.4387,
+              0.7923
+            ],
+            "boot_se": 0.0924,
+            "p_dual": 0.08346
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.6174,
+            "boot_ci95": [
+              0.4405,
+              0.7955
+            ],
+            "boot_se": 0.0919,
+            "p_dual": 0.07596
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.6027,
+            "boot_ci95": [
+              0.412,
+              0.7689
+            ],
+            "boot_se": 0.0928,
+            "p_dual": 0.10595
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 8,
+            "auroc": 0.7745,
+            "boot_ci95": [
+              0.624,
+              0.9065
+            ],
+            "boot_se": 0.0704,
+            "p_dual": 0.003
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 8,
+            "auroc": 0.8139,
+            "boot_ci95": [
+              0.677,
+              0.9291
+            ],
+            "boot_se": 0.0662,
+            "p_dual": 0.0015
+          },
+          "PG_FA": {
+            "n_pos": 8,
+            "auroc": 0.8112,
+            "boot_ci95": [
+              0.6885,
+              0.9174
+            ],
+            "boot_se": 0.0585,
+            "p_dual": 0.0015
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 112,
+            "auroc": 0.6069,
+            "boot_ci95": [
+              0.5531,
+              0.6607
+            ],
+            "boot_se": 0.0275,
+            "p_dual": 0.01249
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 112,
+            "auroc": 0.6026,
+            "boot_ci95": [
+              0.5473,
+              0.6584
+            ],
+            "boot_se": 0.0287,
+            "p_dual": 0.02149
+          },
+          "PG_FA": {
+            "n_pos": 112,
+            "auroc": 0.5797,
+            "boot_ci95": [
+              0.5235,
+              0.6344
+            ],
+            "boot_se": 0.0283,
+            "p_dual": 0.09995
+          }
+        }
+      },
+      "Expanded6_All": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.4858,
+            "boot_ci95": [
+              0.27,
+              0.7071
+            ],
+            "boot_se": 0.1136,
+            "p_dual": 0.56672
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.4877,
+            "boot_ci95": [
+              0.253,
+              0.7038
+            ],
+            "boot_se": 0.1149,
+            "p_dual": 0.55172
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.4727,
+            "boot_ci95": [
+              0.2625,
+              0.6819
+            ],
+            "boot_se": 0.1103,
+            "p_dual": 0.58821
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.6184,
+            "boot_ci95": [
+              0.4259,
+              0.8022
+            ],
+            "boot_se": 0.0951,
+            "p_dual": 0.08096
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.6208,
+            "boot_ci95": [
+              0.4369,
+              0.7906
+            ],
+            "boot_se": 0.0919,
+            "p_dual": 0.07496
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.6041,
+            "boot_ci95": [
+              0.4174,
+              0.7831
+            ],
+            "boot_se": 0.0942,
+            "p_dual": 0.10795
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 8,
+            "auroc": 0.7811,
+            "boot_ci95": [
+              0.6317,
+              0.9064
+            ],
+            "boot_se": 0.0701,
+            "p_dual": 0.003
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 8,
+            "auroc": 0.8146,
+            "boot_ci95": [
+              0.6613,
+              0.9358
+            ],
+            "boot_se": 0.0715,
+            "p_dual": 0.001
+          },
+          "PG_FA": {
+            "n_pos": 8,
+            "auroc": 0.8098,
+            "boot_ci95": [
+              0.6788,
+              0.9162
+            ],
+            "boot_se": 0.062,
+            "p_dual": 0.0015
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 112,
+            "auroc": 0.6097,
+            "boot_ci95": [
+              0.5534,
+              0.666
+            ],
+            "boot_se": 0.0282,
+            "p_dual": 0.006
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 112,
+            "auroc": 0.606,
+            "boot_ci95": [
+              0.5443,
+              0.6619
+            ],
+            "boot_se": 0.0292,
+            "p_dual": 0.01399
+          },
+          "PG_FA": {
+            "n_pos": 112,
+            "auroc": 0.5818,
+            "boot_ci95": [
+              0.5243,
+              0.6394
+            ],
+            "boot_se": 0.0287,
+            "p_dual": 0.08346
+          }
+        }
+      }
+    },
+    "Stim48hr": {
+      "Unresidualized": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.4229,
+            "boot_ci95": [
+              0.2461,
+              0.6181
+            ],
+            "boot_se": 0.0958,
+            "p_dual": 0.83208
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.4264,
+            "boot_ci95": [
+              0.2426,
+              0.6164
+            ],
+            "boot_se": 0.0946,
+            "p_dual": 0.82609
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.4133,
+            "boot_ci95": [
+              0.2278,
+              0.5964
+            ],
+            "boot_se": 0.0964,
+            "p_dual": 0.85707
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.5999,
+            "boot_ci95": [
+              0.4003,
+              0.8063
+            ],
+            "boot_se": 0.105,
+            "p_dual": 0.10945
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.5743,
+            "boot_ci95": [
+              0.3631,
+              0.7851
+            ],
+            "boot_se": 0.107,
+            "p_dual": 0.15942
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.5948,
+            "boot_ci95": [
+              0.3799,
+              0.7984
+            ],
+            "boot_se": 0.1076,
+            "p_dual": 0.12194
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 8,
+            "auroc": 0.7085,
+            "boot_ci95": [
+              0.5269,
+              0.8689
+            ],
+            "boot_se": 0.0889,
+            "p_dual": 0.01549
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 8,
+            "auroc": 0.6904,
+            "boot_ci95": [
+              0.4919,
+              0.8672
+            ],
+            "boot_se": 0.0956,
+            "p_dual": 0.02299
+          },
+          "PG_FA": {
+            "n_pos": 8,
+            "auroc": 0.688,
+            "boot_ci95": [
+              0.5073,
+              0.8646
+            ],
+            "boot_se": 0.091,
+            "p_dual": 0.02999
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 111,
+            "auroc": 0.631,
+            "boot_ci95": [
+              0.5754,
+              0.6826
+            ],
+            "boot_se": 0.0278,
+            "p_dual": 0.006
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 111,
+            "auroc": 0.6208,
+            "boot_ci95": [
+              0.5638,
+              0.6765
+            ],
+            "boot_se": 0.0293,
+            "p_dual": 0.01549
+          },
+          "PG_FA": {
+            "n_pos": 111,
+            "auroc": 0.6199,
+            "boot_ci95": [
+              0.5637,
+              0.6765
+            ],
+            "boot_se": 0.0292,
+            "p_dual": 0.01299
+          }
+        }
+      },
+      "NM_only_2vec": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.4677,
+            "boot_ci95": [
+              0.3087,
+              0.6343
+            ],
+            "boot_se": 0.084,
+            "p_dual": 0.68366
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.474,
+            "boot_ci95": [
+              0.3045,
+              0.6526
+            ],
+            "boot_se": 0.0881,
+            "p_dual": 0.66867
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.5071,
+            "boot_ci95": [
+              0.3239,
+              0.6953
+            ],
+            "boot_se": 0.095,
+            "p_dual": 0.53523
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.6172,
+            "boot_ci95": [
+              0.4325,
+              0.7831
+            ],
+            "boot_se": 0.0915,
+            "p_dual": 0.06497
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.6094,
+            "boot_ci95": [
+              0.4116,
+              0.7853
+            ],
+            "boot_se": 0.0958,
+            "p_dual": 0.07796
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.5778,
+            "boot_ci95": [
+              0.3857,
+              0.762
+            ],
+            "boot_se": 0.0988,
+            "p_dual": 0.13243
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 8,
+            "auroc": 0.727,
+            "boot_ci95": [
+              0.5241,
+              0.8934
+            ],
+            "boot_se": 0.0965,
+            "p_dual": 0.006
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 8,
+            "auroc": 0.7265,
+            "boot_ci95": [
+              0.522,
+              0.9054
+            ],
+            "boot_se": 0.1,
+            "p_dual": 0.005
+          },
+          "PG_FA": {
+            "n_pos": 8,
+            "auroc": 0.7204,
+            "boot_ci95": [
+              0.5077,
+              0.8988
+            ],
+            "boot_se": 0.1018,
+            "p_dual": 0.0075
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 111,
+            "auroc": 0.5516,
+            "boot_ci95": [
+              0.4947,
+              0.6111
+            ],
+            "boot_se": 0.0297,
+            "p_dual": 0.46677
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 111,
+            "auroc": 0.5444,
+            "boot_ci95": [
+              0.4889,
+              0.5974
+            ],
+            "boot_se": 0.0286,
+            "p_dual": 0.61119
+          },
+          "PG_FA": {
+            "n_pos": 111,
+            "auroc": 0.5297,
+            "boot_ci95": [
+              0.4728,
+              0.5877
+            ],
+            "boot_se": 0.0305,
+            "p_dual": 0.86757
+          }
+        }
+      },
+      "Base4_NM_Act": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.4856,
+            "boot_ci95": [
+              0.3089,
+              0.6637
+            ],
+            "boot_se": 0.0902,
+            "p_dual": 0.62419
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.4799,
+            "boot_ci95": [
+              0.3018,
+              0.6758
+            ],
+            "boot_se": 0.096,
+            "p_dual": 0.65367
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.5048,
+            "boot_ci95": [
+              0.3237,
+              0.6911
+            ],
+            "boot_se": 0.0968,
+            "p_dual": 0.54823
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.6363,
+            "boot_ci95": [
+              0.4539,
+              0.8041
+            ],
+            "boot_se": 0.0895,
+            "p_dual": 0.04198
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.6182,
+            "boot_ci95": [
+              0.4332,
+              0.7781
+            ],
+            "boot_se": 0.0883,
+            "p_dual": 0.06347
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.6058,
+            "boot_ci95": [
+              0.4161,
+              0.7856
+            ],
+            "boot_se": 0.096,
+            "p_dual": 0.07446
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 8,
+            "auroc": 0.7522,
+            "boot_ci95": [
+              0.5271,
+              0.9057
+            ],
+            "boot_se": 0.0971,
+            "p_dual": 0.001
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 8,
+            "auroc": 0.7439,
+            "boot_ci95": [
+              0.517,
+              0.9144
+            ],
+            "boot_se": 0.1026,
+            "p_dual": 0.002
+          },
+          "PG_FA": {
+            "n_pos": 8,
+            "auroc": 0.7566,
+            "boot_ci95": [
+              0.5459,
+              0.9262
+            ],
+            "boot_se": 0.0992,
+            "p_dual": 0.0035
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 111,
+            "auroc": 0.5594,
+            "boot_ci95": [
+              0.5023,
+              0.6143
+            ],
+            "boot_se": 0.0288,
+            "p_dual": 0.34233
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 111,
+            "auroc": 0.5527,
+            "boot_ci95": [
+              0.493,
+              0.607
+            ],
+            "boot_se": 0.0289,
+            "p_dual": 0.48376
+          },
+          "PG_FA": {
+            "n_pos": 111,
+            "auroc": 0.5397,
+            "boot_ci95": [
+              0.4817,
+              0.5983
+            ],
+            "boot_se": 0.0297,
+            "p_dual": 0.76962
+          }
+        }
+      },
+      "Expanded6_All": {
+        "Stemness_NaiveCM": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.4851,
+            "boot_ci95": [
+              0.311,
+              0.6595
+            ],
+            "boot_se": 0.0918,
+            "p_dual": 0.61819
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.4747,
+            "boot_ci95": [
+              0.2876,
+              0.6625
+            ],
+            "boot_se": 0.0968,
+            "p_dual": 0.66067
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.5017,
+            "boot_ci95": [
+              0.3236,
+              0.6831
+            ],
+            "boot_se": 0.0913,
+            "p_dual": 0.56122
+          }
+        },
+        "Effector_Exhaustion_TFs": {
+          "Equal_C1": {
+            "n_pos": 10,
+            "auroc": 0.6353,
+            "boot_ci95": [
+              0.4442,
+              0.8092
+            ],
+            "boot_se": 0.0944,
+            "p_dual": 0.04598
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 10,
+            "auroc": 0.6217,
+            "boot_ci95": [
+              0.4469,
+              0.7822
+            ],
+            "boot_se": 0.0884,
+            "p_dual": 0.06197
+          },
+          "PG_FA": {
+            "n_pos": 10,
+            "auroc": 0.6107,
+            "boot_ci95": [
+              0.412,
+              0.792
+            ],
+            "boot_se": 0.0977,
+            "p_dual": 0.06947
+          }
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "Equal_C1": {
+            "n_pos": 8,
+            "auroc": 0.7614,
+            "boot_ci95": [
+              0.5511,
+              0.9098
+            ],
+            "boot_se": 0.0943,
+            "p_dual": 0.0015
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 8,
+            "auroc": 0.7557,
+            "boot_ci95": [
+              0.5436,
+              0.9143
+            ],
+            "boot_se": 0.0962,
+            "p_dual": 0.002
+          },
+          "PG_FA": {
+            "n_pos": 8,
+            "auroc": 0.7643,
+            "boot_ci95": [
+              0.5589,
+              0.9269
+            ],
+            "boot_se": 0.0961,
+            "p_dual": 0.0035
+          }
+        },
+        "Arce_108g": {
+          "Equal_C1": {
+            "n_pos": 111,
+            "auroc": 0.5584,
+            "boot_ci95": [
+              0.5065,
+              0.613
+            ],
+            "boot_se": 0.0272,
+            "p_dual": 0.35332
+          },
+          "UGLS_OffDiag": {
+            "n_pos": 111,
+            "auroc": 0.5485,
+            "boot_ci95": [
+              0.4966,
+              0.605
+            ],
+            "boot_se": 0.0281,
+            "p_dual": 0.52724
+          },
+          "PG_FA": {
+            "n_pos": 111,
+            "auroc": 0.5369,
+            "boot_ci95": [
+              0.4782,
+              0.592
+            ],
+            "boot_se": 0.0296,
+            "p_dual": 0.78911
+          }
+        }
+      }
+    }
+  },
+  "part2_ezh2_direction_sensitivity": {
+    "Rest": {
+      "Equal_C1": {
+        "original_with_EZH2": {
+          "n_pos": 7,
+          "auroc": 0.7558,
+          "boot_ci95": [
+            0.5412,
+            0.9433
+          ],
+          "boot_se": 0.1073,
+          "p_dual": 0.0095
+        },
+        "drop_EZH2": {
+          "n_pos": 6,
+          "auroc": 0.8224,
+          "boot_ci95": [
+            0.5972,
+            0.96
+          ],
+          "boot_se": 0.1024,
+          "p_dual": 0.001
+        },
+        "invert_EZH2_sign": {
+          "n_pos": 7,
+          "auroc": 0.7962,
+          "boot_ci95": [
+            0.604,
+            0.9397
+          ],
+          "boot_se": 0.0892,
+          "p_dual": 0.003
+        },
+        "EZH2_percentile_as_driver": 0.3562
+      },
+      "UGLS_OffDiag": {
+        "original_with_EZH2": {
+          "n_pos": 7,
+          "auroc": 0.7857,
+          "boot_ci95": [
+            0.5955,
+            0.9487
+          ],
+          "boot_se": 0.0923,
+          "p_dual": 0.0045
+        },
+        "drop_EZH2": {
+          "n_pos": 6,
+          "auroc": 0.8404,
+          "boot_ci95": [
+            0.6318,
+            0.9638
+          ],
+          "boot_se": 0.0946,
+          "p_dual": 0.001
+        },
+        "invert_EZH2_sign": {
+          "n_pos": 7,
+          "auroc": 0.8293,
+          "boot_ci95": [
+            0.6548,
+            0.9522
+          ],
+          "boot_se": 0.0803,
+          "p_dual": 0.0015
+        },
+        "EZH2_percentile_as_driver": 0.4574
+      },
+      "PG_FA": {
+        "original_with_EZH2": {
+          "n_pos": 7,
+          "auroc": 0.7626,
+          "boot_ci95": [
+            0.5648,
+            0.9241
+          ],
+          "boot_se": 0.0949,
+          "p_dual": 0.009
+        },
+        "drop_EZH2": {
+          "n_pos": 6,
+          "auroc": 0.81,
+          "boot_ci95": [
+            0.5919,
+            0.9441
+          ],
+          "boot_se": 0.0974,
+          "p_dual": 0.0035
+        },
+        "invert_EZH2_sign": {
+          "n_pos": 7,
+          "auroc": 0.8076,
+          "boot_ci95": [
+            0.6163,
+            0.9347
+          ],
+          "boot_se": 0.0869,
+          "p_dual": 0.002
+        },
+        "EZH2_percentile_as_driver": 0.4784
+      }
+    },
+    "Stim8hr": {
+      "Equal_C1": {
+        "original_with_EZH2": {
+          "n_pos": 8,
+          "auroc": 0.7811,
+          "boot_ci95": [
+            0.6317,
+            0.9064
+          ],
+          "boot_se": 0.0701,
+          "p_dual": 0.003
+        },
+        "drop_EZH2": {
+          "n_pos": 7,
+          "auroc": 0.7642,
+          "boot_ci95": [
+            0.6006,
+            0.9093
+          ],
+          "boot_se": 0.0788,
+          "p_dual": 0.01049
+        },
+        "invert_EZH2_sign": {
+          "n_pos": 8,
+          "auroc": 0.6807,
+          "boot_ci95": [
+            0.4727,
+            0.8679
+          ],
+          "boot_se": 0.1031,
+          "p_dual": 0.04748
+        },
+        "EZH2_percentile_as_driver": 0.8991
+      },
+      "UGLS_OffDiag": {
+        "original_with_EZH2": {
+          "n_pos": 8,
+          "auroc": 0.8146,
+          "boot_ci95": [
+            0.6613,
+            0.9358
+          ],
+          "boot_se": 0.0715,
+          "p_dual": 0.001
+        },
+        "drop_EZH2": {
+          "n_pos": 7,
+          "auroc": 0.7952,
+          "boot_ci95": [
+            0.637,
+            0.9302
+          ],
+          "boot_se": 0.0766,
+          "p_dual": 0.0045
+        },
+        "invert_EZH2_sign": {
+          "n_pos": 8,
+          "auroc": 0.7064,
+          "boot_ci95": [
+            0.4845,
+            0.8999
+          ],
+          "boot_se": 0.1075,
+          "p_dual": 0.03598
+        },
+        "EZH2_percentile_as_driver": 0.9499
+      },
+      "PG_FA": {
+        "original_with_EZH2": {
+          "n_pos": 8,
+          "auroc": 0.8098,
+          "boot_ci95": [
+            0.6788,
+            0.9162
+          ],
+          "boot_se": 0.062,
+          "p_dual": 0.0015
+        },
+        "drop_EZH2": {
+          "n_pos": 7,
+          "auroc": 0.7861,
+          "boot_ci95": [
+            0.6601,
+            0.9007
+          ],
+          "boot_se": 0.0631,
+          "p_dual": 0.006
+        },
+        "invert_EZH2_sign": {
+          "n_pos": 8,
+          "auroc": 0.6954,
+          "boot_ci95": [
+            0.4821,
+            0.8777
+          ],
+          "boot_se": 0.1023,
+          "p_dual": 0.04498
+        },
+        "EZH2_percentile_as_driver": 0.9757
+      }
+    },
+    "Stim48hr": {
+      "Equal_C1": {
+        "original_with_EZH2": {
+          "n_pos": 8,
+          "auroc": 0.7614,
+          "boot_ci95": [
+            0.5511,
+            0.9098
+          ],
+          "boot_se": 0.0943,
+          "p_dual": 0.0015
+        },
+        "drop_EZH2": {
+          "n_pos": 7,
+          "auroc": 0.7848,
+          "boot_ci95": [
+            0.5634,
+            0.9284
+          ],
+          "boot_se": 0.1013,
+          "p_dual": 0.0035
+        },
+        "invert_EZH2_sign": {
+          "n_pos": 8,
+          "auroc": 0.7358,
+          "boot_ci95": [
+            0.5255,
+            0.9089
+          ],
+          "boot_se": 0.0985,
+          "p_dual": 0.0045
+        },
+        "EZH2_percentile_as_driver": 0.5974
+      },
+      "UGLS_OffDiag": {
+        "original_with_EZH2": {
+          "n_pos": 8,
+          "auroc": 0.7557,
+          "boot_ci95": [
+            0.5436,
+            0.9143
+          ],
+          "boot_se": 0.0962,
+          "p_dual": 0.002
+        },
+        "drop_EZH2": {
+          "n_pos": 7,
+          "auroc": 0.7671,
+          "boot_ci95": [
+            0.5379,
+            0.9393
+          ],
+          "boot_se": 0.1062,
+          "p_dual": 0.0035
+        },
+        "invert_EZH2_sign": {
+          "n_pos": 8,
+          "auroc": 0.7363,
+          "boot_ci95": [
+            0.5211,
+            0.9059
+          ],
+          "boot_se": 0.0992,
+          "p_dual": 0.0035
+        },
+        "EZH2_percentile_as_driver": 0.6755
+      },
+      "PG_FA": {
+        "original_with_EZH2": {
+          "n_pos": 8,
+          "auroc": 0.7643,
+          "boot_ci95": [
+            0.5589,
+            0.9269
+          ],
+          "boot_se": 0.0961,
+          "p_dual": 0.0035
+        },
+        "drop_EZH2": {
+          "n_pos": 7,
+          "auroc": 0.7644,
+          "boot_ci95": [
+            0.521,
+            0.9482
+          ],
+          "boot_se": 0.1103,
+          "p_dual": 0.006
+        },
+        "invert_EZH2_sign": {
+          "n_pos": 8,
+          "auroc": 0.7322,
+          "boot_ci95": [
+            0.5313,
+            0.9085
+          ],
+          "boot_se": 0.0988,
+          "p_dual": 0.007
+        },
+        "EZH2_percentile_as_driver": 0.7631
+      }
+    }
+  },
+  "part3_global_maxT_27tests": {
+    "Equal_C1": {
+      "n_tests": 27,
+      "null_max_auroc_q95": 0.75,
+      "null_max_z_q95": 2.563,
+      "sen_exp6_global_p": [
+        {
+          "test": "Rest|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7558,
+          "z_stat": 2.418,
+          "p_global_maxAUC_27": 0.04248,
+          "p_global_maxZ_27": 0.08096
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7614,
+          "z_stat": 2.677,
+          "p_global_maxAUC_27": 0.03598,
+          "p_global_maxZ_27": 0.03248
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7811,
+          "z_stat": 2.628,
+          "p_global_maxAUC_27": 0.01899,
+          "p_global_maxZ_27": 0.03998
+        }
+      ],
+      "all_27_tests": [
+        {
+          "test": "Rest|Base4_NM_Act|Effector_Exhaustion_TFs",
+          "auroc": 0.5863,
+          "z_stat": 1.08,
+          "p_global_maxAUC_27": 0.85007,
+          "p_global_maxZ_27": 0.7916
+        },
+        {
+          "test": "Rest|Base4_NM_Act|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.769,
+          "z_stat": 2.567,
+          "p_global_maxAUC_27": 0.02849,
+          "p_global_maxZ_27": 0.04898
+        },
+        {
+          "test": "Rest|Base4_NM_Act|Stemness_NaiveCM",
+          "auroc": 0.3628,
+          "z_stat": -1.421,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Rest|Expanded6_All|Effector_Exhaustion_TFs",
+          "auroc": 0.5949,
+          "z_stat": 1.151,
+          "p_global_maxAUC_27": 0.8091,
+          "p_global_maxZ_27": 0.75312
+        },
+        {
+          "test": "Rest|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7558,
+          "z_stat": 2.418,
+          "p_global_maxAUC_27": 0.04248,
+          "p_global_maxZ_27": 0.08096
+        },
+        {
+          "test": "Rest|Expanded6_All|Stemness_NaiveCM",
+          "auroc": 0.3793,
+          "z_stat": -1.241,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Rest|NM_only_2vec|Effector_Exhaustion_TFs",
+          "auroc": 0.5781,
+          "z_stat": 0.982,
+          "p_global_maxAUC_27": 0.87856,
+          "p_global_maxZ_27": 0.83708
+        },
+        {
+          "test": "Rest|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.758,
+          "z_stat": 2.461,
+          "p_global_maxAUC_27": 0.03948,
+          "p_global_maxZ_27": 0.07096
+        },
+        {
+          "test": "Rest|NM_only_2vec|Stemness_NaiveCM",
+          "auroc": 0.3571,
+          "z_stat": -1.478,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim48hr|Base4_NM_Act|Effector_Exhaustion_TFs",
+          "auroc": 0.6363,
+          "z_stat": 1.74,
+          "p_global_maxAUC_27": 0.55772,
+          "p_global_maxZ_27": 0.35682
+        },
+        {
+          "test": "Stim48hr|Base4_NM_Act|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7522,
+          "z_stat": 2.648,
+          "p_global_maxAUC_27": 0.04498,
+          "p_global_maxZ_27": 0.03548
+        },
+        {
+          "test": "Stim48hr|Base4_NM_Act|Stemness_NaiveCM",
+          "auroc": 0.4856,
+          "z_stat": -0.308,
+          "p_global_maxAUC_27": 0.998,
+          "p_global_maxZ_27": 0.9995
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Effector_Exhaustion_TFs",
+          "auroc": 0.6353,
+          "z_stat": 1.707,
+          "p_global_maxAUC_27": 0.56472,
+          "p_global_maxZ_27": 0.38031
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7614,
+          "z_stat": 2.677,
+          "p_global_maxAUC_27": 0.03598,
+          "p_global_maxZ_27": 0.03248
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Stemness_NaiveCM",
+          "auroc": 0.4851,
+          "z_stat": -0.299,
+          "p_global_maxAUC_27": 0.998,
+          "p_global_maxZ_27": 0.9995
+        },
+        {
+          "test": "Stim48hr|NM_only_2vec|Effector_Exhaustion_TFs",
+          "auroc": 0.6172,
+          "z_stat": 1.514,
+          "p_global_maxAUC_27": 0.67016,
+          "p_global_maxZ_27": 0.51474
+        },
+        {
+          "test": "Stim48hr|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.727,
+          "z_stat": 2.415,
+          "p_global_maxAUC_27": 0.09445,
+          "p_global_maxZ_27": 0.08246
+        },
+        {
+          "test": "Stim48hr|NM_only_2vec|Stemness_NaiveCM",
+          "auroc": 0.4677,
+          "z_stat": -0.492,
+          "p_global_maxAUC_27": 0.999,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim8hr|Base4_NM_Act|Effector_Exhaustion_TFs",
+          "auroc": 0.6149,
+          "z_stat": 1.391,
+          "p_global_maxAUC_27": 0.68316,
+          "p_global_maxZ_27": 0.6007
+        },
+        {
+          "test": "Stim8hr|Base4_NM_Act|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7745,
+          "z_stat": 2.601,
+          "p_global_maxAUC_27": 0.02299,
+          "p_global_maxZ_27": 0.04348
+        },
+        {
+          "test": "Stim8hr|Base4_NM_Act|Stemness_NaiveCM",
+          "auroc": 0.4802,
+          "z_stat": -0.241,
+          "p_global_maxAUC_27": 0.9985,
+          "p_global_maxZ_27": 0.9995
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Effector_Exhaustion_TFs",
+          "auroc": 0.6184,
+          "z_stat": 1.412,
+          "p_global_maxAUC_27": 0.66067,
+          "p_global_maxZ_27": 0.58571
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7811,
+          "z_stat": 2.628,
+          "p_global_maxAUC_27": 0.01899,
+          "p_global_maxZ_27": 0.03998
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Stemness_NaiveCM",
+          "auroc": 0.4858,
+          "z_stat": -0.165,
+          "p_global_maxAUC_27": 0.998,
+          "p_global_maxZ_27": 0.999
+        },
+        {
+          "test": "Stim8hr|NM_only_2vec|Effector_Exhaustion_TFs",
+          "auroc": 0.6318,
+          "z_stat": 1.56,
+          "p_global_maxAUC_27": 0.58371,
+          "p_global_maxZ_27": 0.48176
+        },
+        {
+          "test": "Stim8hr|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7713,
+          "z_stat": 2.604,
+          "p_global_maxAUC_27": 0.02599,
+          "p_global_maxZ_27": 0.04298
+        },
+        {
+          "test": "Stim8hr|NM_only_2vec|Stemness_NaiveCM",
+          "auroc": 0.4789,
+          "z_stat": -0.271,
+          "p_global_maxAUC_27": 0.9985,
+          "p_global_maxZ_27": 0.9995
+        }
+      ]
+    },
+    "UGLS_OffDiag": {
+      "n_tests": 27,
+      "null_max_auroc_q95": 0.7511,
+      "null_max_z_q95": 2.564,
+      "sen_exp6_global_p": [
+        {
+          "test": "Rest|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7857,
+          "z_stat": 2.651,
+          "p_global_maxAUC_27": 0.01699,
+          "p_global_maxZ_27": 0.03798
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7557,
+          "z_stat": 2.659,
+          "p_global_maxAUC_27": 0.04498,
+          "p_global_maxZ_27": 0.03748
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.8146,
+          "z_stat": 2.854,
+          "p_global_maxAUC_27": 0.0055,
+          "p_global_maxZ_27": 0.01949
+        }
+      ],
+      "all_27_tests": [
+        {
+          "test": "Rest|Base4_NM_Act|Effector_Exhaustion_TFs",
+          "auroc": 0.603,
+          "z_stat": 1.21,
+          "p_global_maxAUC_27": 0.76662,
+          "p_global_maxZ_27": 0.72314
+        },
+        {
+          "test": "Rest|Base4_NM_Act|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7928,
+          "z_stat": 2.755,
+          "p_global_maxAUC_27": 0.01399,
+          "p_global_maxZ_27": 0.02749
+        },
+        {
+          "test": "Rest|Base4_NM_Act|Stemness_NaiveCM",
+          "auroc": 0.3502,
+          "z_stat": -1.521,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Rest|Expanded6_All|Effector_Exhaustion_TFs",
+          "auroc": 0.6013,
+          "z_stat": 1.175,
+          "p_global_maxAUC_27": 0.77911,
+          "p_global_maxZ_27": 0.74213
+        },
+        {
+          "test": "Rest|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7857,
+          "z_stat": 2.651,
+          "p_global_maxAUC_27": 0.01699,
+          "p_global_maxZ_27": 0.03798
+        },
+        {
+          "test": "Rest|Expanded6_All|Stemness_NaiveCM",
+          "auroc": 0.3699,
+          "z_stat": -1.296,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Rest|NM_only_2vec|Effector_Exhaustion_TFs",
+          "auroc": 0.6012,
+          "z_stat": 1.175,
+          "p_global_maxAUC_27": 0.77911,
+          "p_global_maxZ_27": 0.74213
+        },
+        {
+          "test": "Rest|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.8087,
+          "z_stat": 2.857,
+          "p_global_maxAUC_27": 0.0065,
+          "p_global_maxZ_27": 0.01949
+        },
+        {
+          "test": "Rest|NM_only_2vec|Stemness_NaiveCM",
+          "auroc": 0.3452,
+          "z_stat": -1.552,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim48hr|Base4_NM_Act|Effector_Exhaustion_TFs",
+          "auroc": 0.6182,
+          "z_stat": 1.533,
+          "p_global_maxAUC_27": 0.67616,
+          "p_global_maxZ_27": 0.51224
+        },
+        {
+          "test": "Stim48hr|Base4_NM_Act|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7439,
+          "z_stat": 2.612,
+          "p_global_maxAUC_27": 0.06247,
+          "p_global_maxZ_27": 0.04498
+        },
+        {
+          "test": "Stim48hr|Base4_NM_Act|Stemness_NaiveCM",
+          "auroc": 0.4799,
+          "z_stat": -0.385,
+          "p_global_maxAUC_27": 0.9995,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Effector_Exhaustion_TFs",
+          "auroc": 0.6217,
+          "z_stat": 1.548,
+          "p_global_maxAUC_27": 0.65517,
+          "p_global_maxZ_27": 0.49725
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7557,
+          "z_stat": 2.659,
+          "p_global_maxAUC_27": 0.04498,
+          "p_global_maxZ_27": 0.03748
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Stemness_NaiveCM",
+          "auroc": 0.4747,
+          "z_stat": -0.422,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim48hr|NM_only_2vec|Effector_Exhaustion_TFs",
+          "auroc": 0.6094,
+          "z_stat": 1.436,
+          "p_global_maxAUC_27": 0.72614,
+          "p_global_maxZ_27": 0.57221
+        },
+        {
+          "test": "Stim48hr|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7265,
+          "z_stat": 2.449,
+          "p_global_maxAUC_27": 0.10195,
+          "p_global_maxZ_27": 0.07546
+        },
+        {
+          "test": "Stim48hr|NM_only_2vec|Stemness_NaiveCM",
+          "auroc": 0.474,
+          "z_stat": -0.435,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim8hr|Base4_NM_Act|Effector_Exhaustion_TFs",
+          "auroc": 0.6174,
+          "z_stat": 1.436,
+          "p_global_maxAUC_27": 0.68066,
+          "p_global_maxZ_27": 0.57221
+        },
+        {
+          "test": "Stim8hr|Base4_NM_Act|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.8139,
+          "z_stat": 2.887,
+          "p_global_maxAUC_27": 0.0055,
+          "p_global_maxZ_27": 0.01899
+        },
+        {
+          "test": "Stim8hr|Base4_NM_Act|Stemness_NaiveCM",
+          "auroc": 0.4783,
+          "z_stat": -0.228,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Effector_Exhaustion_TFs",
+          "auroc": 0.6208,
+          "z_stat": 1.451,
+          "p_global_maxAUC_27": 0.66167,
+          "p_global_maxZ_27": 0.56122
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.8146,
+          "z_stat": 2.854,
+          "p_global_maxAUC_27": 0.0055,
+          "p_global_maxZ_27": 0.01949
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Stemness_NaiveCM",
+          "auroc": 0.4877,
+          "z_stat": -0.109,
+          "p_global_maxAUC_27": 0.9985,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim8hr|NM_only_2vec|Effector_Exhaustion_TFs",
+          "auroc": 0.6166,
+          "z_stat": 1.43,
+          "p_global_maxAUC_27": 0.68366,
+          "p_global_maxZ_27": 0.57621
+        },
+        {
+          "test": "Stim8hr|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.8079,
+          "z_stat": 2.849,
+          "p_global_maxAUC_27": 0.0065,
+          "p_global_maxZ_27": 0.02049
+        },
+        {
+          "test": "Stim8hr|NM_only_2vec|Stemness_NaiveCM",
+          "auroc": 0.4771,
+          "z_stat": -0.246,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        }
+      ]
+    },
+    "PG_FA": {
+      "n_tests": 27,
+      "null_max_auroc_q95": 0.7535,
+      "null_max_z_q95": 2.589,
+      "sen_exp6_global_p": [
+        {
+          "test": "Rest|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7626,
+          "z_stat": 2.496,
+          "p_global_maxAUC_27": 0.04198,
+          "p_global_maxZ_27": 0.06647
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7643,
+          "z_stat": 2.806,
+          "p_global_maxAUC_27": 0.03848,
+          "p_global_maxZ_27": 0.02749
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.8098,
+          "z_stat": 2.791,
+          "p_global_maxAUC_27": 0.0055,
+          "p_global_maxZ_27": 0.02849
+        }
+      ],
+      "all_27_tests": [
+        {
+          "test": "Rest|Base4_NM_Act|Effector_Exhaustion_TFs",
+          "auroc": 0.5886,
+          "z_stat": 1.075,
+          "p_global_maxAUC_27": 0.83008,
+          "p_global_maxZ_27": 0.7991
+        },
+        {
+          "test": "Rest|Base4_NM_Act|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7617,
+          "z_stat": 2.533,
+          "p_global_maxAUC_27": 0.04198,
+          "p_global_maxZ_27": 0.05747
+        },
+        {
+          "test": "Rest|Base4_NM_Act|Stemness_NaiveCM",
+          "auroc": 0.3436,
+          "z_stat": -1.588,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Rest|Expanded6_All|Effector_Exhaustion_TFs",
+          "auroc": 0.58,
+          "z_stat": 0.965,
+          "p_global_maxAUC_27": 0.86257,
+          "p_global_maxZ_27": 0.84808
+        },
+        {
+          "test": "Rest|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7626,
+          "z_stat": 2.496,
+          "p_global_maxAUC_27": 0.04198,
+          "p_global_maxZ_27": 0.06647
+        },
+        {
+          "test": "Rest|Expanded6_All|Stemness_NaiveCM",
+          "auroc": 0.3574,
+          "z_stat": -1.395,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Rest|NM_only_2vec|Effector_Exhaustion_TFs",
+          "auroc": 0.5839,
+          "z_stat": 1.019,
+          "p_global_maxAUC_27": 0.84658,
+          "p_global_maxZ_27": 0.82259
+        },
+        {
+          "test": "Rest|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7673,
+          "z_stat": 2.568,
+          "p_global_maxAUC_27": 0.03348,
+          "p_global_maxZ_27": 0.05347
+        },
+        {
+          "test": "Rest|NM_only_2vec|Stemness_NaiveCM",
+          "auroc": 0.3347,
+          "z_stat": -1.657,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim48hr|Base4_NM_Act|Effector_Exhaustion_TFs",
+          "auroc": 0.6058,
+          "z_stat": 1.431,
+          "p_global_maxAUC_27": 0.73063,
+          "p_global_maxZ_27": 0.56022
+        },
+        {
+          "test": "Stim48hr|Base4_NM_Act|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7566,
+          "z_stat": 2.767,
+          "p_global_maxAUC_27": 0.04648,
+          "p_global_maxZ_27": 0.03048
+        },
+        {
+          "test": "Stim48hr|Base4_NM_Act|Stemness_NaiveCM",
+          "auroc": 0.5048,
+          "z_stat": -0.114,
+          "p_global_maxAUC_27": 0.996,
+          "p_global_maxZ_27": 0.9995
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Effector_Exhaustion_TFs",
+          "auroc": 0.6107,
+          "z_stat": 1.471,
+          "p_global_maxAUC_27": 0.70115,
+          "p_global_maxZ_27": 0.53223
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7643,
+          "z_stat": 2.806,
+          "p_global_maxAUC_27": 0.03848,
+          "p_global_maxZ_27": 0.02749
+        },
+        {
+          "test": "Stim48hr|Expanded6_All|Stemness_NaiveCM",
+          "auroc": 0.5017,
+          "z_stat": -0.138,
+          "p_global_maxAUC_27": 0.997,
+          "p_global_maxZ_27": 0.9995
+        },
+        {
+          "test": "Stim48hr|NM_only_2vec|Effector_Exhaustion_TFs",
+          "auroc": 0.5778,
+          "z_stat": 1.117,
+          "p_global_maxAUC_27": 0.87056,
+          "p_global_maxZ_27": 0.77011
+        },
+        {
+          "test": "Stim48hr|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.7204,
+          "z_stat": 2.438,
+          "p_global_maxAUC_27": 0.10995,
+          "p_global_maxZ_27": 0.07796
+        },
+        {
+          "test": "Stim48hr|NM_only_2vec|Stemness_NaiveCM",
+          "auroc": 0.5071,
+          "z_stat": -0.083,
+          "p_global_maxAUC_27": 0.996,
+          "p_global_maxZ_27": 0.9995
+        },
+        {
+          "test": "Stim8hr|Base4_NM_Act|Effector_Exhaustion_TFs",
+          "auroc": 0.6027,
+          "z_stat": 1.273,
+          "p_global_maxAUC_27": 0.74813,
+          "p_global_maxZ_27": 0.67266
+        },
+        {
+          "test": "Stim8hr|Base4_NM_Act|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.8112,
+          "z_stat": 2.834,
+          "p_global_maxAUC_27": 0.0055,
+          "p_global_maxZ_27": 0.02599
+        },
+        {
+          "test": "Stim8hr|Base4_NM_Act|Stemness_NaiveCM",
+          "auroc": 0.463,
+          "z_stat": -0.359,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Effector_Exhaustion_TFs",
+          "auroc": 0.6041,
+          "z_stat": 1.275,
+          "p_global_maxAUC_27": 0.73913,
+          "p_global_maxZ_27": 0.67166
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.8098,
+          "z_stat": 2.791,
+          "p_global_maxAUC_27": 0.0055,
+          "p_global_maxZ_27": 0.02849
+        },
+        {
+          "test": "Stim8hr|Expanded6_All|Stemness_NaiveCM",
+          "auroc": 0.4727,
+          "z_stat": -0.239,
+          "p_global_maxAUC_27": 0.9995,
+          "p_global_maxZ_27": 1.0
+        },
+        {
+          "test": "Stim8hr|NM_only_2vec|Effector_Exhaustion_TFs",
+          "auroc": 0.5928,
+          "z_stat": 1.18,
+          "p_global_maxAUC_27": 0.8096,
+          "p_global_maxZ_27": 0.72964
+        },
+        {
+          "test": "Stim8hr|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+          "auroc": 0.8055,
+          "z_stat": 2.792,
+          "p_global_maxAUC_27": 0.0055,
+          "p_global_maxZ_27": 0.02849
+        },
+        {
+          "test": "Stim8hr|NM_only_2vec|Stemness_NaiveCM",
+          "auroc": 0.4607,
+          "z_stat": -0.384,
+          "p_global_maxAUC_27": 1.0,
+          "p_global_maxZ_27": 1.0
+        }
+      ]
+    }
+  }
+}

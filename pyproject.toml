@@ -3,9 +3,9 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "apt-transfer"
-version = "0.2.0"
-description = "Evaluation protocol and repair tools for cross-source transfer of age-program perturbation scores"
+name = "age-perturb-transfer"
+version = "0.6.0"
+description = "Exact strictly convex non-negative ridge-BLUP (Unified-PerturbGLS), bin-stratified shift invariance, and oblique score-space deconfounding for cross-cohort perturbation scoring"
 readme = "README.md"
 authors = [{name = "Zhengxian Yang", email = "220256509@seu.edu.cn"}]
 requires-python = ">=3.9"
@@ -13,7 +13,8 @@ license = {text = "MIT"}
 dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.5"]
 
 [project.scripts]
+apt-transfer = "apt:main"
 apt = "apt:main"
 
 [tool.setuptools]
-py-modules = ["apt"]
+py-modules = ["apt", "perturb_gls", "unified_gls", "unified_gls_nnqp"]

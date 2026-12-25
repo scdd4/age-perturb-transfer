@@ -1,0 +1,1454 @@
+{
+  "meta": {
+    "seed": 20261225,
+    "nboot": 5000,
+    "nperm": 1000,
+    "elapsed_sec": 33.4
+  },
+  "subpop_inventory": {
+    "Within_Naive_CD4": {
+      "ImmVar_GSE56033_Naive": {
+        "n_donors": 487,
+        "platform": "microarray",
+        "ancestry": "Mixed",
+        "source": "v12 GSE56033 pure FACS Naive CD4+",
+        "sum_w_C0": 9.178,
+        "pos_share_C0": 0.5299
+      },
+      "SoundLife_Naive": {
+        "n_donors": 210,
+        "platform": "scRNA-seq",
+        "ancestry": "Mixed",
+        "source": "CD4_AGE_EFFECTS.parquet (CD4_Naive)",
+        "sum_w_C0": -5.157,
+        "pos_share_C0": 0.4697
+      },
+      "ImmuNexUT_Naive": {
+        "n_donors": 79,
+        "age_min": 21.0,
+        "age_max": 85.0,
+        "platform": "bulk RNA-seq",
+        "ancestry": "Asian",
+        "n_good_genes": 5115,
+        "sum_w_C0": -3.868,
+        "pos_share_C0": 0.4681
+      },
+      "Wells_GSE214546_Naive": {
+        "n_donors": 48,
+        "age_min": 11.0,
+        "age_max": 63.0,
+        "total_cells": 234525,
+        "platform": "scRNA-seq",
+        "ancestry": "Mixed",
+        "n_good_genes": 5116,
+        "sum_w_C0": 33.62,
+        "pos_share_C0": 0.7439
+      },
+      "AIDA_Naive": {
+        "n_donors": 591,
+        "age_min": 19.0,
+        "age_max": 77.0,
+        "total_cells": 157600,
+        "platform": "scRNA-seq",
+        "ancestry": "Asian",
+        "n_good_genes": 5116,
+        "sum_w_C0": 17.968,
+        "pos_share_C0": 0.6626
+      },
+      "OneK1K_Naive": {
+        "n_donors": 974,
+        "age_min": 19.0,
+        "age_max": 97.0,
+        "total_cells": 258925,
+        "platform": "scRNA-seq",
+        "ancestry": "European",
+        "n_good_genes": 5116,
+        "sum_w_C0": -43.048,
+        "pos_share_C0": 0.155
+      }
+    },
+    "Within_Memory_CD4": {
+      "SoundLife_Memory": {
+        "n_donors": 211,
+        "platform": "scRNA-seq",
+        "ancestry": "Mixed",
+        "source": "CD4_AGE_EFFECTS.parquet (CD4_Memory)",
+        "sum_w_C0": -14.405,
+        "pos_share_C0": 0.4203
+      },
+      "ImmuNexUT_Memory": {
+        "n_donors": 78,
+        "age_min": 21.0,
+        "age_max": 85.0,
+        "platform": "bulk RNA-seq",
+        "ancestry": "Asian",
+        "n_good_genes": 5115,
+        "sum_w_C0": -13.304,
+        "pos_share_C0": 0.4089
+      },
+      "Wells_GSE214546_Memory": {
+        "n_donors": 48,
+        "age_min": 11.0,
+        "age_max": 63.0,
+        "total_cells": 182890,
+        "platform": "scRNA-seq",
+        "ancestry": "Mixed",
+        "n_good_genes": 5116,
+        "sum_w_C0": 30.153,
+        "pos_share_C0": 0.7185
+      },
+      "AIDA_Memory": {
+        "n_donors": 592,
+        "age_min": 19.0,
+        "age_max": 77.0,
+        "total_cells": 134993,
+        "platform": "scRNA-seq",
+        "ancestry": "Asian",
+        "n_good_genes": 5116,
+        "sum_w_C0": 24.189,
+        "pos_share_C0": 0.7244
+      },
+      "OneK1K_Memory": {
+        "n_donors": 981,
+        "age_min": 19.0,
+        "age_max": 97.0,
+        "total_cells": 320261,
+        "platform": "scRNA-seq",
+        "ancestry": "European",
+        "n_good_genes": 5116,
+        "sum_w_C0": -25.216,
+        "pos_share_C0": 0.3159
+      }
+    }
+  },
+  "subpop_weight_correlations": {
+    "naive_vs_cd4all_spearman": 0.7244,
+    "memory_vs_cd4all_spearman": 0.4717,
+    "naive_vs_memory_spearman": 0.5583,
+    "naive_vs_NM_dense_cos": -0.338,
+    "memory_vs_NM_dense_cos": 0.0564,
+    "cd4all_vs_NM_dense_cos": -0.4809
+  },
+  "subpop_c0_vs_c1": {
+    "Within_Naive_CD4": {
+      "Rest": {
+        "K": 6,
+        "n_pairs": 15,
+        "C0_mean": 0.2422,
+        "C0_ci95": [
+          -0.0447,
+          0.5765
+        ],
+        "C0_neg_frac": 0.2667,
+        "B1_Systema_mean": 0.2422,
+        "C1_mean": 0.4829,
+        "C1_ci95": [
+          0.2293,
+          0.6804
+        ],
+        "C1_neg_frac": 0.0667,
+        "B5_RowZ_mean": 0.4994,
+        "C1_minus_C0": {
+          "mean": 0.2408,
+          "ci95": [
+            0.0038,
+            0.5611
+          ],
+          "p_one_sided": 0.023
+        },
+        "score_spearman_vs_11c_CD4all_C1": 0.7333,
+        "suite4_driver_C0": {
+          "auroc": 0.6311,
+          "perm_p_expr": 0.03197,
+          "perm_p_dual_expr_l2": 0.02398,
+          "auroc_partial_l2": 0.6455
+        },
+        "suite4_driver_C1": {
+          "auroc": 0.6202,
+          "perm_p_expr": 0.04595,
+          "perm_p_dual_expr_l2": 0.02997,
+          "auroc_partial_l2": 0.6359
+        },
+        "suite4_stem_C1": {
+          "auroc": 0.3219,
+          "perm_p_expr": 0.96503,
+          "perm_p_dual_expr_l2": 0.96903,
+          "auroc_partial_l2": 0.3275
+        }
+      },
+      "Stim8hr": {
+        "K": 6,
+        "n_pairs": 15,
+        "C0_mean": 0.2516,
+        "C0_ci95": [
+          -0.1477,
+          0.563
+        ],
+        "C0_neg_frac": 0.2,
+        "B1_Systema_mean": 0.2516,
+        "C1_mean": 0.4978,
+        "C1_ci95": [
+          0.2799,
+          0.6814
+        ],
+        "C1_neg_frac": 0.0,
+        "B5_RowZ_mean": 0.5112,
+        "C1_minus_C0": {
+          "mean": 0.2462,
+          "ci95": [
+            -0.1253,
+            0.6025
+          ],
+          "p_one_sided": 0.0898
+        },
+        "score_spearman_vs_11c_CD4all_C1": 0.7243,
+        "suite4_driver_C0": {
+          "auroc": 0.6092,
+          "perm_p_expr": 0.06294,
+          "perm_p_dual_expr_l2": 0.04396,
+          "auroc_partial_l2": 0.619
+        },
+        "suite4_driver_C1": {
+          "auroc": 0.6051,
+          "perm_p_expr": 0.07093,
+          "perm_p_dual_expr_l2": 0.04396,
+          "auroc_partial_l2": 0.6158
+        },
+        "suite4_stem_C1": {
+          "auroc": 0.3447,
+          "perm_p_expr": 0.94905,
+          "perm_p_dual_expr_l2": 0.94206,
+          "auroc_partial_l2": 0.3436
+        }
+      },
+      "Stim48hr": {
+        "K": 6,
+        "n_pairs": 15,
+        "C0_mean": 0.3283,
+        "C0_ci95": [
+          -0.0277,
+          0.5783
+        ],
+        "C0_neg_frac": 0.2,
+        "B1_Systema_mean": 0.3283,
+        "C1_mean": 0.5652,
+        "C1_ci95": [
+          0.383,
+          0.7189
+        ],
+        "C1_neg_frac": 0.0,
+        "B5_RowZ_mean": 0.5711,
+        "C1_minus_C0": {
+          "mean": 0.2369,
+          "ci95": [
+            -0.0527,
+            0.5455
+          ],
+          "p_one_sided": 0.0626
+        },
+        "score_spearman_vs_11c_CD4all_C1": 0.8028,
+        "suite4_driver_C0": {
+          "auroc": 0.5963,
+          "perm_p_expr": 0.09491,
+          "perm_p_dual_expr_l2": 0.04096,
+          "auroc_partial_l2": 0.6063
+        },
+        "suite4_driver_C1": {
+          "auroc": 0.5991,
+          "perm_p_expr": 0.08492,
+          "perm_p_dual_expr_l2": 0.03197,
+          "auroc_partial_l2": 0.6099
+        },
+        "suite4_stem_C1": {
+          "auroc": 0.4726,
+          "perm_p_expr": 0.64136,
+          "perm_p_dual_expr_l2": 0.68831,
+          "auroc_partial_l2": 0.4728
+        }
+      }
+    },
+    "Within_Memory_CD4": {
+      "Rest": {
+        "K": 5,
+        "n_pairs": 10,
+        "C0_mean": -0.0555,
+        "C0_ci95": [
+          -0.4976,
+          0.4325
+        ],
+        "C0_neg_frac": 0.7,
+        "B1_Systema_mean": -0.0555,
+        "C1_mean": 0.0826,
+        "C1_ci95": [
+          -0.3932,
+          0.5224
+        ],
+        "C1_neg_frac": 0.3,
+        "B5_RowZ_mean": 0.092,
+        "C1_minus_C0": {
+          "mean": 0.1381,
+          "ci95": [
+            -0.3178,
+            0.538
+          ],
+          "p_one_sided": 0.1248
+        },
+        "score_spearman_vs_11c_CD4all_C1": 0.4236,
+        "suite4_driver_C0": {
+          "auroc": 0.6073,
+          "perm_p_expr": 0.06793,
+          "perm_p_dual_expr_l2": 0.05395,
+          "auroc_partial_l2": 0.617
+        },
+        "suite4_driver_C1": {
+          "auroc": 0.5585,
+          "perm_p_expr": 0.1988,
+          "perm_p_dual_expr_l2": 0.17882,
+          "auroc_partial_l2": 0.5643
+        },
+        "suite4_stem_C1": {
+          "auroc": 0.5061,
+          "perm_p_expr": 0.52747,
+          "perm_p_dual_expr_l2": 0.5025,
+          "auroc_partial_l2": 0.5064
+        }
+      },
+      "Stim8hr": {
+        "K": 5,
+        "n_pairs": 10,
+        "C0_mean": -0.0534,
+        "C0_ci95": [
+          -0.4288,
+          0.3574
+        ],
+        "C0_neg_frac": 0.7,
+        "B1_Systema_mean": -0.0534,
+        "C1_mean": 0.1332,
+        "C1_ci95": [
+          -0.2291,
+          0.4016
+        ],
+        "C1_neg_frac": 0.3,
+        "B5_RowZ_mean": 0.1401,
+        "C1_minus_C0": {
+          "mean": 0.1866,
+          "ci95": [
+            -0.2977,
+            0.6844
+          ],
+          "p_one_sided": 0.137
+        },
+        "score_spearman_vs_11c_CD4all_C1": 0.5576,
+        "suite4_driver_C0": {
+          "auroc": 0.7038,
+          "perm_p_expr": 0.002,
+          "perm_p_dual_expr_l2": 0.002,
+          "auroc_partial_l2": 0.7138
+        },
+        "suite4_driver_C1": {
+          "auroc": 0.6422,
+          "perm_p_expr": 0.01798,
+          "perm_p_dual_expr_l2": 0.00999,
+          "auroc_partial_l2": 0.6522
+        },
+        "suite4_stem_C1": {
+          "auroc": 0.4533,
+          "perm_p_expr": 0.6953,
+          "perm_p_dual_expr_l2": 0.75125,
+          "auroc_partial_l2": 0.4538
+        }
+      },
+      "Stim48hr": {
+        "K": 5,
+        "n_pairs": 10,
+        "C0_mean": -0.0007,
+        "C0_ci95": [
+          -0.2833,
+          0.3641
+        ],
+        "C0_neg_frac": 0.7,
+        "B1_Systema_mean": -0.0007,
+        "C1_mean": 0.1997,
+        "C1_ci95": [
+          -0.1425,
+          0.4608
+        ],
+        "C1_neg_frac": 0.2,
+        "B5_RowZ_mean": 0.2074,
+        "C1_minus_C0": {
+          "mean": 0.2004,
+          "ci95": [
+            -0.2347,
+            0.6091
+          ],
+          "p_one_sided": 0.0968
+        },
+        "score_spearman_vs_11c_CD4all_C1": 0.5775,
+        "suite4_driver_C0": {
+          "auroc": 0.6726,
+          "perm_p_expr": 0.002,
+          "perm_p_dual_expr_l2": 0.002,
+          "auroc_partial_l2": 0.6819
+        },
+        "suite4_driver_C1": {
+          "auroc": 0.6376,
+          "perm_p_expr": 0.01998,
+          "perm_p_dual_expr_l2": 0.01299,
+          "auroc_partial_l2": 0.6465
+        },
+        "suite4_stem_C1": {
+          "auroc": 0.4715,
+          "perm_p_expr": 0.63337,
+          "perm_p_dual_expr_l2": 0.71029,
+          "auroc_partial_l2": 0.4695
+        }
+      }
+    }
+  },
+  "residualization_alignment_11cohorts": {
+    "Zhu_OneK1K": {
+      "cos_vs_NM_dense": -0.1063,
+      "spearman_vs_NM_dense": -0.0815,
+      "cos_vs_NM_markers": -0.0425,
+      "cos_vs_Act_comb": 0.0519,
+      "spearman_vs_Act_comb": 0.0418
+    },
+    "GSE78840": {
+      "cos_vs_NM_dense": 0.0338,
+      "spearman_vs_NM_dense": 0.0021,
+      "cos_vs_NM_markers": -0.0143,
+      "cos_vs_Act_comb": -0.0111,
+      "spearman_vs_Act_comb": -0.0025
+    },
+    "SoundLife": {
+      "cos_vs_NM_dense": -0.1298,
+      "spearman_vs_NM_dense": -0.2411,
+      "cos_vs_NM_markers": -0.0174,
+      "cos_vs_Act_comb": 0.0828,
+      "spearman_vs_Act_comb": 0.0716
+    },
+    "CIMA_CD4": {
+      "cos_vs_NM_dense": -0.5738,
+      "spearman_vs_NM_dense": -0.5799,
+      "cos_vs_NM_markers": -0.1358,
+      "cos_vs_Act_comb": 0.0747,
+      "spearman_vs_Act_comb": 0.0756
+    },
+    "AIDA": {
+      "cos_vs_NM_dense": -0.179,
+      "spearman_vs_NM_dense": -0.1677,
+      "cos_vs_NM_markers": -0.0609,
+      "cos_vs_Act_comb": 0.0079,
+      "spearman_vs_Act_comb": 0.0037
+    },
+    "Lupus_HC": {
+      "cos_vs_NM_dense": -0.2966,
+      "spearman_vs_NM_dense": -0.2928,
+      "cos_vs_NM_markers": -0.0086,
+      "cos_vs_Act_comb": 0.0871,
+      "spearman_vs_Act_comb": 0.078
+    },
+    "GSE56033": {
+      "cos_vs_NM_dense": -0.6297,
+      "spearman_vs_NM_dense": -0.5906,
+      "cos_vs_NM_markers": -0.1064,
+      "cos_vs_Act_comb": 0.1429,
+      "spearman_vs_Act_comb": 0.1077
+    },
+    "GSE56580": {
+      "cos_vs_NM_dense": -0.1668,
+      "spearman_vs_NM_dense": -0.2052,
+      "cos_vs_NM_markers": -0.0828,
+      "cos_vs_Act_comb": 0.0853,
+      "spearman_vs_Act_comb": 0.0811
+    },
+    "GSE131407": {
+      "cos_vs_NM_dense": -0.3232,
+      "spearman_vs_NM_dense": -0.3109,
+      "cos_vs_NM_markers": -0.071,
+      "cos_vs_Act_comb": 0.1356,
+      "spearman_vs_Act_comb": 0.1218
+    },
+    "ImmuNexUT": {
+      "cos_vs_NM_dense": -0.2343,
+      "spearman_vs_NM_dense": -0.2384,
+      "cos_vs_NM_markers": -0.0457,
+      "cos_vs_Act_comb": 0.0975,
+      "spearman_vs_Act_comb": 0.0918
+    },
+    "GSE214546": {
+      "cos_vs_NM_dense": -0.2999,
+      "spearman_vs_NM_dense": -0.2582,
+      "cos_vs_NM_markers": -0.0426,
+      "cos_vs_Act_comb": 0.0643,
+      "spearman_vs_Act_comb": 0.0451
+    }
+  },
+  "residualization_variance_removed_mean": {
+    "NM_dense": 0.1047,
+    "NM_dense_plus_markers": 0.1064,
+    "Activation_2hallmarks": 0.0086,
+    "NM_plus_Activation_all4": 0.1097
+  },
+  "residualization_results": {
+    "Rest": {
+      "C1_unresidualized": {
+        "cross_cohort_mean": 0.3312,
+        "cross_cohort_ci95": [
+          0.1972,
+          0.4837
+        ],
+        "retention_vs_C1": 1.0,
+        "score_spearman_vs_C1": 1.0,
+        "suite4_driver": {
+          "auroc": 0.7196,
+          "perm_p_expr": 0.001,
+          "perm_p_dual_expr_l2": 0.001,
+          "auroc_partial_l2": 0.7275
+        },
+        "suite4_stem": {
+          "auroc": 0.4229,
+          "perm_p_expr": 0.78921,
+          "perm_p_dual_expr_l2": 0.78621,
+          "auroc_partial_l2": 0.4299
+        }
+      },
+      "C1_resid_NM_dense": {
+        "cross_cohort_mean": 0.2784,
+        "cross_cohort_ci95": [
+          0.1018,
+          0.5067
+        ],
+        "retention_vs_C1": 0.8406,
+        "score_spearman_vs_C1": 0.7241,
+        "suite4_driver": {
+          "auroc": 0.6459,
+          "perm_p_expr": 0.01399,
+          "perm_p_dual_expr_l2": 0.01299,
+          "auroc_partial_l2": 0.6627
+        },
+        "suite4_stem": {
+          "auroc": 0.3446,
+          "perm_p_expr": 0.95105,
+          "perm_p_dual_expr_l2": 0.94406,
+          "auroc_partial_l2": 0.3501
+        }
+      },
+      "C1_resid_NM_dense_plus_markers": {
+        "cross_cohort_mean": 0.2799,
+        "cross_cohort_ci95": [
+          0.1013,
+          0.511
+        ],
+        "retention_vs_C1": 0.845,
+        "score_spearman_vs_C1": 0.7089,
+        "suite4_driver": {
+          "auroc": 0.6382,
+          "perm_p_expr": 0.02198,
+          "perm_p_dual_expr_l2": 0.01698,
+          "auroc_partial_l2": 0.6546
+        },
+        "suite4_stem": {
+          "auroc": 0.3463,
+          "perm_p_expr": 0.95005,
+          "perm_p_dual_expr_l2": 0.94505,
+          "auroc_partial_l2": 0.3519
+        }
+      },
+      "C1_resid_Activation": {
+        "cross_cohort_mean": 0.3243,
+        "cross_cohort_ci95": [
+          0.1919,
+          0.4743
+        ],
+        "retention_vs_C1": 0.979,
+        "score_spearman_vs_C1": 0.9951,
+        "suite4_driver": {
+          "auroc": 0.7257,
+          "perm_p_expr": 0.001,
+          "perm_p_dual_expr_l2": 0.001,
+          "auroc_partial_l2": 0.7338
+        },
+        "suite4_stem": {
+          "auroc": 0.4238,
+          "perm_p_expr": 0.7972,
+          "perm_p_dual_expr_l2": 0.78122,
+          "auroc_partial_l2": 0.4305
+        }
+      },
+      "C1_resid_NM_and_Activation": {
+        "cross_cohort_mean": 0.2801,
+        "cross_cohort_ci95": [
+          0.1003,
+          0.5111
+        ],
+        "retention_vs_C1": 0.8458,
+        "score_spearman_vs_C1": 0.7076,
+        "suite4_driver": {
+          "auroc": 0.6467,
+          "perm_p_expr": 0.01299,
+          "perm_p_dual_expr_l2": 0.01099,
+          "auroc_partial_l2": 0.6634
+        },
+        "suite4_stem": {
+          "auroc": 0.3492,
+          "perm_p_expr": 0.94306,
+          "perm_p_dual_expr_l2": 0.93906,
+          "auroc_partial_l2": 0.355
+        }
+      }
+    },
+    "Stim8hr": {
+      "C1_unresidualized": {
+        "cross_cohort_mean": 0.3358,
+        "cross_cohort_ci95": [
+          0.203,
+          0.4919
+        ],
+        "retention_vs_C1": 1.0,
+        "score_spearman_vs_C1": 1.0,
+        "suite4_driver": {
+          "auroc": 0.6698,
+          "perm_p_expr": 0.00699,
+          "perm_p_dual_expr_l2": 0.00899,
+          "auroc_partial_l2": 0.6753
+        },
+        "suite4_stem": {
+          "auroc": 0.4225,
+          "perm_p_expr": 0.80719,
+          "perm_p_dual_expr_l2": 0.79321,
+          "auroc_partial_l2": 0.4211
+        }
+      },
+      "C1_resid_NM_dense": {
+        "cross_cohort_mean": 0.2777,
+        "cross_cohort_ci95": [
+          0.1369,
+          0.4565
+        ],
+        "retention_vs_C1": 0.8269,
+        "score_spearman_vs_C1": 0.7497,
+        "suite4_driver": {
+          "auroc": 0.6936,
+          "perm_p_expr": 0.005,
+          "perm_p_dual_expr_l2": 0.001,
+          "auroc_partial_l2": 0.7022
+        },
+        "suite4_stem": {
+          "auroc": 0.4786,
+          "perm_p_expr": 0.58342,
+          "perm_p_dual_expr_l2": 0.61439,
+          "auroc_partial_l2": 0.4785
+        }
+      },
+      "C1_resid_NM_dense_plus_markers": {
+        "cross_cohort_mean": 0.2795,
+        "cross_cohort_ci95": [
+          0.1383,
+          0.4625
+        ],
+        "retention_vs_C1": 0.8324,
+        "score_spearman_vs_C1": 0.7386,
+        "suite4_driver": {
+          "auroc": 0.6908,
+          "perm_p_expr": 0.005,
+          "perm_p_dual_expr_l2": 0.001,
+          "auroc_partial_l2": 0.6992
+        },
+        "suite4_stem": {
+          "auroc": 0.4804,
+          "perm_p_expr": 0.58342,
+          "perm_p_dual_expr_l2": 0.61538,
+          "auroc_partial_l2": 0.4804
+        }
+      },
+      "C1_resid_Activation": {
+        "cross_cohort_mean": 0.3263,
+        "cross_cohort_ci95": [
+          0.1927,
+          0.4822
+        ],
+        "retention_vs_C1": 0.9716,
+        "score_spearman_vs_C1": 0.9936,
+        "suite4_driver": {
+          "auroc": 0.6747,
+          "perm_p_expr": 0.00799,
+          "perm_p_dual_expr_l2": 0.005,
+          "auroc_partial_l2": 0.6793
+        },
+        "suite4_stem": {
+          "auroc": 0.4257,
+          "perm_p_expr": 0.79121,
+          "perm_p_dual_expr_l2": 0.78422,
+          "auroc_partial_l2": 0.4238
+        }
+      },
+      "C1_resid_NM_and_Activation": {
+        "cross_cohort_mean": 0.2783,
+        "cross_cohort_ci95": [
+          0.1337,
+          0.4623
+        ],
+        "retention_vs_C1": 0.8288,
+        "score_spearman_vs_C1": 0.7367,
+        "suite4_driver": {
+          "auroc": 0.6921,
+          "perm_p_expr": 0.005,
+          "perm_p_dual_expr_l2": 0.001,
+          "auroc_partial_l2": 0.7002
+        },
+        "suite4_stem": {
+          "auroc": 0.4795,
+          "perm_p_expr": 0.58442,
+          "perm_p_dual_expr_l2": 0.62438,
+          "auroc_partial_l2": 0.4793
+        }
+      }
+    },
+    "Stim48hr": {
+      "C1_unresidualized": {
+        "cross_cohort_mean": 0.4027,
+        "cross_cohort_ci95": [
+          0.284,
+          0.534
+        ],
+        "retention_vs_C1": 1.0,
+        "score_spearman_vs_C1": 1.0,
+        "suite4_driver": {
+          "auroc": 0.6483,
+          "perm_p_expr": 0.02098,
+          "perm_p_dual_expr_l2": 0.00599,
+          "auroc_partial_l2": 0.6562
+        },
+        "suite4_stem": {
+          "auroc": 0.4229,
+          "perm_p_expr": 0.83417,
+          "perm_p_dual_expr_l2": 0.81818,
+          "auroc_partial_l2": 0.4227
+        }
+      },
+      "C1_resid_NM_dense": {
+        "cross_cohort_mean": 0.3121,
+        "cross_cohort_ci95": [
+          0.184,
+          0.4703
+        ],
+        "retention_vs_C1": 0.7751,
+        "score_spearman_vs_C1": 0.7593,
+        "suite4_driver": {
+          "auroc": 0.6678,
+          "perm_p_expr": 0.004,
+          "perm_p_dual_expr_l2": 0.003,
+          "auroc_partial_l2": 0.6874
+        },
+        "suite4_stem": {
+          "auroc": 0.4668,
+          "perm_p_expr": 0.66134,
+          "perm_p_dual_expr_l2": 0.71029,
+          "auroc_partial_l2": 0.4634
+        }
+      },
+      "C1_resid_NM_dense_plus_markers": {
+        "cross_cohort_mean": 0.3112,
+        "cross_cohort_ci95": [
+          0.183,
+          0.471
+        ],
+        "retention_vs_C1": 0.7729,
+        "score_spearman_vs_C1": 0.7427,
+        "suite4_driver": {
+          "auroc": 0.6668,
+          "perm_p_expr": 0.005,
+          "perm_p_dual_expr_l2": 0.002,
+          "auroc_partial_l2": 0.6861
+        },
+        "suite4_stem": {
+          "auroc": 0.4679,
+          "perm_p_expr": 0.65734,
+          "perm_p_dual_expr_l2": 0.70529,
+          "auroc_partial_l2": 0.4653
+        }
+      },
+      "C1_resid_Activation": {
+        "cross_cohort_mean": 0.3884,
+        "cross_cohort_ci95": [
+          0.2693,
+          0.521
+        ],
+        "retention_vs_C1": 0.9646,
+        "score_spearman_vs_C1": 0.9937,
+        "suite4_driver": {
+          "auroc": 0.6643,
+          "perm_p_expr": 0.01199,
+          "perm_p_dual_expr_l2": 0.004,
+          "auroc_partial_l2": 0.6731
+        },
+        "suite4_stem": {
+          "auroc": 0.4373,
+          "perm_p_expr": 0.78821,
+          "perm_p_dual_expr_l2": 0.78222,
+          "auroc_partial_l2": 0.4357
+        }
+      },
+      "C1_resid_NM_and_Activation": {
+        "cross_cohort_mean": 0.3107,
+        "cross_cohort_ci95": [
+          0.1801,
+          0.4728
+        ],
+        "retention_vs_C1": 0.7715,
+        "score_spearman_vs_C1": 0.7333,
+        "suite4_driver": {
+          "auroc": 0.6758,
+          "perm_p_expr": 0.002,
+          "perm_p_dual_expr_l2": 0.002,
+          "auroc_partial_l2": 0.6956
+        },
+        "suite4_stem": {
+          "auroc": 0.4773,
+          "perm_p_expr": 0.61638,
+          "perm_p_dual_expr_l2": 0.68332,
+          "auroc_partial_l2": 0.475
+        }
+      }
+    }
+  },
+  "suite4_specificity_benchmark": {
+    "Rest": {
+      "CD4_aging_11c_C1": {
+        "score_spearman_vs_CD4_aging_11c": 1.0,
+        "driver_neg_sign": {
+          "auroc": 0.7196,
+          "perm_p_expr": 0.001,
+          "perm_p_dual_expr_l2": 0.001,
+          "auroc_partial_l2": 0.7275
+        },
+        "driver_pos_sign": {
+          "auroc": 0.2804,
+          "perm_p_expr": 1.0,
+          "perm_p_dual_expr_l2": 1.0,
+          "auroc_partial_l2": 0.2725
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4229,
+          "perm_p_expr": 0.78921,
+          "perm_p_dual_expr_l2": 0.78621,
+          "auroc_partial_l2": 0.4299
+        }
+      },
+      "CD4_Within_Naive_C1": {
+        "score_spearman_vs_CD4_aging_11c": 0.7333,
+        "driver_neg_sign": {
+          "auroc": 0.6202,
+          "perm_p_expr": 0.04595,
+          "perm_p_dual_expr_l2": 0.02997,
+          "auroc_partial_l2": 0.6359
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3798,
+          "perm_p_expr": 0.95504,
+          "perm_p_dual_expr_l2": 0.97103,
+          "auroc_partial_l2": 0.3641
+        },
+        "stem_pos_sign": {
+          "auroc": 0.3219,
+          "perm_p_expr": 0.96503,
+          "perm_p_dual_expr_l2": 0.96903,
+          "auroc_partial_l2": 0.3275
+        }
+      },
+      "CD4_Within_Memory_C1": {
+        "score_spearman_vs_CD4_aging_11c": 0.4236,
+        "driver_neg_sign": {
+          "auroc": 0.5585,
+          "perm_p_expr": 0.1988,
+          "perm_p_dual_expr_l2": 0.17882,
+          "auroc_partial_l2": 0.5643
+        },
+        "driver_pos_sign": {
+          "auroc": 0.4415,
+          "perm_p_expr": 0.8022,
+          "perm_p_dual_expr_l2": 0.82218,
+          "auroc_partial_l2": 0.4357
+        },
+        "stem_pos_sign": {
+          "auroc": 0.5061,
+          "perm_p_expr": 0.52747,
+          "perm_p_dual_expr_l2": 0.5025,
+          "auroc_partial_l2": 0.5064
+        }
+      },
+      "CD4_aging_11c_resid_NM_Act": {
+        "score_spearman_vs_CD4_aging_11c": 0.7076,
+        "driver_neg_sign": {
+          "auroc": 0.6467,
+          "perm_p_expr": 0.01299,
+          "perm_p_dual_expr_l2": 0.01099,
+          "auroc_partial_l2": 0.6634
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3533,
+          "perm_p_expr": 0.98801,
+          "perm_p_dual_expr_l2": 0.99001,
+          "auroc_partial_l2": 0.3366
+        },
+        "stem_pos_sign": {
+          "auroc": 0.3492,
+          "perm_p_expr": 0.94306,
+          "perm_p_dual_expr_l2": 0.93906,
+          "auroc_partial_l2": 0.355
+        }
+      },
+      "PosCtrl_IFN": {
+        "score_spearman_vs_CD4_aging_11c": 0.1472,
+        "driver_neg_sign": {
+          "auroc": 0.5225,
+          "perm_p_expr": 0.36663,
+          "perm_p_dual_expr_l2": 0.43057,
+          "auroc_partial_l2": 0.5222
+        },
+        "driver_pos_sign": {
+          "auroc": 0.4775,
+          "perm_p_expr": 0.63437,
+          "perm_p_dual_expr_l2": 0.57143,
+          "auroc_partial_l2": 0.4778
+        },
+        "stem_pos_sign": {
+          "auroc": 0.2442,
+          "perm_p_expr": 0.99201,
+          "perm_p_dual_expr_l2": 0.99201,
+          "auroc_partial_l2": 0.2441
+        }
+      },
+      "PosCtrl_Th2_Th1": {
+        "score_spearman_vs_CD4_aging_11c": -0.3419,
+        "driver_neg_sign": {
+          "auroc": 0.4754,
+          "perm_p_expr": 0.67832,
+          "perm_p_dual_expr_l2": 0.66833,
+          "auroc_partial_l2": 0.476
+        },
+        "driver_pos_sign": {
+          "auroc": 0.5246,
+          "perm_p_expr": 0.32268,
+          "perm_p_dual_expr_l2": 0.33267,
+          "auroc_partial_l2": 0.524
+        },
+        "stem_pos_sign": {
+          "auroc": 0.6438,
+          "perm_p_expr": 0.06294,
+          "perm_p_dual_expr_l2": 0.07992,
+          "auroc_partial_l2": 0.6436
+        }
+      },
+      "PosCtrl_NaiveMinusMemory_comb": {
+        "score_spearman_vs_CD4_aging_11c": -0.5461,
+        "driver_neg_sign": {
+          "auroc": 0.3593,
+          "perm_p_expr": 0.98501,
+          "perm_p_dual_expr_l2": 0.97902,
+          "auroc_partial_l2": 0.3617
+        },
+        "driver_pos_sign": {
+          "auroc": 0.6407,
+          "perm_p_expr": 0.01598,
+          "perm_p_dual_expr_l2": 0.02198,
+          "auroc_partial_l2": 0.6383
+        },
+        "stem_pos_sign": {
+          "auroc": 0.5142,
+          "perm_p_expr": 0.45255,
+          "perm_p_dual_expr_l2": 0.42857,
+          "auroc_partial_l2": 0.5148
+        }
+      },
+      "PosCtrl_MemoryMinusNaive_comb": {
+        "score_spearman_vs_CD4_aging_11c": 0.5461,
+        "driver_neg_sign": {
+          "auroc": 0.6407,
+          "perm_p_expr": 0.01598,
+          "perm_p_dual_expr_l2": 0.02198,
+          "auroc_partial_l2": 0.6383
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3593,
+          "perm_p_expr": 0.98501,
+          "perm_p_dual_expr_l2": 0.97902,
+          "auroc_partial_l2": 0.3617
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4858,
+          "perm_p_expr": 0.54845,
+          "perm_p_dual_expr_l2": 0.57243,
+          "auroc_partial_l2": 0.4852
+        }
+      },
+      "PosCtrl_NaiveMinusMemory_GSE179609": {
+        "score_spearman_vs_CD4_aging_11c": -0.5627,
+        "driver_neg_sign": {
+          "auroc": 0.3468,
+          "perm_p_expr": 0.98901,
+          "perm_p_dual_expr_l2": 0.98701,
+          "auroc_partial_l2": 0.3479
+        },
+        "driver_pos_sign": {
+          "auroc": 0.6532,
+          "perm_p_expr": 0.01199,
+          "perm_p_dual_expr_l2": 0.01399,
+          "auroc_partial_l2": 0.6521
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4966,
+          "perm_p_expr": 0.52647,
+          "perm_p_dual_expr_l2": 0.5015,
+          "auroc_partial_l2": 0.4969
+        }
+      },
+      "PosCtrl_Activation_Hallmark": {
+        "score_spearman_vs_CD4_aging_11c": 0.2883,
+        "driver_neg_sign": {
+          "auroc": 0.5262,
+          "perm_p_expr": 0.34765,
+          "perm_p_dual_expr_l2": 0.38262,
+          "auroc_partial_l2": 0.5202
+        },
+        "driver_pos_sign": {
+          "auroc": 0.4738,
+          "perm_p_expr": 0.65335,
+          "perm_p_dual_expr_l2": 0.61838,
+          "auroc_partial_l2": 0.4798
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4937,
+          "perm_p_expr": 0.53846,
+          "perm_p_dual_expr_l2": 0.59241,
+          "auroc_partial_l2": 0.4942
+        }
+      }
+    },
+    "Stim8hr": {
+      "CD4_aging_11c_C1": {
+        "score_spearman_vs_CD4_aging_11c": 1.0,
+        "driver_neg_sign": {
+          "auroc": 0.6698,
+          "perm_p_expr": 0.00699,
+          "perm_p_dual_expr_l2": 0.00899,
+          "auroc_partial_l2": 0.6753
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3302,
+          "perm_p_expr": 0.99401,
+          "perm_p_dual_expr_l2": 0.99201,
+          "auroc_partial_l2": 0.3247
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4225,
+          "perm_p_expr": 0.80719,
+          "perm_p_dual_expr_l2": 0.79321,
+          "auroc_partial_l2": 0.4211
+        }
+      },
+      "CD4_Within_Naive_C1": {
+        "score_spearman_vs_CD4_aging_11c": 0.7243,
+        "driver_neg_sign": {
+          "auroc": 0.6051,
+          "perm_p_expr": 0.07093,
+          "perm_p_dual_expr_l2": 0.04396,
+          "auroc_partial_l2": 0.6158
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3949,
+          "perm_p_expr": 0.93007,
+          "perm_p_dual_expr_l2": 0.95704,
+          "auroc_partial_l2": 0.3842
+        },
+        "stem_pos_sign": {
+          "auroc": 0.3447,
+          "perm_p_expr": 0.94905,
+          "perm_p_dual_expr_l2": 0.94206,
+          "auroc_partial_l2": 0.3436
+        }
+      },
+      "CD4_Within_Memory_C1": {
+        "score_spearman_vs_CD4_aging_11c": 0.5576,
+        "driver_neg_sign": {
+          "auroc": 0.6422,
+          "perm_p_expr": 0.01798,
+          "perm_p_dual_expr_l2": 0.00999,
+          "auroc_partial_l2": 0.6522
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3578,
+          "perm_p_expr": 0.98302,
+          "perm_p_dual_expr_l2": 0.99101,
+          "auroc_partial_l2": 0.3478
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4533,
+          "perm_p_expr": 0.6953,
+          "perm_p_dual_expr_l2": 0.75125,
+          "auroc_partial_l2": 0.4538
+        }
+      },
+      "CD4_aging_11c_resid_NM_Act": {
+        "score_spearman_vs_CD4_aging_11c": 0.7367,
+        "driver_neg_sign": {
+          "auroc": 0.6921,
+          "perm_p_expr": 0.005,
+          "perm_p_dual_expr_l2": 0.001,
+          "auroc_partial_l2": 0.7002
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3079,
+          "perm_p_expr": 0.996,
+          "perm_p_dual_expr_l2": 1.0,
+          "auroc_partial_l2": 0.2998
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4795,
+          "perm_p_expr": 0.58442,
+          "perm_p_dual_expr_l2": 0.62438,
+          "auroc_partial_l2": 0.4793
+        }
+      },
+      "PosCtrl_IFN": {
+        "score_spearman_vs_CD4_aging_11c": 0.257,
+        "driver_neg_sign": {
+          "auroc": 0.5081,
+          "perm_p_expr": 0.41059,
+          "perm_p_dual_expr_l2": 0.41658,
+          "auroc_partial_l2": 0.5073
+        },
+        "driver_pos_sign": {
+          "auroc": 0.4919,
+          "perm_p_expr": 0.59041,
+          "perm_p_dual_expr_l2": 0.58442,
+          "auroc_partial_l2": 0.4927
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4121,
+          "perm_p_expr": 0.81718,
+          "perm_p_dual_expr_l2": 0.80719,
+          "auroc_partial_l2": 0.4125
+        }
+      },
+      "PosCtrl_Th2_Th1": {
+        "score_spearman_vs_CD4_aging_11c": -0.2676,
+        "driver_neg_sign": {
+          "auroc": 0.5387,
+          "perm_p_expr": 0.3017,
+          "perm_p_dual_expr_l2": 0.31668,
+          "auroc_partial_l2": 0.5377
+        },
+        "driver_pos_sign": {
+          "auroc": 0.4613,
+          "perm_p_expr": 0.6993,
+          "perm_p_dual_expr_l2": 0.68531,
+          "auroc_partial_l2": 0.4623
+        },
+        "stem_pos_sign": {
+          "auroc": 0.6301,
+          "perm_p_expr": 0.08891,
+          "perm_p_dual_expr_l2": 0.09491,
+          "auroc_partial_l2": 0.6302
+        }
+      },
+      "PosCtrl_NaiveMinusMemory_comb": {
+        "score_spearman_vs_CD4_aging_11c": -0.521,
+        "driver_neg_sign": {
+          "auroc": 0.4554,
+          "perm_p_expr": 0.73526,
+          "perm_p_dual_expr_l2": 0.73726,
+          "auroc_partial_l2": 0.4588
+        },
+        "driver_pos_sign": {
+          "auroc": 0.5446,
+          "perm_p_expr": 0.26573,
+          "perm_p_dual_expr_l2": 0.26374,
+          "auroc_partial_l2": 0.5412
+        },
+        "stem_pos_sign": {
+          "auroc": 0.5681,
+          "perm_p_expr": 0.22178,
+          "perm_p_dual_expr_l2": 0.25275,
+          "auroc_partial_l2": 0.5662
+        }
+      },
+      "PosCtrl_MemoryMinusNaive_comb": {
+        "score_spearman_vs_CD4_aging_11c": 0.521,
+        "driver_neg_sign": {
+          "auroc": 0.5446,
+          "perm_p_expr": 0.26573,
+          "perm_p_dual_expr_l2": 0.26374,
+          "auroc_partial_l2": 0.5412
+        },
+        "driver_pos_sign": {
+          "auroc": 0.4554,
+          "perm_p_expr": 0.73526,
+          "perm_p_dual_expr_l2": 0.73726,
+          "auroc_partial_l2": 0.4588
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4319,
+          "perm_p_expr": 0.77922,
+          "perm_p_dual_expr_l2": 0.74825,
+          "auroc_partial_l2": 0.4338
+        }
+      },
+      "PosCtrl_NaiveMinusMemory_GSE179609": {
+        "score_spearman_vs_CD4_aging_11c": -0.5684,
+        "driver_neg_sign": {
+          "auroc": 0.4397,
+          "perm_p_expr": 0.81718,
+          "perm_p_dual_expr_l2": 0.78721,
+          "auroc_partial_l2": 0.4426
+        },
+        "driver_pos_sign": {
+          "auroc": 0.5603,
+          "perm_p_expr": 0.18382,
+          "perm_p_dual_expr_l2": 0.21379,
+          "auroc_partial_l2": 0.5574
+        },
+        "stem_pos_sign": {
+          "auroc": 0.5362,
+          "perm_p_expr": 0.34366,
+          "perm_p_dual_expr_l2": 0.34965,
+          "auroc_partial_l2": 0.5345
+        }
+      },
+      "PosCtrl_Activation_Hallmark": {
+        "score_spearman_vs_CD4_aging_11c": 0.2678,
+        "driver_neg_sign": {
+          "auroc": 0.53,
+          "perm_p_expr": 0.32567,
+          "perm_p_dual_expr_l2": 0.34466,
+          "auroc_partial_l2": 0.5316
+        },
+        "driver_pos_sign": {
+          "auroc": 0.47,
+          "perm_p_expr": 0.67532,
+          "perm_p_dual_expr_l2": 0.65634,
+          "auroc_partial_l2": 0.4684
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4872,
+          "perm_p_expr": 0.4995,
+          "perm_p_dual_expr_l2": 0.57542,
+          "auroc_partial_l2": 0.4865
+        }
+      }
+    },
+    "Stim48hr": {
+      "CD4_aging_11c_C1": {
+        "score_spearman_vs_CD4_aging_11c": 1.0,
+        "driver_neg_sign": {
+          "auroc": 0.6483,
+          "perm_p_expr": 0.02098,
+          "perm_p_dual_expr_l2": 0.00599,
+          "auroc_partial_l2": 0.6562
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3517,
+          "perm_p_expr": 0.98002,
+          "perm_p_dual_expr_l2": 0.995,
+          "auroc_partial_l2": 0.3438
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4229,
+          "perm_p_expr": 0.83417,
+          "perm_p_dual_expr_l2": 0.81818,
+          "auroc_partial_l2": 0.4227
+        }
+      },
+      "CD4_Within_Naive_C1": {
+        "score_spearman_vs_CD4_aging_11c": 0.8028,
+        "driver_neg_sign": {
+          "auroc": 0.5991,
+          "perm_p_expr": 0.08492,
+          "perm_p_dual_expr_l2": 0.03197,
+          "auroc_partial_l2": 0.6099
+        },
+        "driver_pos_sign": {
+          "auroc": 0.4009,
+          "perm_p_expr": 0.91608,
+          "perm_p_dual_expr_l2": 0.96903,
+          "auroc_partial_l2": 0.3901
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4726,
+          "perm_p_expr": 0.64136,
+          "perm_p_dual_expr_l2": 0.68831,
+          "auroc_partial_l2": 0.4728
+        }
+      },
+      "CD4_Within_Memory_C1": {
+        "score_spearman_vs_CD4_aging_11c": 0.5775,
+        "driver_neg_sign": {
+          "auroc": 0.6376,
+          "perm_p_expr": 0.01998,
+          "perm_p_dual_expr_l2": 0.01299,
+          "auroc_partial_l2": 0.6465
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3624,
+          "perm_p_expr": 0.98102,
+          "perm_p_dual_expr_l2": 0.98801,
+          "auroc_partial_l2": 0.3535
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4715,
+          "perm_p_expr": 0.63337,
+          "perm_p_dual_expr_l2": 0.71029,
+          "auroc_partial_l2": 0.4695
+        }
+      },
+      "CD4_aging_11c_resid_NM_Act": {
+        "score_spearman_vs_CD4_aging_11c": 0.7333,
+        "driver_neg_sign": {
+          "auroc": 0.6758,
+          "perm_p_expr": 0.002,
+          "perm_p_dual_expr_l2": 0.002,
+          "auroc_partial_l2": 0.6956
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3242,
+          "perm_p_expr": 0.999,
+          "perm_p_dual_expr_l2": 0.999,
+          "auroc_partial_l2": 0.3044
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4773,
+          "perm_p_expr": 0.61638,
+          "perm_p_dual_expr_l2": 0.68332,
+          "auroc_partial_l2": 0.475
+        }
+      },
+      "PosCtrl_IFN": {
+        "score_spearman_vs_CD4_aging_11c": 0.3678,
+        "driver_neg_sign": {
+          "auroc": 0.4856,
+          "perm_p_expr": 0.6034,
+          "perm_p_dual_expr_l2": 0.6024,
+          "auroc_partial_l2": 0.4811
+        },
+        "driver_pos_sign": {
+          "auroc": 0.5144,
+          "perm_p_expr": 0.3976,
+          "perm_p_dual_expr_l2": 0.3986,
+          "auroc_partial_l2": 0.5189
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4639,
+          "perm_p_expr": 0.63936,
+          "perm_p_dual_expr_l2": 0.65934,
+          "auroc_partial_l2": 0.463
+        }
+      },
+      "PosCtrl_Th2_Th1": {
+        "score_spearman_vs_CD4_aging_11c": -0.4606,
+        "driver_neg_sign": {
+          "auroc": 0.5375,
+          "perm_p_expr": 0.3037,
+          "perm_p_dual_expr_l2": 0.34765,
+          "auroc_partial_l2": 0.5342
+        },
+        "driver_pos_sign": {
+          "auroc": 0.4625,
+          "perm_p_expr": 0.6973,
+          "perm_p_dual_expr_l2": 0.65335,
+          "auroc_partial_l2": 0.4658
+        },
+        "stem_pos_sign": {
+          "auroc": 0.6235,
+          "perm_p_expr": 0.08492,
+          "perm_p_dual_expr_l2": 0.0999,
+          "auroc_partial_l2": 0.6206
+        }
+      },
+      "PosCtrl_NaiveMinusMemory_comb": {
+        "score_spearman_vs_CD4_aging_11c": -0.5996,
+        "driver_neg_sign": {
+          "auroc": 0.3949,
+          "perm_p_expr": 0.93307,
+          "perm_p_dual_expr_l2": 0.92507,
+          "auroc_partial_l2": 0.3958
+        },
+        "driver_pos_sign": {
+          "auroc": 0.6051,
+          "perm_p_expr": 0.06793,
+          "perm_p_dual_expr_l2": 0.07592,
+          "auroc_partial_l2": 0.6042
+        },
+        "stem_pos_sign": {
+          "auroc": 0.616,
+          "perm_p_expr": 0.0959,
+          "perm_p_dual_expr_l2": 0.10789,
+          "auroc_partial_l2": 0.6163
+        }
+      },
+      "PosCtrl_MemoryMinusNaive_comb": {
+        "score_spearman_vs_CD4_aging_11c": 0.5996,
+        "driver_neg_sign": {
+          "auroc": 0.6051,
+          "perm_p_expr": 0.06793,
+          "perm_p_dual_expr_l2": 0.07592,
+          "auroc_partial_l2": 0.6042
+        },
+        "driver_pos_sign": {
+          "auroc": 0.3949,
+          "perm_p_expr": 0.93307,
+          "perm_p_dual_expr_l2": 0.92507,
+          "auroc_partial_l2": 0.3958
+        },
+        "stem_pos_sign": {
+          "auroc": 0.384,
+          "perm_p_expr": 0.90509,
+          "perm_p_dual_expr_l2": 0.89311,
+          "auroc_partial_l2": 0.3837
+        }
+      },
+      "PosCtrl_NaiveMinusMemory_GSE179609": {
+        "score_spearman_vs_CD4_aging_11c": -0.6171,
+        "driver_neg_sign": {
+          "auroc": 0.4092,
+          "perm_p_expr": 0.8981,
+          "perm_p_dual_expr_l2": 0.8991,
+          "auroc_partial_l2": 0.4109
+        },
+        "driver_pos_sign": {
+          "auroc": 0.5908,
+          "perm_p_expr": 0.1029,
+          "perm_p_dual_expr_l2": 0.1019,
+          "auroc_partial_l2": 0.5891
+        },
+        "stem_pos_sign": {
+          "auroc": 0.5919,
+          "perm_p_expr": 0.12787,
+          "perm_p_dual_expr_l2": 0.17283,
+          "auroc_partial_l2": 0.5915
+        }
+      },
+      "PosCtrl_Activation_Hallmark": {
+        "score_spearman_vs_CD4_aging_11c": 0.3343,
+        "driver_neg_sign": {
+          "auroc": 0.4732,
+          "perm_p_expr": 0.67133,
+          "perm_p_dual_expr_l2": 0.67433,
+          "auroc_partial_l2": 0.4705
+        },
+        "driver_pos_sign": {
+          "auroc": 0.5268,
+          "perm_p_expr": 0.32967,
+          "perm_p_dual_expr_l2": 0.32667,
+          "auroc_partial_l2": 0.5295
+        },
+        "stem_pos_sign": {
+          "auroc": 0.4431,
+          "perm_p_expr": 0.73327,
+          "perm_p_dual_expr_l2": 0.73127,
+          "auroc_partial_l2": 0.4427
+        }
+      }
+    }
+  }
+}

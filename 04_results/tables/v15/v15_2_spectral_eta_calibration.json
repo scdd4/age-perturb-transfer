@@ -1,0 +1,2410 @@
+{
+  "meta": {
+    "seed": 20261225,
+    "n_rep": 200,
+    "n_eta_grid": 20,
+    "K_list": [
+      5,
+      8,
+      11
+    ],
+    "eta_grid": [
+      0.05,
+      0.0895,
+      0.1289,
+      0.1684,
+      0.2079,
+      0.2474,
+      0.2868,
+      0.3263,
+      0.3658,
+      0.4053,
+      0.4447,
+      0.4842,
+      0.5237,
+      0.5632,
+      0.6026,
+      0.6421,
+      0.6816,
+      0.7211,
+      0.7605,
+      0.8
+    ]
+  },
+  "regimes": {
+    "K5": {
+      "K": 5,
+      "n_noisy": 1,
+      "grid": [
+        {
+          "eta_target": 0.05,
+          "eta_empirical_mean": 0.3379,
+          "eta_empirical_sd": 0.0038,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7302,
+            "PerturbGLS_FA": 0.7591,
+            "PerturbGLS_Closed": 0.759,
+            "PerturbGLS_Decorr": 0.6904,
+            "PerturbGLS_Soft": 0.7583
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7302,
+            "PerturbGLS_FA": 0.7591,
+            "PerturbGLS_Closed": 0.759,
+            "PerturbGLS_Decorr": 0.6904,
+            "PerturbGLS_Soft": 0.7583
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9057,
+            "PerturbGLS_FA": 0.9416,
+            "PerturbGLS_Closed": 0.9415,
+            "PerturbGLS_Decorr": 0.8563,
+            "PerturbGLS_Soft": 0.9406
+          },
+          "fa_minus_decorr_balanced": 0.0687,
+          "fa_minus_equal_balanced": 0.0289,
+          "fa_minus_decorr_worst_cluster": 0.0687
+        },
+        {
+          "eta_target": 0.0895,
+          "eta_empirical_mean": 0.338,
+          "eta_empirical_sd": 0.0045,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7303,
+            "PerturbGLS_FA": 0.7592,
+            "PerturbGLS_Closed": 0.7591,
+            "PerturbGLS_Decorr": 0.689,
+            "PerturbGLS_Soft": 0.7585
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7303,
+            "PerturbGLS_FA": 0.7592,
+            "PerturbGLS_Closed": 0.7591,
+            "PerturbGLS_Decorr": 0.689,
+            "PerturbGLS_Soft": 0.7585
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9058,
+            "PerturbGLS_FA": 0.9416,
+            "PerturbGLS_Closed": 0.9416,
+            "PerturbGLS_Decorr": 0.8546,
+            "PerturbGLS_Soft": 0.9408
+          },
+          "fa_minus_decorr_balanced": 0.0702,
+          "fa_minus_equal_balanced": 0.0289,
+          "fa_minus_decorr_worst_cluster": 0.0702
+        },
+        {
+          "eta_target": 0.1289,
+          "eta_empirical_mean": 0.3404,
+          "eta_empirical_sd": 0.0045,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7249,
+            "PerturbGLS_FA": 0.7543,
+            "PerturbGLS_Closed": 0.7543,
+            "PerturbGLS_Decorr": 0.68,
+            "PerturbGLS_Soft": 0.7536
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7247,
+            "PerturbGLS_FA": 0.7533,
+            "PerturbGLS_Closed": 0.7534,
+            "PerturbGLS_Decorr": 0.6798,
+            "PerturbGLS_Soft": 0.753
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9038,
+            "PerturbGLS_FA": 0.9405,
+            "PerturbGLS_Closed": 0.9405,
+            "PerturbGLS_Decorr": 0.8478,
+            "PerturbGLS_Soft": 0.9396
+          },
+          "fa_minus_decorr_balanced": 0.0743,
+          "fa_minus_equal_balanced": 0.0294,
+          "fa_minus_decorr_worst_cluster": 0.0735
+        },
+        {
+          "eta_target": 0.1684,
+          "eta_empirical_mean": 0.353,
+          "eta_empirical_sd": 0.0048,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7091,
+            "PerturbGLS_FA": 0.7377,
+            "PerturbGLS_Closed": 0.7377,
+            "PerturbGLS_Decorr": 0.6758,
+            "PerturbGLS_Soft": 0.7372
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7082,
+            "PerturbGLS_FA": 0.7327,
+            "PerturbGLS_Closed": 0.7331,
+            "PerturbGLS_Decorr": 0.6752,
+            "PerturbGLS_Soft": 0.7341
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9016,
+            "PerturbGLS_FA": 0.938,
+            "PerturbGLS_Closed": 0.938,
+            "PerturbGLS_Decorr": 0.8593,
+            "PerturbGLS_Soft": 0.9374
+          },
+          "fa_minus_decorr_balanced": 0.0619,
+          "fa_minus_equal_balanced": 0.0286,
+          "fa_minus_decorr_worst_cluster": 0.0575
+        },
+        {
+          "eta_target": 0.2079,
+          "eta_empirical_mean": 0.3647,
+          "eta_empirical_sd": 0.0053,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.693,
+            "PerturbGLS_FA": 0.7217,
+            "PerturbGLS_Closed": 0.7217,
+            "PerturbGLS_Decorr": 0.6602,
+            "PerturbGLS_Soft": 0.7214
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6914,
+            "PerturbGLS_FA": 0.7126,
+            "PerturbGLS_Closed": 0.7133,
+            "PerturbGLS_Decorr": 0.6592,
+            "PerturbGLS_Soft": 0.7157
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8981,
+            "PerturbGLS_FA": 0.9352,
+            "PerturbGLS_Closed": 0.9352,
+            "PerturbGLS_Decorr": 0.8555,
+            "PerturbGLS_Soft": 0.9348
+          },
+          "fa_minus_decorr_balanced": 0.0615,
+          "fa_minus_equal_balanced": 0.0287,
+          "fa_minus_decorr_worst_cluster": 0.0534
+        },
+        {
+          "eta_target": 0.2474,
+          "eta_empirical_mean": 0.3769,
+          "eta_empirical_sd": 0.0056,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6782,
+            "PerturbGLS_FA": 0.7062,
+            "PerturbGLS_Closed": 0.7063,
+            "PerturbGLS_Decorr": 0.6493,
+            "PerturbGLS_Soft": 0.7062
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6759,
+            "PerturbGLS_FA": 0.6934,
+            "PerturbGLS_Closed": 0.6943,
+            "PerturbGLS_Decorr": 0.648,
+            "PerturbGLS_Soft": 0.6981
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8952,
+            "PerturbGLS_FA": 0.9323,
+            "PerturbGLS_Closed": 0.9324,
+            "PerturbGLS_Decorr": 0.8572,
+            "PerturbGLS_Soft": 0.9322
+          },
+          "fa_minus_decorr_balanced": 0.0569,
+          "fa_minus_equal_balanced": 0.028,
+          "fa_minus_decorr_worst_cluster": 0.0454
+        },
+        {
+          "eta_target": 0.2868,
+          "eta_empirical_mean": 0.3895,
+          "eta_empirical_sd": 0.0065,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6637,
+            "PerturbGLS_FA": 0.6916,
+            "PerturbGLS_Closed": 0.6918,
+            "PerturbGLS_Decorr": 0.6386,
+            "PerturbGLS_Soft": 0.6919
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6607,
+            "PerturbGLS_FA": 0.6737,
+            "PerturbGLS_Closed": 0.6749,
+            "PerturbGLS_Decorr": 0.637,
+            "PerturbGLS_Soft": 0.6806
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.892,
+            "PerturbGLS_FA": 0.9295,
+            "PerturbGLS_Closed": 0.9297,
+            "PerturbGLS_Decorr": 0.8582,
+            "PerturbGLS_Soft": 0.93
+          },
+          "fa_minus_decorr_balanced": 0.053,
+          "fa_minus_equal_balanced": 0.0279,
+          "fa_minus_decorr_worst_cluster": 0.0367
+        },
+        {
+          "eta_target": 0.3263,
+          "eta_empirical_mean": 0.4023,
+          "eta_empirical_sd": 0.007,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6505,
+            "PerturbGLS_FA": 0.6775,
+            "PerturbGLS_Closed": 0.6777,
+            "PerturbGLS_Decorr": 0.6328,
+            "PerturbGLS_Soft": 0.6783
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.647,
+            "PerturbGLS_FA": 0.6544,
+            "PerturbGLS_Closed": 0.6559,
+            "PerturbGLS_Decorr": 0.631,
+            "PerturbGLS_Soft": 0.6637
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8898,
+            "PerturbGLS_FA": 0.9267,
+            "PerturbGLS_Closed": 0.9269,
+            "PerturbGLS_Decorr": 0.8656,
+            "PerturbGLS_Soft": 0.9277
+          },
+          "fa_minus_decorr_balanced": 0.0447,
+          "fa_minus_equal_balanced": 0.027,
+          "fa_minus_decorr_worst_cluster": 0.0234
+        },
+        {
+          "eta_target": 0.3658,
+          "eta_empirical_mean": 0.4155,
+          "eta_empirical_sd": 0.0095,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6369,
+            "PerturbGLS_FA": 0.6631,
+            "PerturbGLS_Closed": 0.6634,
+            "PerturbGLS_Decorr": 0.6204,
+            "PerturbGLS_Soft": 0.6644
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6329,
+            "PerturbGLS_FA": 0.6346,
+            "PerturbGLS_Closed": 0.6363,
+            "PerturbGLS_Decorr": 0.6182,
+            "PerturbGLS_Soft": 0.6466
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8862,
+            "PerturbGLS_FA": 0.9226,
+            "PerturbGLS_Closed": 0.923,
+            "PerturbGLS_Decorr": 0.8632,
+            "PerturbGLS_Soft": 0.9244
+          },
+          "fa_minus_decorr_balanced": 0.0427,
+          "fa_minus_equal_balanced": 0.0262,
+          "fa_minus_decorr_worst_cluster": 0.0164
+        },
+        {
+          "eta_target": 0.4053,
+          "eta_empirical_mean": 0.43,
+          "eta_empirical_sd": 0.0108,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6242,
+            "PerturbGLS_FA": 0.649,
+            "PerturbGLS_Closed": 0.6495,
+            "PerturbGLS_Decorr": 0.6129,
+            "PerturbGLS_Soft": 0.6513
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6194,
+            "PerturbGLS_FA": 0.6122,
+            "PerturbGLS_Closed": 0.6144,
+            "PerturbGLS_Decorr": 0.6106,
+            "PerturbGLS_Soft": 0.6283
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8831,
+            "PerturbGLS_FA": 0.9183,
+            "PerturbGLS_Closed": 0.9189,
+            "PerturbGLS_Decorr": 0.8671,
+            "PerturbGLS_Soft": 0.9215
+          },
+          "fa_minus_decorr_balanced": 0.0361,
+          "fa_minus_equal_balanced": 0.0248,
+          "fa_minus_decorr_worst_cluster": 0.0016
+        },
+        {
+          "eta_target": 0.4447,
+          "eta_empirical_mean": 0.4537,
+          "eta_empirical_sd": 0.0142,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6112,
+            "PerturbGLS_FA": 0.6354,
+            "PerturbGLS_Closed": 0.6359,
+            "PerturbGLS_Decorr": 0.5962,
+            "PerturbGLS_Soft": 0.6383
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6058,
+            "PerturbGLS_FA": 0.5922,
+            "PerturbGLS_Closed": 0.5946,
+            "PerturbGLS_Decorr": 0.5935,
+            "PerturbGLS_Soft": 0.6114
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.879,
+            "PerturbGLS_FA": 0.9138,
+            "PerturbGLS_Closed": 0.9145,
+            "PerturbGLS_Decorr": 0.8573,
+            "PerturbGLS_Soft": 0.918
+          },
+          "fa_minus_decorr_balanced": 0.0392,
+          "fa_minus_equal_balanced": 0.0242,
+          "fa_minus_decorr_worst_cluster": -0.0013
+        },
+        {
+          "eta_target": 0.4842,
+          "eta_empirical_mean": 0.4882,
+          "eta_empirical_sd": 0.0158,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5995,
+            "PerturbGLS_FA": 0.621,
+            "PerturbGLS_Closed": 0.6217,
+            "PerturbGLS_Decorr": 0.5858,
+            "PerturbGLS_Soft": 0.6259
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5941,
+            "PerturbGLS_FA": 0.5663,
+            "PerturbGLS_Closed": 0.5694,
+            "PerturbGLS_Decorr": 0.5829,
+            "PerturbGLS_Soft": 0.5924
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.876,
+            "PerturbGLS_FA": 0.9074,
+            "PerturbGLS_Closed": 0.9085,
+            "PerturbGLS_Decorr": 0.856,
+            "PerturbGLS_Soft": 0.9146
+          },
+          "fa_minus_decorr_balanced": 0.0352,
+          "fa_minus_equal_balanced": 0.0215,
+          "fa_minus_decorr_worst_cluster": -0.0166
+        },
+        {
+          "eta_target": 0.5237,
+          "eta_empirical_mean": 0.524,
+          "eta_empirical_sd": 0.0168,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5876,
+            "PerturbGLS_FA": 0.606,
+            "PerturbGLS_Closed": 0.6069,
+            "PerturbGLS_Decorr": 0.5794,
+            "PerturbGLS_Soft": 0.6129
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5813,
+            "PerturbGLS_FA": 0.5378,
+            "PerturbGLS_Closed": 0.5415,
+            "PerturbGLS_Decorr": 0.5759,
+            "PerturbGLS_Soft": 0.5712
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8722,
+            "PerturbGLS_FA": 0.8994,
+            "PerturbGLS_Closed": 0.9008,
+            "PerturbGLS_Decorr": 0.8599,
+            "PerturbGLS_Soft": 0.9097
+          },
+          "fa_minus_decorr_balanced": 0.0266,
+          "fa_minus_equal_balanced": 0.0184,
+          "fa_minus_decorr_worst_cluster": -0.0381
+        },
+        {
+          "eta_target": 0.5632,
+          "eta_empirical_mean": 0.5621,
+          "eta_empirical_sd": 0.0156,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5769,
+            "PerturbGLS_FA": 0.5906,
+            "PerturbGLS_Closed": 0.5918,
+            "PerturbGLS_Decorr": 0.5707,
+            "PerturbGLS_Soft": 0.6007
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5698,
+            "PerturbGLS_FA": 0.5048,
+            "PerturbGLS_Closed": 0.5091,
+            "PerturbGLS_Decorr": 0.5668,
+            "PerturbGLS_Soft": 0.5485
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8695,
+            "PerturbGLS_FA": 0.8901,
+            "PerturbGLS_Closed": 0.8919,
+            "PerturbGLS_Decorr": 0.8601,
+            "PerturbGLS_Soft": 0.9054
+          },
+          "fa_minus_decorr_balanced": 0.0199,
+          "fa_minus_equal_balanced": 0.0137,
+          "fa_minus_decorr_worst_cluster": -0.062
+        },
+        {
+          "eta_target": 0.6026,
+          "eta_empirical_mean": 0.6031,
+          "eta_empirical_sd": 0.0186,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.567,
+            "PerturbGLS_FA": 0.5734,
+            "PerturbGLS_Closed": 0.5749,
+            "PerturbGLS_Decorr": 0.5641,
+            "PerturbGLS_Soft": 0.5882
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5597,
+            "PerturbGLS_FA": 0.4659,
+            "PerturbGLS_Closed": 0.471,
+            "PerturbGLS_Decorr": 0.56,
+            "PerturbGLS_Soft": 0.5235
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8674,
+            "PerturbGLS_FA": 0.8772,
+            "PerturbGLS_Closed": 0.8796,
+            "PerturbGLS_Decorr": 0.863,
+            "PerturbGLS_Soft": 0.8999
+          },
+          "fa_minus_decorr_balanced": 0.0093,
+          "fa_minus_equal_balanced": 0.0064,
+          "fa_minus_decorr_worst_cluster": -0.0941
+        },
+        {
+          "eta_target": 0.6421,
+          "eta_empirical_mean": 0.6382,
+          "eta_empirical_sd": 0.0174,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.556,
+            "PerturbGLS_FA": 0.5516,
+            "PerturbGLS_Closed": 0.5537,
+            "PerturbGLS_Decorr": 0.5523,
+            "PerturbGLS_Soft": 0.5737
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5479,
+            "PerturbGLS_FA": 0.412,
+            "PerturbGLS_Closed": 0.4182,
+            "PerturbGLS_Decorr": 0.5476,
+            "PerturbGLS_Soft": 0.4894
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8632,
+            "PerturbGLS_FA": 0.8563,
+            "PerturbGLS_Closed": 0.8596,
+            "PerturbGLS_Decorr": 0.8575,
+            "PerturbGLS_Soft": 0.8907
+          },
+          "fa_minus_decorr_balanced": -0.0007,
+          "fa_minus_equal_balanced": -0.0044,
+          "fa_minus_decorr_worst_cluster": -0.1356
+        },
+        {
+          "eta_target": 0.6816,
+          "eta_empirical_mean": 0.6797,
+          "eta_empirical_sd": 0.018,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.547,
+            "PerturbGLS_FA": 0.5255,
+            "PerturbGLS_Closed": 0.5282,
+            "PerturbGLS_Decorr": 0.5467,
+            "PerturbGLS_Soft": 0.5588
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5382,
+            "PerturbGLS_FA": 0.3434,
+            "PerturbGLS_Closed": 0.3507,
+            "PerturbGLS_Decorr": 0.5417,
+            "PerturbGLS_Soft": 0.4482
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8615,
+            "PerturbGLS_FA": 0.8276,
+            "PerturbGLS_Closed": 0.8319,
+            "PerturbGLS_Decorr": 0.861,
+            "PerturbGLS_Soft": 0.8801
+          },
+          "fa_minus_decorr_balanced": -0.0212,
+          "fa_minus_equal_balanced": -0.0215,
+          "fa_minus_decorr_worst_cluster": -0.1983
+        },
+        {
+          "eta_target": 0.7211,
+          "eta_empirical_mean": 0.7154,
+          "eta_empirical_sd": 0.0225,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5368,
+            "PerturbGLS_FA": 0.5009,
+            "PerturbGLS_Closed": 0.5039,
+            "PerturbGLS_Decorr": 0.5372,
+            "PerturbGLS_Soft": 0.5428
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5282,
+            "PerturbGLS_FA": 0.2911,
+            "PerturbGLS_Closed": 0.2985,
+            "PerturbGLS_Decorr": 0.5321,
+            "PerturbGLS_Soft": 0.4141
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8575,
+            "PerturbGLS_FA": 0.8002,
+            "PerturbGLS_Closed": 0.805,
+            "PerturbGLS_Decorr": 0.8581,
+            "PerturbGLS_Soft": 0.8671
+          },
+          "fa_minus_decorr_balanced": -0.0363,
+          "fa_minus_equal_balanced": -0.0359,
+          "fa_minus_decorr_worst_cluster": -0.241
+        },
+        {
+          "eta_target": 0.7605,
+          "eta_empirical_mean": 0.7535,
+          "eta_empirical_sd": 0.0202,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5274,
+            "PerturbGLS_FA": 0.4767,
+            "PerturbGLS_Closed": 0.4797,
+            "PerturbGLS_Decorr": 0.5292,
+            "PerturbGLS_Soft": 0.5275
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5184,
+            "PerturbGLS_FA": 0.2366,
+            "PerturbGLS_Closed": 0.2438,
+            "PerturbGLS_Decorr": 0.5239,
+            "PerturbGLS_Soft": 0.3776
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8544,
+            "PerturbGLS_FA": 0.7721,
+            "PerturbGLS_Closed": 0.7771,
+            "PerturbGLS_Decorr": 0.8571,
+            "PerturbGLS_Soft": 0.8544
+          },
+          "fa_minus_decorr_balanced": -0.0525,
+          "fa_minus_equal_balanced": -0.0507,
+          "fa_minus_decorr_worst_cluster": -0.2873
+        },
+        {
+          "eta_target": 0.8,
+          "eta_empirical_mean": 0.7902,
+          "eta_empirical_sd": 0.0204,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5188,
+            "PerturbGLS_FA": 0.454,
+            "PerturbGLS_Closed": 0.457,
+            "PerturbGLS_Decorr": 0.5245,
+            "PerturbGLS_Soft": 0.5117
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5085,
+            "PerturbGLS_FA": 0.1883,
+            "PerturbGLS_Closed": 0.1947,
+            "PerturbGLS_Decorr": 0.5186,
+            "PerturbGLS_Soft": 0.3407
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.8519,
+            "PerturbGLS_FA": 0.7455,
+            "PerturbGLS_Closed": 0.7504,
+            "PerturbGLS_Decorr": 0.8612,
+            "PerturbGLS_Soft": 0.8403
+          },
+          "fa_minus_decorr_balanced": -0.0705,
+          "fa_minus_equal_balanced": -0.0648,
+          "fa_minus_decorr_worst_cluster": -0.3303
+        }
+      ],
+      "eta_star_worst_cluster_FA_vs_Decorr": 0.4431,
+      "eta_star_balanced_FA_vs_Decorr": 0.6357,
+      "eta_star_balanced_FA_vs_Equal": 0.6239
+    },
+    "K8": {
+      "K": 8,
+      "n_noisy": 1,
+      "grid": [
+        {
+          "eta_target": 0.05,
+          "eta_empirical_mean": 0.2048,
+          "eta_empirical_sd": 0.002,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7665,
+            "PerturbGLS_FA": 0.7776,
+            "PerturbGLS_Closed": 0.7776,
+            "PerturbGLS_Decorr": 0.7169,
+            "PerturbGLS_Soft": 0.7773
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7665,
+            "PerturbGLS_FA": 0.7776,
+            "PerturbGLS_Closed": 0.7776,
+            "PerturbGLS_Decorr": 0.7169,
+            "PerturbGLS_Soft": 0.7773
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9508,
+            "PerturbGLS_FA": 0.9644,
+            "PerturbGLS_Closed": 0.9644,
+            "PerturbGLS_Decorr": 0.8892,
+            "PerturbGLS_Soft": 0.9641
+          },
+          "fa_minus_decorr_balanced": 0.0607,
+          "fa_minus_equal_balanced": 0.0111,
+          "fa_minus_decorr_worst_cluster": 0.0607
+        },
+        {
+          "eta_target": 0.0895,
+          "eta_empirical_mean": 0.2084,
+          "eta_empirical_sd": 0.0024,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.759,
+            "PerturbGLS_FA": 0.7701,
+            "PerturbGLS_Closed": 0.7701,
+            "PerturbGLS_Decorr": 0.7089,
+            "PerturbGLS_Soft": 0.7699
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7571,
+            "PerturbGLS_FA": 0.7677,
+            "PerturbGLS_Closed": 0.7678,
+            "PerturbGLS_Decorr": 0.7073,
+            "PerturbGLS_Soft": 0.7677
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.95,
+            "PerturbGLS_FA": 0.9638,
+            "PerturbGLS_Closed": 0.9638,
+            "PerturbGLS_Decorr": 0.8873,
+            "PerturbGLS_Soft": 0.9635
+          },
+          "fa_minus_decorr_balanced": 0.0612,
+          "fa_minus_equal_balanced": 0.0111,
+          "fa_minus_decorr_worst_cluster": 0.0604
+        },
+        {
+          "eta_target": 0.1289,
+          "eta_empirical_mean": 0.2161,
+          "eta_empirical_sd": 0.0025,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.743,
+            "PerturbGLS_FA": 0.754,
+            "PerturbGLS_Closed": 0.754,
+            "PerturbGLS_Decorr": 0.6964,
+            "PerturbGLS_Soft": 0.754
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.737,
+            "PerturbGLS_FA": 0.7459,
+            "PerturbGLS_Closed": 0.7461,
+            "PerturbGLS_Decorr": 0.6916,
+            "PerturbGLS_Soft": 0.7468
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.948,
+            "PerturbGLS_FA": 0.962,
+            "PerturbGLS_Closed": 0.962,
+            "PerturbGLS_Decorr": 0.8884,
+            "PerturbGLS_Soft": 0.9619
+          },
+          "fa_minus_decorr_balanced": 0.0576,
+          "fa_minus_equal_balanced": 0.011,
+          "fa_minus_decorr_worst_cluster": 0.0543
+        },
+        {
+          "eta_target": 0.1684,
+          "eta_empirical_mean": 0.2237,
+          "eta_empirical_sd": 0.003,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7274,
+            "PerturbGLS_FA": 0.7373,
+            "PerturbGLS_Closed": 0.7374,
+            "PerturbGLS_Decorr": 0.683,
+            "PerturbGLS_Soft": 0.7378
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7171,
+            "PerturbGLS_FA": 0.7204,
+            "PerturbGLS_Closed": 0.7211,
+            "PerturbGLS_Decorr": 0.676,
+            "PerturbGLS_Soft": 0.7237
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9455,
+            "PerturbGLS_FA": 0.9583,
+            "PerturbGLS_Closed": 0.9585,
+            "PerturbGLS_Decorr": 0.8878,
+            "PerturbGLS_Soft": 0.959
+          },
+          "fa_minus_decorr_balanced": 0.0543,
+          "fa_minus_equal_balanced": 0.0099,
+          "fa_minus_decorr_worst_cluster": 0.0444
+        },
+        {
+          "eta_target": 0.2079,
+          "eta_empirical_mean": 0.2321,
+          "eta_empirical_sd": 0.0042,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7131,
+            "PerturbGLS_FA": 0.7222,
+            "PerturbGLS_Closed": 0.7225,
+            "PerturbGLS_Decorr": 0.6736,
+            "PerturbGLS_Soft": 0.7232
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6993,
+            "PerturbGLS_FA": 0.6987,
+            "PerturbGLS_Closed": 0.6996,
+            "PerturbGLS_Decorr": 0.6641,
+            "PerturbGLS_Soft": 0.7036
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9437,
+            "PerturbGLS_FA": 0.9559,
+            "PerturbGLS_Closed": 0.9561,
+            "PerturbGLS_Decorr": 0.8915,
+            "PerturbGLS_Soft": 0.9571
+          },
+          "fa_minus_decorr_balanced": 0.0486,
+          "fa_minus_equal_balanced": 0.0091,
+          "fa_minus_decorr_worst_cluster": 0.0346
+        },
+        {
+          "eta_target": 0.2474,
+          "eta_empirical_mean": 0.248,
+          "eta_empirical_sd": 0.0068,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6992,
+            "PerturbGLS_FA": 0.7064,
+            "PerturbGLS_Closed": 0.7068,
+            "PerturbGLS_Decorr": 0.6638,
+            "PerturbGLS_Soft": 0.7084
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6816,
+            "PerturbGLS_FA": 0.672,
+            "PerturbGLS_Closed": 0.6735,
+            "PerturbGLS_Decorr": 0.653,
+            "PerturbGLS_Soft": 0.6807
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9417,
+            "PerturbGLS_FA": 0.9515,
+            "PerturbGLS_Closed": 0.9519,
+            "PerturbGLS_Decorr": 0.8941,
+            "PerturbGLS_Soft": 0.954
+          },
+          "fa_minus_decorr_balanced": 0.0426,
+          "fa_minus_equal_balanced": 0.0072,
+          "fa_minus_decorr_worst_cluster": 0.019
+        },
+        {
+          "eta_target": 0.2868,
+          "eta_empirical_mean": 0.2815,
+          "eta_empirical_sd": 0.0082,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6861,
+            "PerturbGLS_FA": 0.691,
+            "PerturbGLS_Closed": 0.6915,
+            "PerturbGLS_Decorr": 0.6559,
+            "PerturbGLS_Soft": 0.6941
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6647,
+            "PerturbGLS_FA": 0.6441,
+            "PerturbGLS_Closed": 0.6461,
+            "PerturbGLS_Decorr": 0.6435,
+            "PerturbGLS_Soft": 0.6573
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9399,
+            "PerturbGLS_FA": 0.9466,
+            "PerturbGLS_Closed": 0.9473,
+            "PerturbGLS_Decorr": 0.8985,
+            "PerturbGLS_Soft": 0.9509
+          },
+          "fa_minus_decorr_balanced": 0.0351,
+          "fa_minus_equal_balanced": 0.0049,
+          "fa_minus_decorr_worst_cluster": 0.0006
+        },
+        {
+          "eta_target": 0.3263,
+          "eta_empirical_mean": 0.3187,
+          "eta_empirical_sd": 0.0088,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6729,
+            "PerturbGLS_FA": 0.6753,
+            "PerturbGLS_Closed": 0.6761,
+            "PerturbGLS_Decorr": 0.6432,
+            "PerturbGLS_Soft": 0.6797
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6483,
+            "PerturbGLS_FA": 0.6168,
+            "PerturbGLS_Closed": 0.6193,
+            "PerturbGLS_Decorr": 0.6293,
+            "PerturbGLS_Soft": 0.6343
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9372,
+            "PerturbGLS_FA": 0.9406,
+            "PerturbGLS_Closed": 0.9416,
+            "PerturbGLS_Decorr": 0.8958,
+            "PerturbGLS_Soft": 0.9468
+          },
+          "fa_minus_decorr_balanced": 0.0321,
+          "fa_minus_equal_balanced": 0.0024,
+          "fa_minus_decorr_worst_cluster": -0.0125
+        },
+        {
+          "eta_target": 0.3658,
+          "eta_empirical_mean": 0.3552,
+          "eta_empirical_sd": 0.0083,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6608,
+            "PerturbGLS_FA": 0.6596,
+            "PerturbGLS_Closed": 0.6606,
+            "PerturbGLS_Decorr": 0.6361,
+            "PerturbGLS_Soft": 0.6658
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6329,
+            "PerturbGLS_FA": 0.587,
+            "PerturbGLS_Closed": 0.5902,
+            "PerturbGLS_Decorr": 0.6211,
+            "PerturbGLS_Soft": 0.6101
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9353,
+            "PerturbGLS_FA": 0.9337,
+            "PerturbGLS_Closed": 0.935,
+            "PerturbGLS_Decorr": 0.9003,
+            "PerturbGLS_Soft": 0.9424
+          },
+          "fa_minus_decorr_balanced": 0.0235,
+          "fa_minus_equal_balanced": -0.0012,
+          "fa_minus_decorr_worst_cluster": -0.0341
+        },
+        {
+          "eta_target": 0.4053,
+          "eta_empirical_mean": 0.392,
+          "eta_empirical_sd": 0.0098,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6494,
+            "PerturbGLS_FA": 0.6445,
+            "PerturbGLS_Closed": 0.6456,
+            "PerturbGLS_Decorr": 0.6263,
+            "PerturbGLS_Soft": 0.6525
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6183,
+            "PerturbGLS_FA": 0.5567,
+            "PerturbGLS_Closed": 0.5605,
+            "PerturbGLS_Decorr": 0.6101,
+            "PerturbGLS_Soft": 0.5857
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9337,
+            "PerturbGLS_FA": 0.9267,
+            "PerturbGLS_Closed": 0.9283,
+            "PerturbGLS_Decorr": 0.9006,
+            "PerturbGLS_Soft": 0.9382
+          },
+          "fa_minus_decorr_balanced": 0.0182,
+          "fa_minus_equal_balanced": -0.0049,
+          "fa_minus_decorr_worst_cluster": -0.0534
+        },
+        {
+          "eta_target": 0.4447,
+          "eta_empirical_mean": 0.4275,
+          "eta_empirical_sd": 0.0108,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6381,
+            "PerturbGLS_FA": 0.6266,
+            "PerturbGLS_Closed": 0.6281,
+            "PerturbGLS_Decorr": 0.6197,
+            "PerturbGLS_Soft": 0.6379
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6029,
+            "PerturbGLS_FA": 0.5175,
+            "PerturbGLS_Closed": 0.522,
+            "PerturbGLS_Decorr": 0.6024,
+            "PerturbGLS_Soft": 0.5553
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9316,
+            "PerturbGLS_FA": 0.9149,
+            "PerturbGLS_Closed": 0.9171,
+            "PerturbGLS_Decorr": 0.9048,
+            "PerturbGLS_Soft": 0.9314
+          },
+          "fa_minus_decorr_balanced": 0.0069,
+          "fa_minus_equal_balanced": -0.0115,
+          "fa_minus_decorr_worst_cluster": -0.0849
+        },
+        {
+          "eta_target": 0.4842,
+          "eta_empirical_mean": 0.4641,
+          "eta_empirical_sd": 0.0114,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6272,
+            "PerturbGLS_FA": 0.6099,
+            "PerturbGLS_Closed": 0.6116,
+            "PerturbGLS_Decorr": 0.6119,
+            "PerturbGLS_Soft": 0.6239
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5891,
+            "PerturbGLS_FA": 0.4835,
+            "PerturbGLS_Closed": 0.4885,
+            "PerturbGLS_Decorr": 0.5936,
+            "PerturbGLS_Soft": 0.5282
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9295,
+            "PerturbGLS_FA": 0.9038,
+            "PerturbGLS_Closed": 0.9063,
+            "PerturbGLS_Decorr": 0.9068,
+            "PerturbGLS_Soft": 0.9245
+          },
+          "fa_minus_decorr_balanced": -0.002,
+          "fa_minus_equal_balanced": -0.0173,
+          "fa_minus_decorr_worst_cluster": -0.1101
+        },
+        {
+          "eta_target": 0.5237,
+          "eta_empirical_mean": 0.4977,
+          "eta_empirical_sd": 0.0125,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6163,
+            "PerturbGLS_FA": 0.5918,
+            "PerturbGLS_Closed": 0.5938,
+            "PerturbGLS_Decorr": 0.5989,
+            "PerturbGLS_Soft": 0.6092
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5753,
+            "PerturbGLS_FA": 0.4446,
+            "PerturbGLS_Closed": 0.4501,
+            "PerturbGLS_Decorr": 0.58,
+            "PerturbGLS_Soft": 0.4977
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9268,
+            "PerturbGLS_FA": 0.8899,
+            "PerturbGLS_Closed": 0.8929,
+            "PerturbGLS_Decorr": 0.9006,
+            "PerturbGLS_Soft": 0.916
+          },
+          "fa_minus_decorr_balanced": -0.0071,
+          "fa_minus_equal_balanced": -0.0245,
+          "fa_minus_decorr_worst_cluster": -0.1354
+        },
+        {
+          "eta_target": 0.5632,
+          "eta_empirical_mean": 0.5328,
+          "eta_empirical_sd": 0.0144,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6063,
+            "PerturbGLS_FA": 0.5737,
+            "PerturbGLS_Closed": 0.5758,
+            "PerturbGLS_Decorr": 0.5923,
+            "PerturbGLS_Soft": 0.5944
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5626,
+            "PerturbGLS_FA": 0.4067,
+            "PerturbGLS_Closed": 0.4126,
+            "PerturbGLS_Decorr": 0.5721,
+            "PerturbGLS_Soft": 0.4673
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9248,
+            "PerturbGLS_FA": 0.875,
+            "PerturbGLS_Closed": 0.8784,
+            "PerturbGLS_Decorr": 0.9034,
+            "PerturbGLS_Soft": 0.9066
+          },
+          "fa_minus_decorr_balanced": -0.0186,
+          "fa_minus_equal_balanced": -0.0326,
+          "fa_minus_decorr_worst_cluster": -0.1654
+        },
+        {
+          "eta_target": 0.6026,
+          "eta_empirical_mean": 0.5669,
+          "eta_empirical_sd": 0.0158,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5969,
+            "PerturbGLS_FA": 0.5544,
+            "PerturbGLS_Closed": 0.5568,
+            "PerturbGLS_Decorr": 0.5861,
+            "PerturbGLS_Soft": 0.5791
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.55,
+            "PerturbGLS_FA": 0.3637,
+            "PerturbGLS_Closed": 0.3699,
+            "PerturbGLS_Decorr": 0.5651,
+            "PerturbGLS_Soft": 0.4329
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9232,
+            "PerturbGLS_FA": 0.8575,
+            "PerturbGLS_Closed": 0.8613,
+            "PerturbGLS_Decorr": 0.9066,
+            "PerturbGLS_Soft": 0.8957
+          },
+          "fa_minus_decorr_balanced": -0.0317,
+          "fa_minus_equal_balanced": -0.0425,
+          "fa_minus_decorr_worst_cluster": -0.2014
+        },
+        {
+          "eta_target": 0.6421,
+          "eta_empirical_mean": 0.5992,
+          "eta_empirical_sd": 0.0161,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5872,
+            "PerturbGLS_FA": 0.5347,
+            "PerturbGLS_Closed": 0.5372,
+            "PerturbGLS_Decorr": 0.5791,
+            "PerturbGLS_Soft": 0.563
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.538,
+            "PerturbGLS_FA": 0.3216,
+            "PerturbGLS_Closed": 0.3279,
+            "PerturbGLS_Decorr": 0.5575,
+            "PerturbGLS_Soft": 0.398
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9208,
+            "PerturbGLS_FA": 0.8383,
+            "PerturbGLS_Closed": 0.8423,
+            "PerturbGLS_Decorr": 0.908,
+            "PerturbGLS_Soft": 0.8828
+          },
+          "fa_minus_decorr_balanced": -0.0444,
+          "fa_minus_equal_balanced": -0.0525,
+          "fa_minus_decorr_worst_cluster": -0.2359
+        },
+        {
+          "eta_target": 0.6816,
+          "eta_empirical_mean": 0.6312,
+          "eta_empirical_sd": 0.0213,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5781,
+            "PerturbGLS_FA": 0.5152,
+            "PerturbGLS_Closed": 0.5178,
+            "PerturbGLS_Decorr": 0.5692,
+            "PerturbGLS_Soft": 0.5466
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5266,
+            "PerturbGLS_FA": 0.281,
+            "PerturbGLS_Closed": 0.2871,
+            "PerturbGLS_Decorr": 0.5472,
+            "PerturbGLS_Soft": 0.3624
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9186,
+            "PerturbGLS_FA": 0.8187,
+            "PerturbGLS_Closed": 0.8228,
+            "PerturbGLS_Decorr": 0.9046,
+            "PerturbGLS_Soft": 0.8685
+          },
+          "fa_minus_decorr_balanced": -0.054,
+          "fa_minus_equal_balanced": -0.0629,
+          "fa_minus_decorr_worst_cluster": -0.2662
+        },
+        {
+          "eta_target": 0.7211,
+          "eta_empirical_mean": 0.6629,
+          "eta_empirical_sd": 0.0235,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5699,
+            "PerturbGLS_FA": 0.4956,
+            "PerturbGLS_Closed": 0.4981,
+            "PerturbGLS_Decorr": 0.5633,
+            "PerturbGLS_Soft": 0.5296
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5154,
+            "PerturbGLS_FA": 0.2379,
+            "PerturbGLS_Closed": 0.2437,
+            "PerturbGLS_Decorr": 0.5401,
+            "PerturbGLS_Soft": 0.3227
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9176,
+            "PerturbGLS_FA": 0.798,
+            "PerturbGLS_Closed": 0.802,
+            "PerturbGLS_Decorr": 0.907,
+            "PerturbGLS_Soft": 0.8527
+          },
+          "fa_minus_decorr_balanced": -0.0677,
+          "fa_minus_equal_balanced": -0.0743,
+          "fa_minus_decorr_worst_cluster": -0.3022
+        },
+        {
+          "eta_target": 0.7605,
+          "eta_empirical_mean": 0.6901,
+          "eta_empirical_sd": 0.0235,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5613,
+            "PerturbGLS_FA": 0.4768,
+            "PerturbGLS_Closed": 0.4791,
+            "PerturbGLS_Decorr": 0.5571,
+            "PerturbGLS_Soft": 0.5119
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5047,
+            "PerturbGLS_FA": 0.1991,
+            "PerturbGLS_Closed": 0.2044,
+            "PerturbGLS_Decorr": 0.5332,
+            "PerturbGLS_Soft": 0.284
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9154,
+            "PerturbGLS_FA": 0.7775,
+            "PerturbGLS_Closed": 0.7814,
+            "PerturbGLS_Decorr": 0.9086,
+            "PerturbGLS_Soft": 0.8348
+          },
+          "fa_minus_decorr_balanced": -0.0803,
+          "fa_minus_equal_balanced": -0.0845,
+          "fa_minus_decorr_worst_cluster": -0.3341
+        },
+        {
+          "eta_target": 0.8,
+          "eta_empirical_mean": 0.7131,
+          "eta_empirical_sd": 0.0293,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5528,
+            "PerturbGLS_FA": 0.4584,
+            "PerturbGLS_Closed": 0.4604,
+            "PerturbGLS_Decorr": 0.5484,
+            "PerturbGLS_Soft": 0.4926
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.4924,
+            "PerturbGLS_FA": 0.16,
+            "PerturbGLS_Closed": 0.1645,
+            "PerturbGLS_Decorr": 0.5238,
+            "PerturbGLS_Soft": 0.24
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9129,
+            "PerturbGLS_FA": 0.7569,
+            "PerturbGLS_Closed": 0.7604,
+            "PerturbGLS_Decorr": 0.9056,
+            "PerturbGLS_Soft": 0.8134
+          },
+          "fa_minus_decorr_balanced": -0.09,
+          "fa_minus_equal_balanced": -0.0944,
+          "fa_minus_decorr_worst_cluster": -0.3638
+        }
+      ],
+      "eta_star_worst_cluster_FA_vs_Decorr": 0.2832,
+      "eta_star_balanced_FA_vs_Decorr": 0.4559,
+      "eta_star_balanced_FA_vs_Equal": 0.343
+    },
+    "K11": {
+      "K": 11,
+      "n_noisy": 2,
+      "grid": [
+        {
+          "eta_target": 0.05,
+          "eta_empirical_mean": 0.1712,
+          "eta_empirical_sd": 0.0061,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7711,
+            "PerturbGLS_FA": 0.784,
+            "PerturbGLS_Closed": 0.784,
+            "PerturbGLS_Decorr": 0.6897,
+            "PerturbGLS_Soft": 0.7839
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7711,
+            "PerturbGLS_FA": 0.784,
+            "PerturbGLS_Closed": 0.784,
+            "PerturbGLS_Decorr": 0.6897,
+            "PerturbGLS_Soft": 0.7839
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9565,
+            "PerturbGLS_FA": 0.9725,
+            "PerturbGLS_Closed": 0.9725,
+            "PerturbGLS_Decorr": 0.8555,
+            "PerturbGLS_Soft": 0.9723
+          },
+          "fa_minus_decorr_balanced": 0.0943,
+          "fa_minus_equal_balanced": 0.0129,
+          "fa_minus_decorr_worst_cluster": 0.0943
+        },
+        {
+          "eta_target": 0.0895,
+          "eta_empirical_mean": 0.1762,
+          "eta_empirical_sd": 0.0062,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7573,
+            "PerturbGLS_FA": 0.7701,
+            "PerturbGLS_Closed": 0.7701,
+            "PerturbGLS_Decorr": 0.6826,
+            "PerturbGLS_Soft": 0.77
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7546,
+            "PerturbGLS_FA": 0.7664,
+            "PerturbGLS_Closed": 0.7665,
+            "PerturbGLS_Decorr": 0.6805,
+            "PerturbGLS_Soft": 0.7668
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9548,
+            "PerturbGLS_FA": 0.9709,
+            "PerturbGLS_Closed": 0.9709,
+            "PerturbGLS_Decorr": 0.8606,
+            "PerturbGLS_Soft": 0.9708
+          },
+          "fa_minus_decorr_balanced": 0.0875,
+          "fa_minus_equal_balanced": 0.0128,
+          "fa_minus_decorr_worst_cluster": 0.0859
+        },
+        {
+          "eta_target": 0.1289,
+          "eta_empirical_mean": 0.1827,
+          "eta_empirical_sd": 0.0067,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7415,
+            "PerturbGLS_FA": 0.7544,
+            "PerturbGLS_Closed": 0.7544,
+            "PerturbGLS_Decorr": 0.6757,
+            "PerturbGLS_Soft": 0.7544
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7356,
+            "PerturbGLS_FA": 0.7458,
+            "PerturbGLS_Closed": 0.746,
+            "PerturbGLS_Decorr": 0.6716,
+            "PerturbGLS_Soft": 0.747
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9527,
+            "PerturbGLS_FA": 0.9692,
+            "PerturbGLS_Closed": 0.9693,
+            "PerturbGLS_Decorr": 0.8682,
+            "PerturbGLS_Soft": 0.9693
+          },
+          "fa_minus_decorr_balanced": 0.0787,
+          "fa_minus_equal_balanced": 0.0129,
+          "fa_minus_decorr_worst_cluster": 0.0742
+        },
+        {
+          "eta_target": 0.1684,
+          "eta_empirical_mean": 0.1914,
+          "eta_empirical_sd": 0.0063,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.727,
+            "PerturbGLS_FA": 0.739,
+            "PerturbGLS_Closed": 0.7391,
+            "PerturbGLS_Decorr": 0.6688,
+            "PerturbGLS_Soft": 0.7394
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.718,
+            "PerturbGLS_FA": 0.7236,
+            "PerturbGLS_Closed": 0.7241,
+            "PerturbGLS_Decorr": 0.6633,
+            "PerturbGLS_Soft": 0.7267
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9513,
+            "PerturbGLS_FA": 0.967,
+            "PerturbGLS_Closed": 0.9671,
+            "PerturbGLS_Decorr": 0.8752,
+            "PerturbGLS_Soft": 0.9675
+          },
+          "fa_minus_decorr_balanced": 0.0702,
+          "fa_minus_equal_balanced": 0.012,
+          "fa_minus_decorr_worst_cluster": 0.0603
+        },
+        {
+          "eta_target": 0.2079,
+          "eta_empirical_mean": 0.2105,
+          "eta_empirical_sd": 0.0059,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7124,
+            "PerturbGLS_FA": 0.7238,
+            "PerturbGLS_Closed": 0.724,
+            "PerturbGLS_Decorr": 0.6561,
+            "PerturbGLS_Soft": 0.7247
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7003,
+            "PerturbGLS_FA": 0.7009,
+            "PerturbGLS_Closed": 0.7017,
+            "PerturbGLS_Decorr": 0.6494,
+            "PerturbGLS_Soft": 0.7061
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9489,
+            "PerturbGLS_FA": 0.9641,
+            "PerturbGLS_Closed": 0.9643,
+            "PerturbGLS_Decorr": 0.8739,
+            "PerturbGLS_Soft": 0.9653
+          },
+          "fa_minus_decorr_balanced": 0.0677,
+          "fa_minus_equal_balanced": 0.0114,
+          "fa_minus_decorr_worst_cluster": 0.0515
+        },
+        {
+          "eta_target": 0.2474,
+          "eta_empirical_mean": 0.2457,
+          "eta_empirical_sd": 0.0063,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.699,
+            "PerturbGLS_FA": 0.7098,
+            "PerturbGLS_Closed": 0.71,
+            "PerturbGLS_Decorr": 0.646,
+            "PerturbGLS_Soft": 0.7111
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6844,
+            "PerturbGLS_FA": 0.68,
+            "PerturbGLS_Closed": 0.681,
+            "PerturbGLS_Decorr": 0.6383,
+            "PerturbGLS_Soft": 0.6872
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9472,
+            "PerturbGLS_FA": 0.9619,
+            "PerturbGLS_Closed": 0.9622,
+            "PerturbGLS_Decorr": 0.8753,
+            "PerturbGLS_Soft": 0.9636
+          },
+          "fa_minus_decorr_balanced": 0.0638,
+          "fa_minus_equal_balanced": 0.0108,
+          "fa_minus_decorr_worst_cluster": 0.0417
+        },
+        {
+          "eta_target": 0.2868,
+          "eta_empirical_mean": 0.284,
+          "eta_empirical_sd": 0.0068,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6867,
+            "PerturbGLS_FA": 0.6957,
+            "PerturbGLS_Closed": 0.696,
+            "PerturbGLS_Decorr": 0.6405,
+            "PerturbGLS_Soft": 0.6977
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6693,
+            "PerturbGLS_FA": 0.6567,
+            "PerturbGLS_Closed": 0.658,
+            "PerturbGLS_Decorr": 0.6315,
+            "PerturbGLS_Soft": 0.667
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9462,
+            "PerturbGLS_FA": 0.9586,
+            "PerturbGLS_Closed": 0.959,
+            "PerturbGLS_Decorr": 0.8826,
+            "PerturbGLS_Soft": 0.9614
+          },
+          "fa_minus_decorr_balanced": 0.0552,
+          "fa_minus_equal_balanced": 0.009,
+          "fa_minus_decorr_worst_cluster": 0.0252
+        },
+        {
+          "eta_target": 0.3263,
+          "eta_empirical_mean": 0.32,
+          "eta_empirical_sd": 0.0067,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.674,
+            "PerturbGLS_FA": 0.6813,
+            "PerturbGLS_Closed": 0.6817,
+            "PerturbGLS_Decorr": 0.6324,
+            "PerturbGLS_Soft": 0.6843
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6538,
+            "PerturbGLS_FA": 0.6312,
+            "PerturbGLS_Closed": 0.633,
+            "PerturbGLS_Decorr": 0.6226,
+            "PerturbGLS_Soft": 0.6454
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9439,
+            "PerturbGLS_FA": 0.9541,
+            "PerturbGLS_Closed": 0.9547,
+            "PerturbGLS_Decorr": 0.8857,
+            "PerturbGLS_Soft": 0.9584
+          },
+          "fa_minus_decorr_balanced": 0.0489,
+          "fa_minus_equal_balanced": 0.0073,
+          "fa_minus_decorr_worst_cluster": 0.0086
+        },
+        {
+          "eta_target": 0.3658,
+          "eta_empirical_mean": 0.3577,
+          "eta_empirical_sd": 0.0072,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.662,
+            "PerturbGLS_FA": 0.6667,
+            "PerturbGLS_Closed": 0.6673,
+            "PerturbGLS_Decorr": 0.6231,
+            "PerturbGLS_Soft": 0.6712
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6391,
+            "PerturbGLS_FA": 0.6036,
+            "PerturbGLS_Closed": 0.6059,
+            "PerturbGLS_Decorr": 0.613,
+            "PerturbGLS_Soft": 0.6227
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.942,
+            "PerturbGLS_FA": 0.9487,
+            "PerturbGLS_Closed": 0.9495,
+            "PerturbGLS_Decorr": 0.8865,
+            "PerturbGLS_Soft": 0.9549
+          },
+          "fa_minus_decorr_balanced": 0.0436,
+          "fa_minus_equal_balanced": 0.0047,
+          "fa_minus_decorr_worst_cluster": -0.0094
+        },
+        {
+          "eta_target": 0.4053,
+          "eta_empirical_mean": 0.3955,
+          "eta_empirical_sd": 0.0073,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6509,
+            "PerturbGLS_FA": 0.6529,
+            "PerturbGLS_Closed": 0.6537,
+            "PerturbGLS_Decorr": 0.618,
+            "PerturbGLS_Soft": 0.6587
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6256,
+            "PerturbGLS_FA": 0.5778,
+            "PerturbGLS_Closed": 0.5804,
+            "PerturbGLS_Decorr": 0.6066,
+            "PerturbGLS_Soft": 0.6015
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9404,
+            "PerturbGLS_FA": 0.9434,
+            "PerturbGLS_Closed": 0.9444,
+            "PerturbGLS_Decorr": 0.8929,
+            "PerturbGLS_Soft": 0.9517
+          },
+          "fa_minus_decorr_balanced": 0.0349,
+          "fa_minus_equal_balanced": 0.002,
+          "fa_minus_decorr_worst_cluster": -0.0288
+        },
+        {
+          "eta_target": 0.4447,
+          "eta_empirical_mean": 0.4343,
+          "eta_empirical_sd": 0.0089,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6399,
+            "PerturbGLS_FA": 0.6386,
+            "PerturbGLS_Closed": 0.6394,
+            "PerturbGLS_Decorr": 0.609,
+            "PerturbGLS_Soft": 0.646
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6125,
+            "PerturbGLS_FA": 0.5493,
+            "PerturbGLS_Closed": 0.5524,
+            "PerturbGLS_Decorr": 0.5973,
+            "PerturbGLS_Soft": 0.5787
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9385,
+            "PerturbGLS_FA": 0.9366,
+            "PerturbGLS_Closed": 0.9378,
+            "PerturbGLS_Decorr": 0.8932,
+            "PerturbGLS_Soft": 0.9475
+          },
+          "fa_minus_decorr_balanced": 0.0296,
+          "fa_minus_equal_balanced": -0.0013,
+          "fa_minus_decorr_worst_cluster": -0.048
+        },
+        {
+          "eta_target": 0.4842,
+          "eta_empirical_mean": 0.4682,
+          "eta_empirical_sd": 0.0083,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6293,
+            "PerturbGLS_FA": 0.622,
+            "PerturbGLS_Closed": 0.6231,
+            "PerturbGLS_Decorr": 0.6048,
+            "PerturbGLS_Soft": 0.6323
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5989,
+            "PerturbGLS_FA": 0.5129,
+            "PerturbGLS_Closed": 0.5166,
+            "PerturbGLS_Decorr": 0.5926,
+            "PerturbGLS_Soft": 0.5503
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9366,
+            "PerturbGLS_FA": 0.9257,
+            "PerturbGLS_Closed": 0.9274,
+            "PerturbGLS_Decorr": 0.9001,
+            "PerturbGLS_Soft": 0.941
+          },
+          "fa_minus_decorr_balanced": 0.0172,
+          "fa_minus_equal_balanced": -0.0073,
+          "fa_minus_decorr_worst_cluster": -0.0797
+        },
+        {
+          "eta_target": 0.5237,
+          "eta_empirical_mean": 0.5066,
+          "eta_empirical_sd": 0.0097,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6197,
+            "PerturbGLS_FA": 0.6076,
+            "PerturbGLS_Closed": 0.6089,
+            "PerturbGLS_Decorr": 0.6016,
+            "PerturbGLS_Soft": 0.6201
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5878,
+            "PerturbGLS_FA": 0.484,
+            "PerturbGLS_Closed": 0.488,
+            "PerturbGLS_Decorr": 0.5885,
+            "PerturbGLS_Soft": 0.5275
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9356,
+            "PerturbGLS_FA": 0.9173,
+            "PerturbGLS_Closed": 0.9192,
+            "PerturbGLS_Decorr": 0.9083,
+            "PerturbGLS_Soft": 0.9361
+          },
+          "fa_minus_decorr_balanced": 0.006,
+          "fa_minus_equal_balanced": -0.0121,
+          "fa_minus_decorr_worst_cluster": -0.1045
+        },
+        {
+          "eta_target": 0.5632,
+          "eta_empirical_mean": 0.5425,
+          "eta_empirical_sd": 0.0119,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6101,
+            "PerturbGLS_FA": 0.5908,
+            "PerturbGLS_Closed": 0.5923,
+            "PerturbGLS_Decorr": 0.5914,
+            "PerturbGLS_Soft": 0.6067
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5755,
+            "PerturbGLS_FA": 0.4451,
+            "PerturbGLS_Closed": 0.4497,
+            "PerturbGLS_Decorr": 0.578,
+            "PerturbGLS_Soft": 0.4974
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9339,
+            "PerturbGLS_FA": 0.9044,
+            "PerturbGLS_Closed": 0.9067,
+            "PerturbGLS_Decorr": 0.9053,
+            "PerturbGLS_Soft": 0.9287
+          },
+          "fa_minus_decorr_balanced": -0.0006,
+          "fa_minus_equal_balanced": -0.0193,
+          "fa_minus_decorr_worst_cluster": -0.1329
+        },
+        {
+          "eta_target": 0.6026,
+          "eta_empirical_mean": 0.5779,
+          "eta_empirical_sd": 0.0131,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6003,
+            "PerturbGLS_FA": 0.5735,
+            "PerturbGLS_Closed": 0.5752,
+            "PerturbGLS_Decorr": 0.5833,
+            "PerturbGLS_Soft": 0.5927
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5638,
+            "PerturbGLS_FA": 0.4078,
+            "PerturbGLS_Closed": 0.4127,
+            "PerturbGLS_Decorr": 0.5691,
+            "PerturbGLS_Soft": 0.4682
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9317,
+            "PerturbGLS_FA": 0.89,
+            "PerturbGLS_Closed": 0.8927,
+            "PerturbGLS_Decorr": 0.9052,
+            "PerturbGLS_Soft": 0.9198
+          },
+          "fa_minus_decorr_balanced": -0.0098,
+          "fa_minus_equal_balanced": -0.0268,
+          "fa_minus_decorr_worst_cluster": -0.1613
+        },
+        {
+          "eta_target": 0.6421,
+          "eta_empirical_mean": 0.6122,
+          "eta_empirical_sd": 0.0147,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5919,
+            "PerturbGLS_FA": 0.5535,
+            "PerturbGLS_Closed": 0.5554,
+            "PerturbGLS_Decorr": 0.5795,
+            "PerturbGLS_Soft": 0.5774
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5529,
+            "PerturbGLS_FA": 0.3608,
+            "PerturbGLS_Closed": 0.3661,
+            "PerturbGLS_Decorr": 0.5652,
+            "PerturbGLS_Soft": 0.4313
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9308,
+            "PerturbGLS_FA": 0.8704,
+            "PerturbGLS_Closed": 0.8735,
+            "PerturbGLS_Decorr": 0.9114,
+            "PerturbGLS_Soft": 0.9081
+          },
+          "fa_minus_decorr_balanced": -0.026,
+          "fa_minus_equal_balanced": -0.0384,
+          "fa_minus_decorr_worst_cluster": -0.2044
+        },
+        {
+          "eta_target": 0.6816,
+          "eta_empirical_mean": 0.6437,
+          "eta_empirical_sd": 0.0163,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5825,
+            "PerturbGLS_FA": 0.5317,
+            "PerturbGLS_Closed": 0.5338,
+            "PerturbGLS_Decorr": 0.5727,
+            "PerturbGLS_Soft": 0.5601
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5407,
+            "PerturbGLS_FA": 0.3118,
+            "PerturbGLS_Closed": 0.3172,
+            "PerturbGLS_Decorr": 0.5579,
+            "PerturbGLS_Soft": 0.3907
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.928,
+            "PerturbGLS_FA": 0.8471,
+            "PerturbGLS_Closed": 0.8505,
+            "PerturbGLS_Decorr": 0.9125,
+            "PerturbGLS_Soft": 0.8924
+          },
+          "fa_minus_decorr_balanced": -0.041,
+          "fa_minus_equal_balanced": -0.0508,
+          "fa_minus_decorr_worst_cluster": -0.2461
+        },
+        {
+          "eta_target": 0.7211,
+          "eta_empirical_mean": 0.6763,
+          "eta_empirical_sd": 0.0198,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5742,
+            "PerturbGLS_FA": 0.5114,
+            "PerturbGLS_Closed": 0.5136,
+            "PerturbGLS_Decorr": 0.5658,
+            "PerturbGLS_Soft": 0.5438
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5303,
+            "PerturbGLS_FA": 0.2659,
+            "PerturbGLS_Closed": 0.2713,
+            "PerturbGLS_Decorr": 0.5504,
+            "PerturbGLS_Soft": 0.3517
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9266,
+            "PerturbGLS_FA": 0.8253,
+            "PerturbGLS_Closed": 0.8289,
+            "PerturbGLS_Decorr": 0.9131,
+            "PerturbGLS_Soft": 0.8775
+          },
+          "fa_minus_decorr_balanced": -0.0544,
+          "fa_minus_equal_balanced": -0.0628,
+          "fa_minus_decorr_worst_cluster": -0.2845
+        },
+        {
+          "eta_target": 0.7605,
+          "eta_empirical_mean": 0.7101,
+          "eta_empirical_sd": 0.0211,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5657,
+            "PerturbGLS_FA": 0.4921,
+            "PerturbGLS_Closed": 0.4943,
+            "PerturbGLS_Decorr": 0.5564,
+            "PerturbGLS_Soft": 0.5276
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5207,
+            "PerturbGLS_FA": 0.224,
+            "PerturbGLS_Closed": 0.2291,
+            "PerturbGLS_Decorr": 0.5403,
+            "PerturbGLS_Soft": 0.3148
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9244,
+            "PerturbGLS_FA": 0.8042,
+            "PerturbGLS_Closed": 0.8077,
+            "PerturbGLS_Decorr": 0.9093,
+            "PerturbGLS_Soft": 0.8622
+          },
+          "fa_minus_decorr_balanced": -0.0643,
+          "fa_minus_equal_balanced": -0.0736,
+          "fa_minus_decorr_worst_cluster": -0.3163
+        },
+        {
+          "eta_target": 0.8,
+          "eta_empirical_mean": 0.7376,
+          "eta_empirical_sd": 0.0232,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5581,
+            "PerturbGLS_FA": 0.471,
+            "PerturbGLS_Closed": 0.473,
+            "PerturbGLS_Decorr": 0.5534,
+            "PerturbGLS_Soft": 0.5079
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5111,
+            "PerturbGLS_FA": 0.1793,
+            "PerturbGLS_Closed": 0.1838,
+            "PerturbGLS_Decorr": 0.5375,
+            "PerturbGLS_Soft": 0.2694
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9233,
+            "PerturbGLS_FA": 0.7791,
+            "PerturbGLS_Closed": 0.7825,
+            "PerturbGLS_Decorr": 0.9155,
+            "PerturbGLS_Soft": 0.8402
+          },
+          "fa_minus_decorr_balanced": -0.0824,
+          "fa_minus_equal_balanced": -0.0871,
+          "fa_minus_decorr_worst_cluster": -0.3582
+        }
+      ],
+      "eta_star_worst_cluster_FA_vs_Decorr": 0.338,
+      "eta_star_balanced_FA_vs_Decorr": 0.5392,
+      "eta_star_balanced_FA_vs_Equal": 0.419
+    },
+    "K11_1noisy": {
+      "K": 11,
+      "n_noisy": 1,
+      "grid": [
+        {
+          "eta_target": 0.05,
+          "eta_empirical_mean": 0.1478,
+          "eta_empirical_sd": 0.0018,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7801,
+            "PerturbGLS_FA": 0.7858,
+            "PerturbGLS_Closed": 0.7858,
+            "PerturbGLS_Decorr": 0.7269,
+            "PerturbGLS_Soft": 0.7857
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7801,
+            "PerturbGLS_FA": 0.7858,
+            "PerturbGLS_Closed": 0.7858,
+            "PerturbGLS_Decorr": 0.7269,
+            "PerturbGLS_Soft": 0.7857
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9676,
+            "PerturbGLS_FA": 0.9747,
+            "PerturbGLS_Closed": 0.9747,
+            "PerturbGLS_Decorr": 0.9016,
+            "PerturbGLS_Soft": 0.9746
+          },
+          "fa_minus_decorr_balanced": 0.0589,
+          "fa_minus_equal_balanced": 0.0057,
+          "fa_minus_decorr_worst_cluster": 0.0589
+        },
+        {
+          "eta_target": 0.0895,
+          "eta_empirical_mean": 0.1533,
+          "eta_empirical_sd": 0.0019,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7644,
+            "PerturbGLS_FA": 0.7703,
+            "PerturbGLS_Closed": 0.7703,
+            "PerturbGLS_Decorr": 0.7155,
+            "PerturbGLS_Soft": 0.7702
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.764,
+            "PerturbGLS_FA": 0.7681,
+            "PerturbGLS_Closed": 0.7683,
+            "PerturbGLS_Decorr": 0.7145,
+            "PerturbGLS_Soft": 0.7688
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9662,
+            "PerturbGLS_FA": 0.9736,
+            "PerturbGLS_Closed": 0.9736,
+            "PerturbGLS_Decorr": 0.9044,
+            "PerturbGLS_Soft": 0.9735
+          },
+          "fa_minus_decorr_balanced": 0.0548,
+          "fa_minus_equal_balanced": 0.0059,
+          "fa_minus_decorr_worst_cluster": 0.0536
+        },
+        {
+          "eta_target": 0.1289,
+          "eta_empirical_mean": 0.1595,
+          "eta_empirical_sd": 0.0023,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7496,
+            "PerturbGLS_FA": 0.7553,
+            "PerturbGLS_Closed": 0.7553,
+            "PerturbGLS_Decorr": 0.7049,
+            "PerturbGLS_Soft": 0.7553
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7489,
+            "PerturbGLS_FA": 0.7514,
+            "PerturbGLS_Closed": 0.7516,
+            "PerturbGLS_Decorr": 0.7033,
+            "PerturbGLS_Soft": 0.7527
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9655,
+            "PerturbGLS_FA": 0.9729,
+            "PerturbGLS_Closed": 0.9729,
+            "PerturbGLS_Decorr": 0.9079,
+            "PerturbGLS_Soft": 0.9728
+          },
+          "fa_minus_decorr_balanced": 0.0504,
+          "fa_minus_equal_balanced": 0.0057,
+          "fa_minus_decorr_worst_cluster": 0.0481
+        },
+        {
+          "eta_target": 0.1684,
+          "eta_empirical_mean": 0.1724,
+          "eta_empirical_sd": 0.0051,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7351,
+            "PerturbGLS_FA": 0.7407,
+            "PerturbGLS_Closed": 0.7408,
+            "PerturbGLS_Decorr": 0.6959,
+            "PerturbGLS_Soft": 0.7408
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7339,
+            "PerturbGLS_FA": 0.7339,
+            "PerturbGLS_Closed": 0.7343,
+            "PerturbGLS_Decorr": 0.6938,
+            "PerturbGLS_Soft": 0.7363
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9643,
+            "PerturbGLS_FA": 0.9716,
+            "PerturbGLS_Closed": 0.9717,
+            "PerturbGLS_Decorr": 0.9127,
+            "PerturbGLS_Soft": 0.9717
+          },
+          "fa_minus_decorr_balanced": 0.0448,
+          "fa_minus_equal_balanced": 0.0056,
+          "fa_minus_decorr_worst_cluster": 0.0401
+        },
+        {
+          "eta_target": 0.2079,
+          "eta_empirical_mean": 0.2089,
+          "eta_empirical_sd": 0.0056,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7211,
+            "PerturbGLS_FA": 0.7268,
+            "PerturbGLS_Closed": 0.7268,
+            "PerturbGLS_Decorr": 0.6831,
+            "PerturbGLS_Soft": 0.7269
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7196,
+            "PerturbGLS_FA": 0.7182,
+            "PerturbGLS_Closed": 0.7186,
+            "PerturbGLS_Decorr": 0.6808,
+            "PerturbGLS_Soft": 0.7212
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9626,
+            "PerturbGLS_FA": 0.9703,
+            "PerturbGLS_Closed": 0.9703,
+            "PerturbGLS_Decorr": 0.912,
+            "PerturbGLS_Soft": 0.9704
+          },
+          "fa_minus_decorr_balanced": 0.0437,
+          "fa_minus_equal_balanced": 0.0057,
+          "fa_minus_decorr_worst_cluster": 0.0374
+        },
+        {
+          "eta_target": 0.2474,
+          "eta_empirical_mean": 0.2471,
+          "eta_empirical_sd": 0.005,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.7081,
+            "PerturbGLS_FA": 0.7136,
+            "PerturbGLS_Closed": 0.7136,
+            "PerturbGLS_Decorr": 0.6733,
+            "PerturbGLS_Soft": 0.7138
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.7063,
+            "PerturbGLS_FA": 0.702,
+            "PerturbGLS_Closed": 0.7026,
+            "PerturbGLS_Decorr": 0.6707,
+            "PerturbGLS_Soft": 0.7061
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9616,
+            "PerturbGLS_FA": 0.969,
+            "PerturbGLS_Closed": 0.9691,
+            "PerturbGLS_Decorr": 0.9144,
+            "PerturbGLS_Soft": 0.9693
+          },
+          "fa_minus_decorr_balanced": 0.0403,
+          "fa_minus_equal_balanced": 0.0055,
+          "fa_minus_decorr_worst_cluster": 0.0313
+        },
+        {
+          "eta_target": 0.2868,
+          "eta_empirical_mean": 0.2866,
+          "eta_empirical_sd": 0.0056,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6956,
+            "PerturbGLS_FA": 0.7011,
+            "PerturbGLS_Closed": 0.7011,
+            "PerturbGLS_Decorr": 0.6629,
+            "PerturbGLS_Soft": 0.7013
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6935,
+            "PerturbGLS_FA": 0.6881,
+            "PerturbGLS_Closed": 0.6887,
+            "PerturbGLS_Decorr": 0.6603,
+            "PerturbGLS_Soft": 0.6927
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9605,
+            "PerturbGLS_FA": 0.9681,
+            "PerturbGLS_Closed": 0.9681,
+            "PerturbGLS_Decorr": 0.9154,
+            "PerturbGLS_Soft": 0.9684
+          },
+          "fa_minus_decorr_balanced": 0.0382,
+          "fa_minus_equal_balanced": 0.0055,
+          "fa_minus_decorr_worst_cluster": 0.0278
+        },
+        {
+          "eta_target": 0.3263,
+          "eta_empirical_mean": 0.3266,
+          "eta_empirical_sd": 0.0061,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6837,
+            "PerturbGLS_FA": 0.689,
+            "PerturbGLS_Closed": 0.6891,
+            "PerturbGLS_Decorr": 0.6539,
+            "PerturbGLS_Soft": 0.6894
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6813,
+            "PerturbGLS_FA": 0.6731,
+            "PerturbGLS_Closed": 0.6738,
+            "PerturbGLS_Decorr": 0.6512,
+            "PerturbGLS_Soft": 0.6787
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9594,
+            "PerturbGLS_FA": 0.9668,
+            "PerturbGLS_Closed": 0.9669,
+            "PerturbGLS_Decorr": 0.9176,
+            "PerturbGLS_Soft": 0.9674
+          },
+          "fa_minus_decorr_balanced": 0.0351,
+          "fa_minus_equal_balanced": 0.0053,
+          "fa_minus_decorr_worst_cluster": 0.0219
+        },
+        {
+          "eta_target": 0.3658,
+          "eta_empirical_mean": 0.3645,
+          "eta_empirical_sd": 0.007,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6719,
+            "PerturbGLS_FA": 0.6771,
+            "PerturbGLS_Closed": 0.6772,
+            "PerturbGLS_Decorr": 0.6438,
+            "PerturbGLS_Soft": 0.6776
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6692,
+            "PerturbGLS_FA": 0.6582,
+            "PerturbGLS_Closed": 0.659,
+            "PerturbGLS_Decorr": 0.6409,
+            "PerturbGLS_Soft": 0.6649
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9577,
+            "PerturbGLS_FA": 0.9651,
+            "PerturbGLS_Closed": 0.9653,
+            "PerturbGLS_Decorr": 0.9177,
+            "PerturbGLS_Soft": 0.9658
+          },
+          "fa_minus_decorr_balanced": 0.0333,
+          "fa_minus_equal_balanced": 0.0052,
+          "fa_minus_decorr_worst_cluster": 0.0173
+        },
+        {
+          "eta_target": 0.4053,
+          "eta_empirical_mean": 0.4042,
+          "eta_empirical_sd": 0.007,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.661,
+            "PerturbGLS_FA": 0.6658,
+            "PerturbGLS_Closed": 0.6659,
+            "PerturbGLS_Decorr": 0.6351,
+            "PerturbGLS_Soft": 0.6665
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6579,
+            "PerturbGLS_FA": 0.6428,
+            "PerturbGLS_Closed": 0.6438,
+            "PerturbGLS_Decorr": 0.632,
+            "PerturbGLS_Soft": 0.6512
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9566,
+            "PerturbGLS_FA": 0.9636,
+            "PerturbGLS_Closed": 0.9638,
+            "PerturbGLS_Decorr": 0.9191,
+            "PerturbGLS_Soft": 0.9647
+          },
+          "fa_minus_decorr_balanced": 0.0307,
+          "fa_minus_equal_balanced": 0.0048,
+          "fa_minus_decorr_worst_cluster": 0.0108
+        },
+        {
+          "eta_target": 0.4447,
+          "eta_empirical_mean": 0.4435,
+          "eta_empirical_sd": 0.0067,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6506,
+            "PerturbGLS_FA": 0.6549,
+            "PerturbGLS_Closed": 0.655,
+            "PerturbGLS_Decorr": 0.6285,
+            "PerturbGLS_Soft": 0.6558
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.647,
+            "PerturbGLS_FA": 0.6274,
+            "PerturbGLS_Closed": 0.6285,
+            "PerturbGLS_Decorr": 0.6257,
+            "PerturbGLS_Soft": 0.6374
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9557,
+            "PerturbGLS_FA": 0.9621,
+            "PerturbGLS_Closed": 0.9623,
+            "PerturbGLS_Decorr": 0.9233,
+            "PerturbGLS_Soft": 0.9635
+          },
+          "fa_minus_decorr_balanced": 0.0264,
+          "fa_minus_equal_balanced": 0.0043,
+          "fa_minus_decorr_worst_cluster": 0.0017
+        },
+        {
+          "eta_target": 0.4842,
+          "eta_empirical_mean": 0.483,
+          "eta_empirical_sd": 0.007,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6404,
+            "PerturbGLS_FA": 0.6444,
+            "PerturbGLS_Closed": 0.6446,
+            "PerturbGLS_Decorr": 0.6173,
+            "PerturbGLS_Soft": 0.6457
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6367,
+            "PerturbGLS_FA": 0.6122,
+            "PerturbGLS_Closed": 0.6135,
+            "PerturbGLS_Decorr": 0.6145,
+            "PerturbGLS_Soft": 0.6242
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9545,
+            "PerturbGLS_FA": 0.9605,
+            "PerturbGLS_Closed": 0.9607,
+            "PerturbGLS_Decorr": 0.9201,
+            "PerturbGLS_Soft": 0.9624
+          },
+          "fa_minus_decorr_balanced": 0.0271,
+          "fa_minus_equal_balanced": 0.004,
+          "fa_minus_decorr_worst_cluster": -0.0023
+        },
+        {
+          "eta_target": 0.5237,
+          "eta_empirical_mean": 0.5223,
+          "eta_empirical_sd": 0.008,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6306,
+            "PerturbGLS_FA": 0.6331,
+            "PerturbGLS_Closed": 0.6334,
+            "PerturbGLS_Decorr": 0.614,
+            "PerturbGLS_Soft": 0.6351
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6264,
+            "PerturbGLS_FA": 0.5924,
+            "PerturbGLS_Closed": 0.5939,
+            "PerturbGLS_Decorr": 0.611,
+            "PerturbGLS_Soft": 0.608
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9533,
+            "PerturbGLS_FA": 0.9571,
+            "PerturbGLS_Closed": 0.9575,
+            "PerturbGLS_Decorr": 0.9283,
+            "PerturbGLS_Soft": 0.9602
+          },
+          "fa_minus_decorr_balanced": 0.0191,
+          "fa_minus_equal_balanced": 0.0025,
+          "fa_minus_decorr_worst_cluster": -0.0186
+        },
+        {
+          "eta_target": 0.5632,
+          "eta_empirical_mean": 0.5617,
+          "eta_empirical_sd": 0.0089,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.621,
+            "PerturbGLS_FA": 0.6234,
+            "PerturbGLS_Closed": 0.6236,
+            "PerturbGLS_Decorr": 0.6035,
+            "PerturbGLS_Soft": 0.6256
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6168,
+            "PerturbGLS_FA": 0.5795,
+            "PerturbGLS_Closed": 0.5812,
+            "PerturbGLS_Decorr": 0.6006,
+            "PerturbGLS_Soft": 0.5966
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9519,
+            "PerturbGLS_FA": 0.9555,
+            "PerturbGLS_Closed": 0.9559,
+            "PerturbGLS_Decorr": 0.9251,
+            "PerturbGLS_Soft": 0.959
+          },
+          "fa_minus_decorr_balanced": 0.0199,
+          "fa_minus_equal_balanced": 0.0024,
+          "fa_minus_decorr_worst_cluster": -0.0211
+        },
+        {
+          "eta_target": 0.6026,
+          "eta_empirical_mean": 0.6,
+          "eta_empirical_sd": 0.0087,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.612,
+            "PerturbGLS_FA": 0.6114,
+            "PerturbGLS_Closed": 0.6118,
+            "PerturbGLS_Decorr": 0.5955,
+            "PerturbGLS_Soft": 0.6153
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.6069,
+            "PerturbGLS_FA": 0.5513,
+            "PerturbGLS_Closed": 0.5535,
+            "PerturbGLS_Decorr": 0.5924,
+            "PerturbGLS_Soft": 0.5757
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9508,
+            "PerturbGLS_FA": 0.95,
+            "PerturbGLS_Closed": 0.9506,
+            "PerturbGLS_Decorr": 0.9252,
+            "PerturbGLS_Soft": 0.956
+          },
+          "fa_minus_decorr_balanced": 0.0159,
+          "fa_minus_equal_balanced": -0.0006,
+          "fa_minus_decorr_worst_cluster": -0.0411
+        },
+        {
+          "eta_target": 0.6421,
+          "eta_empirical_mean": 0.6392,
+          "eta_empirical_sd": 0.0092,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.6031,
+            "PerturbGLS_FA": 0.6016,
+            "PerturbGLS_Closed": 0.6021,
+            "PerturbGLS_Decorr": 0.5895,
+            "PerturbGLS_Soft": 0.6062
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5984,
+            "PerturbGLS_FA": 0.5371,
+            "PerturbGLS_Closed": 0.5394,
+            "PerturbGLS_Decorr": 0.5869,
+            "PerturbGLS_Soft": 0.5642
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9494,
+            "PerturbGLS_FA": 0.9472,
+            "PerturbGLS_Closed": 0.9479,
+            "PerturbGLS_Decorr": 0.9281,
+            "PerturbGLS_Soft": 0.9544
+          },
+          "fa_minus_decorr_balanced": 0.0121,
+          "fa_minus_equal_balanced": -0.0015,
+          "fa_minus_decorr_worst_cluster": -0.0498
+        },
+        {
+          "eta_target": 0.6816,
+          "eta_empirical_mean": 0.6773,
+          "eta_empirical_sd": 0.0092,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5946,
+            "PerturbGLS_FA": 0.5888,
+            "PerturbGLS_Closed": 0.5894,
+            "PerturbGLS_Decorr": 0.5814,
+            "PerturbGLS_Soft": 0.5959
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5892,
+            "PerturbGLS_FA": 0.5039,
+            "PerturbGLS_Closed": 0.5068,
+            "PerturbGLS_Decorr": 0.5787,
+            "PerturbGLS_Soft": 0.5409
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9482,
+            "PerturbGLS_FA": 0.939,
+            "PerturbGLS_Closed": 0.94,
+            "PerturbGLS_Decorr": 0.9273,
+            "PerturbGLS_Soft": 0.9504
+          },
+          "fa_minus_decorr_balanced": 0.0074,
+          "fa_minus_equal_balanced": -0.0058,
+          "fa_minus_decorr_worst_cluster": -0.0748
+        },
+        {
+          "eta_target": 0.7211,
+          "eta_empirical_mean": 0.7169,
+          "eta_empirical_sd": 0.0088,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5866,
+            "PerturbGLS_FA": 0.5738,
+            "PerturbGLS_Closed": 0.5747,
+            "PerturbGLS_Decorr": 0.5776,
+            "PerturbGLS_Soft": 0.585
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.581,
+            "PerturbGLS_FA": 0.4658,
+            "PerturbGLS_Closed": 0.4693,
+            "PerturbGLS_Decorr": 0.575,
+            "PerturbGLS_Soft": 0.5153
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9475,
+            "PerturbGLS_FA": 0.9267,
+            "PerturbGLS_Closed": 0.9282,
+            "PerturbGLS_Decorr": 0.9328,
+            "PerturbGLS_Soft": 0.9448
+          },
+          "fa_minus_decorr_balanced": -0.0038,
+          "fa_minus_equal_balanced": -0.0128,
+          "fa_minus_decorr_worst_cluster": -0.1092
+        },
+        {
+          "eta_target": 0.7605,
+          "eta_empirical_mean": 0.7557,
+          "eta_empirical_sd": 0.0113,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5786,
+            "PerturbGLS_FA": 0.5508,
+            "PerturbGLS_Closed": 0.5522,
+            "PerturbGLS_Decorr": 0.5675,
+            "PerturbGLS_Soft": 0.5709
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5721,
+            "PerturbGLS_FA": 0.3937,
+            "PerturbGLS_Closed": 0.3986,
+            "PerturbGLS_Decorr": 0.5643,
+            "PerturbGLS_Soft": 0.4696
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9461,
+            "PerturbGLS_FA": 0.9006,
+            "PerturbGLS_Closed": 0.903,
+            "PerturbGLS_Decorr": 0.9279,
+            "PerturbGLS_Soft": 0.9336
+          },
+          "fa_minus_decorr_balanced": -0.0167,
+          "fa_minus_equal_balanced": -0.0278,
+          "fa_minus_decorr_worst_cluster": -0.1706
+        },
+        {
+          "eta_target": 0.8,
+          "eta_empirical_mean": 0.7945,
+          "eta_empirical_sd": 0.0105,
+          "unseen_balanced_corr": {
+            "Equal_C1": 0.5709,
+            "PerturbGLS_FA": 0.5298,
+            "PerturbGLS_Closed": 0.5316,
+            "PerturbGLS_Decorr": 0.5622,
+            "PerturbGLS_Soft": 0.5579
+          },
+          "unseen_worst_cluster_corr": {
+            "Equal_C1": 0.5648,
+            "PerturbGLS_FA": 0.3419,
+            "PerturbGLS_Closed": 0.3472,
+            "PerturbGLS_Decorr": 0.5597,
+            "PerturbGLS_Soft": 0.437
+          },
+          "primary_factor_corr": {
+            "Equal_C1": 0.9449,
+            "PerturbGLS_FA": 0.877,
+            "PerturbGLS_Closed": 0.8799,
+            "PerturbGLS_Decorr": 0.9306,
+            "PerturbGLS_Soft": 0.9234
+          },
+          "fa_minus_decorr_balanced": -0.0324,
+          "fa_minus_equal_balanced": -0.0411,
+          "fa_minus_decorr_worst_cluster": -0.2178
+        }
+      ],
+      "eta_star_worst_cluster_FA_vs_Decorr": 0.4603,
+      "eta_star_balanced_FA_vs_Decorr": 0.7035,
+      "eta_star_balanced_FA_vs_Equal": 0.5923
+    }
+  },
+  "crossover_summary": {
+    "worst_cluster_FA_vs_Decorr_range": [
+      0.2832,
+      0.4603
+    ],
+    "worst_cluster_FA_vs_Decorr_mean": 0.3811,
+    "balanced_FA_vs_Decorr_range": [
+      0.4559,
+      0.7035
+    ],
+    "balanced_FA_vs_Decorr_mean": 0.5836,
+    "balanced_FA_vs_Equal_range": [
+      0.343,
+      0.6239
+    ],
+    "balanced_FA_vs_Equal_mean": 0.4946,
+    "elapsed_sec": 91.4
+  }
+}

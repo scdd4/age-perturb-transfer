@@ -1,0 +1,846 @@
+gene,gene_name,effect,expected_sign,reference
+AAK1,AP2 associated kinase 1,Induces,-1,26583757
+ABCB1,ATP binding cassette subfamily B member 1,Induces,-1,10825123
+ABCC6,ATP binding cassette subfamily C member 6,Inhibits,1,28536638
+ABI3,ABI family member 3,Induces,-1,21223585
+ABI3BP,ABI family member 3 binding protein,Induces,-1,18559958
+ACER2,alkaline ceramidase 2,Inhibits,1,29229990
+ACKR1,atypical chemokine receptor 1 (Duffy blood group),Induces,-1,17955335
+ACLY,ATP citrate lyase,Inhibits,1,25367309
+ADCK5,aarF domain containing kinase 5,Induces,-1,26583757
+AGO2,argonaute RISC catalytic component 2,Inhibits,1,25175024
+AGR2,"anterior gradient 2, protein disulphide isomerase family member",Inhibits,1,22467239
+AGT,angiotensinogen,Induces,-1,16908765
+AHR,aryl hydrocarbon receptor,Induces,-1,15111621
+AKAP4,A-kinase anchoring protein 4,Inhibits,1,26590805
+AKR1B1,aldo-keto reductase family 1 member B,Inhibits,1,21182935
+AKT1,AKT serine/threonine kinase 1,Induces,-1,17045205
+AKT1S1,AKT1 substrate 1,Inhibits,1,24704832
+AKT3,AKT serine/threonine kinase 3,Inhibits,1,26972278
+AKTIP,AKT interacting protein,Inhibits,1,27512140
+ALDH2,aldehyde dehydrogenase 2 family member,Inhibits,1,30538807
+ALDOA,"aldolase, fructose-bisphosphate A",Inhibits,1,28806777
+ALKBH3,"alkB homolog 3, alpha-ketoglutarate dependent dioxygenase",Inhibits,1,21285982
+ALOX15B,arachidonate 15-lipoxygenase type B,Induces,-1,17164141
+ANAPC1,anaphase promoting complex subunit 1,Inhibits,1,25255445
+ANLN,anillin actin binding protein,Inhibits,1,27863473
+ANXA5,annexin A5,Inhibits,1,22728018
+APEX1,apurinic/apyrimidinic endodeoxyribonuclease 1,Inhibits,1,29750271
+AR,androgen receptor,Induces,-1,24244503
+ARF1,ADP ribosylation factor 1,Induces,-1,29420297
+ARG2,arginase 2,Induces,-1,23832324;22928666
+ARID1A,AT-rich interaction domain 1A,Induces,-1,28942143
+ARID1B,AT-rich interaction domain 1B,Induces,-1,27737960
+ARID3A,AT-rich interaction domain 3A,Inhibits,1,11812999
+ARID4B,AT-rich interaction domain 4B,Induces,-1,16479010
+ARPC1B,actin related protein 2/3 complex subunit 1B,Induces,-1,21628992
+ARRB1,arrestin beta 1,Induces,-1,31204931
+ASAH1,N-acylsphingosine amidohydrolase 1,Inhibits,1,28785021
+ASF1A,anti-silencing function 1A histone chaperone,Induces,-1,15621527
+ASPH,aspartate beta-hydroxylase,Inhibits,1,26683595
+ASXL2,ASXL transcriptional regulator 2,Induces,-1,26416890
+ATF3,activating transcription factor 3,Inhibits,1,25046976
+ATF6,activating transcription factor 6,Induces,-1,28803844;30260700
+ATF7IP,activating transcription factor 7 interacting protein,Inhibits,1,23935871
+ATG10,autophagy related 10,Induces,-1,23451179
+ATG12,autophagy related 12,Inhibits,1,21858089
+ATG4D,autophagy related 4D cysteine peptidase,Inhibits,1,30352807
+ATG5,autophagy related 5,Inhibits,1,19279323
+ATG7,autophagy related 7,Inhibits,1,19279323
+ATM,ATM serine/threonine kinase,Inhibits,1,9312059
+ATP6V0A2,ATPase H+ transporting V0 subunit a2,Inhibits,1,26611489
+ATP6V0C,ATPase H+ transporting V0 subunit c,Inhibits,1,30352807
+ATR,ATR serine/threonine kinase,Induces,-1,18245444
+ATRAID,all-trans retinoic acid induced differentiation factor,Induces,-1,26934949
+ATRX,ATRX chromatin remodeler,Induces,-1,28855512
+ATXN10,ataxin 10,Induces,-1,21740549
+AURKA,aurora kinase A,Inhibits,1,23324396
+AURKB,aurora kinase B,Inhibits,1,22024481
+AXL,AXL receptor tyrosine kinase,Induces,-1,26583757
+BAG3,BAG cochaperone 3,Inhibits,1,25412315
+BAP1,BRCA1 associated protein 1,Induces,-1,26416890
+BAZ1A,bromodomain adjacent to zinc finger domain 1A,Inhibits,1,31085244
+BCL11B,BAF chromatin remodeling complex subunit BCL11B,Inhibits,1,26096706
+BCL2,BCL2 apoptosis regulator,Induces,-1,12670482
+BCL2L1,BCL2 like 1,Inhibits,1,28948203
+BCL2L2,BCL2 like 2,Induces,-1,30318121
+BCL3,BCL3 transcription coactivator,Inhibits,1,25255445
+BCL6,BCL6 transcription repressor,Inhibits,1,11914273
+BCLAF1,BCL2 associated transcription factor 1,Induces,-1,26794446
+BECN1,beclin 1,Inhibits,1,29991800
+BHLHE40,basic helix-loop-helix family member e40,Induces,-1,18025081;22844531
+BIN1,bridging integrator 1,Induces,-1,18267069
+BIRC5,baculoviral IAP repeat containing 5,Inhibits,1,27531889
+BLK,"BLK proto-oncogene, Src family tyrosine kinase",Induces,-1,26583757
+BLVRA,biliverdin reductase A,Inhibits,1,21099244
+BMI1,"BMI1 proto-oncogene, polycomb ring finger",Inhibits,1,12482990
+BMP4,bone morphogenetic protein 4,Induces,-1,19269967
+BMPR2,bone morphogenetic protein receptor type 2,Induces,-1,27696331
+BMS1,BMS1 ribosome biogenesis factor,Inhibits,1,25732822
+BNIP3L,BCL2 interacting protein 3 like,Induces,-1,18267069
+BRAF,"B-Raf proto-oncogene, serine/threonine kinase",Induces,-1,16079850
+BRCA1,BRCA1 DNA repair associated,Inhibits,1,19372557
+BRD4,bromodomain containing 4,Inhibits,1,29434197
+BRD7,bromodomain containing 7,Induces,-1,20660729
+BRIP1,BRCA1 interacting helicase 1,Inhibits,1,22137763
+BTG1,BTG anti-proliferation factor 1,Induces,-1,27447746
+BTG2,BTG anti-proliferation factor 2,Induces,-1,20569234
+BTG3,BTG anti-proliferation factor 3,Inhibits,1,22020331
+BUB1,BUB1 mitotic checkpoint serine/threonine kinase,Inhibits,1,17488820
+BUB1B,BUB1 mitotic checkpoint serine/threonine kinase B,Inhibits,1,28806777
+CALR,calreticulin,Inhibits,1,25378661
+CAPNS1,calpain small subunit 1,Induces,-1,20107320
+CARF,calcium responsive transcription factor,Induces,-1,19001376
+CARM1,coactivator associated arginine methyltransferase 1,Inhibits,1,23837869
+CASP2,caspase 2,Induces,-1,25114039
+CAV1,caveolin 1,Induces,-1,15263006
+CAVIN1,caveolae associated protein 1,Induces,-1,21445100
+CBS,cystathionine beta-synthase,Inhibits,1,23117410
+CBX5,chromobox 5,Inhibits,1,26160351
+CBX7,chromobox 7,Inhibits,1,14647293
+CBX8,chromobox 8,Inhibits,1,17332741
+CCL2,C-C motif chemokine ligand 2,Induces,-1,26573462
+CCN2,cellular communication network factor 2,Induces,-1,22684333
+CCN6,cellular communication network factor 6,Induces,-1,26611489
+CCNA2,cyclin A2,Inhibits,1,28806777
+CCNB1,cyclin B1,Inhibits,1,30069972
+CCND1,cyclin D1,Induces,-1,7698220
+CCND3,cyclin D3,Inhibits,1,20113529
+CD28,CD28 molecule,Inhibits,1,24231352
+CD34,CD34 molecule,Induces,-1,25879198
+CD82,CD82 molecule,Induces,-1,23873025
+CDC25A,cell division cycle 25A,Inhibits,1,32264951
+CDC45,cell division cycle 45,Inhibits,1,28806777
+CDC6,cell division cycle 6,Induces,-1,30158672
+CDC7,cell division cycle 7,Inhibits,1,28806777
+CDCA2,cell division cycle associated 2,Inhibits,1,24905922
+CDCA4,cell division cycle associated 4,Inhibits,1,32264951
+CDH1,cadherin 1,Inhibits,1,19477924
+CDK1,cyclin dependent kinase 1,Inhibits,1,23324396
+CDK18,cyclin dependent kinase 18,Induces,-1,26583757
+CDK2,cyclin dependent kinase 2,Inhibits,1,25149358
+CDK2AP1,cyclin dependent kinase 2 associated protein 1,Inhibits,1,25785833
+CDK4,cyclin dependent kinase 4,Inhibits,1,12082615
+CDK5,cyclin dependent kinase 5,Induces,-1,15024070
+CDK5R1,cyclin dependent kinase 5 regulatory subunit 1,Induces,-1,20181942
+CDK6,cyclin dependent kinase 6,Inhibits,1,12082615
+CDKN1A,cyclin dependent kinase inhibitor 1A,Induces,-1,9242615
+CDKN1B,cyclin dependent kinase inhibitor 1B,Induces,-1,9512419
+CDKN1C,cyclin dependent kinase inhibitor 1C,Induces,-1,22705236
+CDKN2A,cyclin dependent kinase inhibitor 2A,Induces,-1,9607312
+CDKN2AIP,CDKN2A interacting protein,Induces,-1,19001376
+CDKN2B,cyclin dependent kinase inhibitor 2B,Induces,-1,10939591
+CEACAM1,CEA cell adhesion molecule 1,Induces,-1,23552604
+CEBPB,CCAAT enhancer binding protein beta,Induces,-1,25772238
+CEBPG,CCAAT enhancer binding protein gamma,Inhibits,1,23775115
+CENPA,centromere protein A,Inhibits,1,20160010
+CHAF1B,chromatin assembly factor 1 subunit B,Inhibits,1,28806777
+CHD5,chromodomain helicase DNA binding protein 5,Induces,-1,23168260
+CHEK1,checkpoint kinase 1,Induces,-1,20716119
+CHEK2,checkpoint kinase 2,Induces,-1,16024600
+CHUK,component of inhibitor of nuclear factor kappa B kinase complex,Induces,-1,22740410
+CIP2A,cellular inhibitor of PP2A,Inhibits,1,18559589
+CIT,citron rho-interacting serine/threonine kinase,Inhibits,1,28806777
+CKAP2,cytoskeleton associated protein 2,Inhibits,1,32264951
+CKB,creatine kinase B,Induces,-1,26583757
+CLCA2,chloride channel accessory 2,Induces,-1,22431922
+CLPP,caseinolytic mitochondrial matrix peptidase proteolytic subunit,Inhibits,1,30878663
+CLSPN,claspin,Inhibits,1,30796221
+CLU,clusterin,Inhibits,1,31376806
+CNOT6,CCR4-NOT transcription complex subunit 6,Inhibits,1,26792405
+CNOT6L,CCR4-NOT transcription complex subunit 6 like,Inhibits,1,21233283
+COX5B,cytochrome c oxidase subunit 5B,Inhibits,1,26506233
+CPEB1,cytoplasmic polyadenylation element binding protein 1,Induces,-1,19141477
+CPT1C,carnitine palmitoyltransferase 1C,Inhibits,1,30070697
+CREG1,cellular repressor of E1A stimulated genes 1,Induces,-1,21263217
+CRISPLD2,cysteine rich secretory protein LCCL domain containing 2,Inhibits,1,31219803
+CSNK1A1,casein kinase 1 alpha 1,Inhibits,1,23324396
+CSNK2A1,casein kinase 2 alpha 1,Inhibits,1,16442104
+CTH,cystathionine gamma-lyase,Inhibits,1,23353821
+CTNNAL1,catenin alpha like 1,Inhibits,1,21278790
+CTNNB1,catenin beta 1,Induces,-1,24130040
+CTSB,cathepsin B,Inhibits,1,30352807
+CTSD,cathepsin D,Inhibits,1,26657266
+CUL4B,cullin 4B,Inhibits,1,25464270
+CUX1,cut like homeobox 1,Inhibits,1,24618719
+CXCL1,C-X-C motif chemokine ligand 1,Induces,-1,17060621
+CXCR2,C-X-C motif chemokine receptor 2,Induces,-1,18555777
+CYB5R3,cytochrome b5 reductase 3,Inhibits,1,24450884
+CYBB,cytochrome b-245 beta chain,Induces,-1,21841319
+CYP26A1,cytochrome P450 family 26 subfamily A member 1,Inhibits,1,26058854
+DAO,D-amino acid oxidase,Induces,-1,27545311
+DDAH2,dimethylarginine dimethylaminohydrolase 2,Inhibits,1,24764313
+DDB1,damage specific DNA binding protein 1,Inhibits,1,28806777
+DDB2,damage specific DNA binding protein 2,Induces,-1,20351176
+DDIT4,DNA damage inducible transcript 4,Inhibits,1,22627671
+DEK,DEK proto-oncogene,Inhibits,1,16254365
+DEPTOR,DEP domain containing MTOR interacting protein,Inhibits,1,25568666
+DGCR8,DGCR8 microprocessor complex subunit,Inhibits,1,23773483
+DHCR24,24-dehydrocholesterol reductase,Induces,-1,15577914
+DHRS2,dehydrogenase/reductase 2,Induces,-1,29632240
+DHX9,DExH-box helicase 9,Inhibits,1,24990949
+DICER1,"dicer 1, ribonuclease III",Inhibits,1,26990999
+DIDO1,death inducer-obliterator 1,Inhibits,1,26611489
+DIRAS3,DIRAS family GTPase 3,Inhibits,1,28316325
+DKC1,dyskerin pseudouridine synthase 1,Inhibits,1,25732822
+DLC1,DLC1 Rho GTPase activating protein,Induces,-1,23853104
+DMTF1,cyclin D binding myb like transcription factor 1,Induces,-1,18267069
+DNMT1,DNA methyltransferase 1,Inhibits,1,21572997
+DNMT3A,DNA methyltransferase 3 alpha,Inhibits,1,20473858
+DNMT3B,DNA methyltransferase 3 beta,Inhibits,1,21572997
+DOT1L,DOT1 like histone lysine methyltransferase,Inhibits,1,22190683
+DPP4,dipeptidyl peptidase 4,Induces,-1,29481642
+DPY30,dpy-30 histone methyltransferase complex regulatory subunit,Inhibits,1,23872946
+DTL,denticleless E3 ubiquitin protein ligase homolog,Inhibits,1,29606879
+DUSP1,dual specificity phosphatase 1,Induces,-1,30536303
+DUSP16,dual specificity phosphatase 16,Inhibits,1,26381291
+DUSP21,dual specificity phosphatase 21,Inhibits,1,23929653
+DUSP3,dual specificity phosphatase 3,Inhibits,1,16604064
+DUSP6,dual specificity phosphatase 6,Inhibits,1,25499223
+DYRK1A,dual specificity tyrosine phosphorylation regulated kinase 1A,Induces,-1,21498570
+E2F1,E2F transcription factor 1,Induces,-1,10594030
+E2F3,E2F transcription factor 3,Inhibits,1,22354972
+E2F7,E2F transcription factor 7,Induces,-1,22802529
+ECT2,epithelial cell transforming 2,Inhibits,1,28806777
+EEF1E1,eukaryotic translation elongation factor 1 epsilon 1,Induces,-1,25465621
+EGFR,epidermal growth factor receptor,Inhibits,1,25504754
+EGLN1,egl-9 family hypoxia inducible factor 1,Induces,-1,16161047
+EGR2,early growth response 2,Induces,-1,33547862
+EHF,ETS homologous factor,Induces,-1,17627613
+EHMT2,euchromatic histone lysine methyltransferase 2,Inhibits,1,25595900
+EID3,EP300 interacting inhibitor of differentiation 3,Induces,-1,30114644
+EIF2AK2,eukaryotic translation initiation factor 2 alpha kinase 2,Induces,-1,29906232
+EIF2AK3,eukaryotic translation initiation factor 2 alpha kinase 3,Inhibits,1,22548801
+EIF4EBP1,eukaryotic translation initiation factor 4E binding protein 1,Inhibits,1,19878875
+EIF4G2,eukaryotic translation initiation factor 4 gamma 2,Inhibits,1,24497838
+ELAVL1,ELAV like RNA binding protein 1,Inhibits,1,29584879
+ELOA,elongin A,Inhibits,1,32264951
+ENDOG,endonuclease G,Inhibits,1,20211237
+ENG,endoglin,Induces,-1,27067789
+ENO1,enolase 1,Inhibits,1,18852884
+ENTPD7,ectonucleoside triphosphate diphosphohydrolase 7,Induces,-1,27737960
+EP300,E1A binding protein p300,Induces,-1,30773298
+EPAS1,endothelial PAS domain protein 1,Inhibits,1,26057707
+EPHA3,EPH receptor A3,Inhibits,1,23324396
+EPHA5,EPH receptor A5,Inhibits,1,25623065
+EPOR,erythropoietin receptor,Inhibits,1,25544764
+ERBB2,erb-b2 receptor tyrosine kinase 2,Induces,-1,15705882
+ERCC1,"ERCC excision repair 1, endonuclease non-catalytic subunit",Inhibits,1,24964749
+ERRFI1,ERBB receptor feedback inhibitor 1,Induces,-1,24815188
+ERVW-1,"endogenous retrovirus group W member 1, envelope",Induces,-1,24186980
+ESPL1,"extra spindle pole bodies like 1, separase",Inhibits,1,28806777
+ESR1,estrogen receptor 1,Inhibits,1,27259243
+ESRRB,estrogen related receptor beta,Induces,-1,25496115
+ETS1,"ETS proto-oncogene 1, transcription factor",Induces,-1,11234019
+ETS2,"ETS proto-oncogene 2, transcription factor",Induces,-1,11234019
+ETV6,ETS variant transcription factor 6,Induces,-1,30088951
+EWSR1,EWS RNA binding protein 1,Induces,-1,21030557
+EZH2,enhancer of zeste 2 polycomb repressive complex 2 subunit,Inhibits,1,24588771
+FANCD2,FA complementation group D2,Induces,-1,21995812
+FASN,fatty acid synthase,Induces,-1,30962418
+FASTK,Fas activated serine/threonine kinase,Induces,-1,26583757
+FBXO22,F-box protein 22,Induces,-1,26868148
+FBXO31,F-box protein 31,Induces,-1,16357137
+FBXO4,F-box protein 4,Induces,-1,29142209
+FBXO5,F-box protein 5,Inhibits,1,17875940
+FBXW11,F-box and WD repeat domain containing 11,Inhibits,1,31406304
+FDPS,farnesyl diphosphate synthase,Inhibits,1,29030460
+FERMT1,FERM domain containing kindlin 1,Inhibits,1,23278235
+FERMT2,FERM domain containing kindlin 2,Inhibits,1,31308359
+FGF21,fibroblast growth factor 21,Inhibits,1,31178962
+FGFR1,fibroblast growth factor receptor 1,Induces,-1,26250908
+FGFR3,fibroblast growth factor receptor 3,Induces,-1,23902722
+FIS1,"fission, mitochondrial 1",Inhibits,1,17545159
+FLT1,fms related receptor tyrosine kinase 1,Inhibits,1,18583712
+FNTB,CHURC1-FNTB readthrough,Inhibits,1,29030460
+FOS,"Fos proto-oncogene, AP-1 transcription factor subunit",Inhibits,1,1560044
+FOXA1,forkhead box A1,Induces,-1,27349269
+FOXM1,forkhead box M1,Inhibits,1,25071344
+FOXO1,forkhead box O1,Induces,-1,30088951
+FOXO3,forkhead box O3,Inhibits,1,15741276
+FOXO4,forkhead box O4,Induces,-1,20959475
+FOXP1,forkhead box P1,Inhibits,1,28240601
+FOXP3,forkhead box P3,Induces,-1,27238838
+FOXQ1,forkhead box Q1,Inhibits,1,29500491
+FSCN1,fascin actin-bundling protein 1,Inhibits,1,26058854
+FXN,frataxin,Inhibits,1,24860428
+FXR1,FMR1 autosomal homolog 1,Inhibits,1,27606879
+G6PD,glucose-6-phosphate dehydrogenase,Inhibits,1,10980404
+GADD45G,growth arrest and DNA damage inducible gamma,Induces,-1,23897841
+GAPDH,glyceraldehyde-3-phosphate dehydrogenase,Inhibits,1,21749859
+GATA4,GATA binding protein 4,Induces,-1,26404840
+GDF15,growth differentiation factor 15,Induces,-1,26909594
+GEMIN2,gem nuclear organelle associated protein 2,Induces,-1,16461895
+GGCT,gamma-glutamylcyclotransferase,Inhibits,1,27658708
+GJA1,gap junction protein alpha 1,Induces,-1,30518918
+GKN1,gastrokine 1,Induces,-1,25344918
+GLI1,GLI family zinc finger 1,Inhibits,1,29930746
+GMNN,geminin DNA replication inhibitor,Inhibits,1,23142824
+GMPS,guanine monophosphate synthase,Inhibits,1,27939741
+GNG11,G protein subunit gamma 11,Induces,-1,17092487
+GNMT,glycine N-methyltransferase,Induces,-1,22160218
+GPC3,glypican 3,Inhibits,1,21847365
+GRIK2,glutamate ionotropic receptor kainate type subunit 2,Induces,-1,30587499
+GRK4,G protein-coupled receptor kinase 4,Induces,-1,28912086
+GRK6,G protein-coupled receptor kinase 6,Induces,-1,26583757
+GRN,granulin precursor,Inhibits,1,26600492
+GRPR,gastrin releasing peptide receptor,Inhibits,1,26780458
+GRSF1,G-rich RNA sequence binding factor 1,Inhibits,1,30944385
+GSK3A,glycogen synthase kinase 3 alpha,Inhibits,1,24396695
+GSK3B,glycogen synthase kinase 3 beta,Inhibits,1,18782348
+GTSE1,G2 and S-phase expressed 1,Inhibits,1,30961661
+HAS1,hyaluronan synthase 1,Inhibits,1,31219803
+HAUS4,HAUS augmin like complex subunit 4,Inhibits,1,32264951
+HBP1,HMG-box transcription factor 1,Induces,-1,16966377
+HDAC1,histone deacetylase 1,Induces,-1,21420382
+HDAC2,histone deacetylase 2,Inhibits,1,17409421
+HDAC3,histone deacetylase 3,Inhibits,1,18558095
+HDAC4,histone deacetylase 4,Inhibits,1,26414199
+HDAC7,histone deacetylase 7,Inhibits,1,21120446
+HELLS,"helicase, lymphoid specific",Inhibits,1,19561196
+HEPACAM,hepatic and glial cell adhesion molecule,Induces,-1,18845560
+HIF1A,hypoxia inducible factor 1 subunit alpha,Inhibits,1,26057707
+HIPK2,homeodomain interacting protein kinase 2,Induces,-1,25778922
+HIRA,histone cell cycle regulator,Induces,-1,15621527
+HIVEP1,HIVEP zinc finger 1,Inhibits,1,18852884
+HJURP,Holliday junction recognition protein,Inhibits,1,23292286
+HK3,hexokinase 3,Induces,-1,26583757
+HMGA1,high mobility group AT-hook 1,Induces,-1,16901784
+HMGA2,high mobility group AT-hook 2,Induces,-1,16901784
+HMGB1,high mobility group box 1,Inhibits,1,25051367
+HMGB2,high mobility group box 2,Inhibits,1,27799366
+HMGB3,high mobility group box 3,Inhibits,1,27774979
+HMGCR,3-hydroxy-3-methylglutaryl-CoA reductase,Inhibits,1,29030460
+HNRNPA1,heterogeneous nuclear ribonucleoprotein A1,Inhibits,1,31257225
+HNRNPA3,heterogeneous nuclear ribonucleoprotein A3,Inhibits,1,24823364
+HNRNPAB,heterogeneous nuclear ribonucleoprotein A/B,Inhibits,1,32264951
+HNRNPC,heterogeneous nuclear ribonucleoprotein C,Induces,-1,24379680
+HNRNPD,heterogeneous nuclear ribonucleoprotein D,Inhibits,1,27596953
+HOPX,HOP homeobox,Induces,-1,25345926
+HOXA9,homeobox A9,Inhibits,1,23455154
+HRAS,"HRas proto-oncogene, GTPase",Induces,-1,9054499
+HS2ST1,heparan sulfate 2-O-sulfotransferase 1,Inhibits,1,26250908
+HSF1,heat shock transcription factor 1,Inhibits,1,22510478
+HSP90AA1,heat shock protein 90 alpha family class A member 1,Inhibits,1,27793846
+HSP90AB1,heat shock protein 90 alpha family class B member 1,Inhibits,1,27793846
+HSPA1A,heat shock protein family A (Hsp70) member 1A,Inhibits,1,17332370
+HSPA2,heat shock protein family A (Hsp70) member 2,Inhibits,1,15741319
+HSPA5,heat shock protein family A (Hsp70) member 5,Inhibits,1,24756776
+HSPA9,heat shock protein family A (Hsp70) member 9,Induces,-1,17306926
+HSPB1,heat shock protein family B (small) member 1,Inhibits,1,18089808
+HTRA1,HtrA serine peptidase 1,Induces,-1,23623979
+HYOU1,hypoxia up-regulated 1,Inhibits,1,23757447
+ID1,"inhibitor of DNA binding 1, HLH protein",Inhibits,1,12177246
+IFI16,interferon gamma inducible protein 16,Induces,-1,12894224
+IFNG,interferon gamma,Induces,-1,19071156
+IGFBP1,insulin like growth factor binding protein 1,Induces,-1,22392074
+IGFBP3,insulin like growth factor binding protein 3,Induces,-1,18329388
+IGFBP5,insulin like growth factor binding protein 5,Induces,-1,17804819
+IGFBP7,insulin like growth factor binding protein 7,Induces,-1,18267069;22392074
+IKBKG,inhibitor of nuclear factor kappa B kinase regulatory subunit gamma,Induces,-1,22740410
+IL1A,interleukin 1 alpha,Induces,-1,2218499
+IL1R1,interleukin 1 receptor type 1,Induces,-1,18267069
+IL24,interleukin 24,Inhibits,1,29749438
+IL6,interleukin 6,Induces,-1,18555778
+ILF3,interleukin enhancer binding factor 3,Inhibits,1,23117626
+ILK,integrin linked kinase,Inhibits,1,26176204
+IMMT,inner membrane mitochondrial protein,Inhibits,1,32264951
+INCENP,inner centromere protein,Inhibits,1,28806777
+ING1,inhibitor of growth family member 1,Induces,-1,18691180
+ING2,inhibitor of growth family member 2,Induces,-1,16024799
+ING5,inhibitor of growth family member 5,Induces,-1,28915612
+INPP4B,inositol polyphosphate-4-phosphatase type II B,Inhibits,1,19647222
+IRAK4,interleukin 1 receptor associated kinase 4,Inhibits,1,25231413
+IRF1,interferon regulatory factor 1,Induces,-1,18267069
+IRF3,interferon regulatory factor 3,Induces,-1,16513254
+IRF5,interferon regulatory factor 5,Induces,-1,18505922
+IRF7,interferon regulatory factor 7,Induces,-1,18505922
+ITGB3,integrin subunit beta 3,Induces,-1,28273461
+ITGB4,integrin subunit beta 4,Induces,-1,17964297
+ITPK1,inositol-tetrakisphosphate 1-kinase,Induces,-1,26583757
+ITPKB,inositol-trisphosphate 3-kinase B,Induces,-1,26583757
+ITPR1,"inositol 1,4,5-trisphosphate receptor type 1",Induces,-1,24797322
+ITPR2,"inositol 1,4,5-trisphosphate receptor type 2",Induces,-1,24797322
+ITPR3,"inositol 1,4,5-trisphosphate receptor type 3",Induces,-1,24797322
+ITSN2,intersectin 2,Induces,-1,23472054
+JAK2,Janus kinase 2,Induces,-1,24681574
+JPT1,Jupiter microtubule associated homolog 1,Inhibits,1,31257225
+JUN,"Jun proto-oncogene, AP-1 transcription factor subunit",Inhibits,1,17126817
+JUNB,"JunB proto-oncogene, AP-1 transcription factor subunit",Induces,-1,18628455
+KAT5,lysine acetyltransferase 5,Induces,-1,23685072
+KCNA1,potassium voltage-gated channel subfamily A member 1,Induces,-1,23774215
+KCNJ12,potassium inwardly rectifying channel subfamily J member 12,Inhibits,1,20841375
+KDM1A,lysine demethylase 1A,Inhibits,1,29438700
+KDM2B,lysine demethylase 2B,Inhibits,1,21757686
+KDM4C,lysine demethylase 4C,Inhibits,1,29438700
+KDM5B,lysine demethylase 5B,Inhibits,1,23354547
+KDM6B,lysine demethylase 6B,Induces,-1,25652587
+KDR,kinase insert domain receptor,Inhibits,1,26420897
+KEAP1,kelch like ECH associated protein 1,Induces,-1,31491600
+KIF11,kinesin family member 11,Inhibits,1,28806777
+KIF20A,kinesin family member 20A,Inhibits,1,25961928
+KIF2C,kinesin family member 2C,Inhibits,1,23098759
+KIFC1,kinesin family member C1,Inhibits,1,23318213
+KL,klotho,Inhibits,1,17014852
+KLF4,Kruppel like factor 4,Induces,-1,27531889
+KNDC1,kinase non-catalytic C-lobe domain containing 1,Induces,-1,29568929
+KRT19,keratin 19,Inhibits,1,27863477
+LAMP2,lysosomal associated membrane protein 2,Inhibits,1,21858089
+LATS1,large tumor suppressor kinase 1,Inhibits,1,23324396
+LATS2,large tumor suppressor kinase 2,Induces,-1,30755404
+LAYN,layilin,Induces,-1,21740549
+LBR,lamin B receptor,Inhibits,1,30615890
+LCN2,lipocalin 2,Inhibits,1,24452457
+LGALS3,galectin 3,Inhibits,1,24971481
+LIMA1,LIM domain and actin binding 1,Inhibits,1,26206181
+LIMK1,LIM domain kinase 1,Induces,-1,26583757
+LIN54,lin-54 DREAM MuvB core complex component,Inhibits,1,21860417
+LIN9,lin-9 DREAM MuvB core complex component,Inhibits,1,21860417
+LMNB1,lamin B1,Inhibits,1,22155925
+LNCTAM34A,long non coding transcriptional activator of miR34a,Inhibits,1,29593331
+LOX,lysyl oxidase,Inhibits,1,24113189
+LOXL2,lysyl oxidase like 2,Inhibits,1,24113189
+LPAR1,lysophosphatidic acid receptor 1,Induces,-1,27641212
+LPAR3,lysophosphatidic acid receptor 3,Inhibits,1,27641212
+LY6D,lymphocyte antigen 6 family member D,Induces,-1,27545311
+MAD1L1,mitotic arrest deficient 1 like 1,Induces,-1,19766114
+MAD2L1,mitotic arrest deficient 2 like 1,Inhibits,1,22170163
+MAEL,maelstrom spermatogenic transposon silencer,Inhibits,1,27926513
+MAF,MAF bZIP transcription factor,Inhibits,1,26496036
+MAGEA2,MAGE family member A2,Inhibits,1,22117195
+MAGOHB,"mago homolog B, exon junction complex subunit",Inhibits,1,26206181
+MAP2K1,mitogen-activated protein kinase kinase 1,Induces,-1,14701721
+MAP2K2,mitogen-activated protein kinase kinase 2,Induces,-1,9765203
+MAP2K3,mitogen-activated protein kinase kinase 3,Inhibits,1,23324396
+MAP2K6,mitogen-activated protein kinase kinase 6,Induces,-1,12208764
+MAP2K7,mitogen-activated protein kinase kinase 7,Induces,-1,26583757
+MAP3K14,mitogen-activated protein kinase kinase kinase 14,Induces,-1,22740410
+MAP3K5,mitogen-activated protein kinase kinase kinase 5,Induces,-1,16731828
+MAP3K6,mitogen-activated protein kinase kinase kinase 6,Induces,-1,26583757
+MAP3K7,mitogen-activated protein kinase kinase kinase 7,Induces,-1,26583757
+MAP4K1,mitogen-activated protein kinase kinase kinase kinase 1,Inhibits,1,23324396
+MAPK1,mitogen-activated protein kinase 1,Induces,-1,23599344
+MAPK12,mitogen-activated protein kinase 12,Induces,-1,26583757
+MAPK14,mitogen-activated protein kinase 14,Induces,-1,12581156
+MAPK9,mitogen-activated protein kinase 9,Inhibits,1,20354187
+MAPKAPK5,MAPK activated protein kinase 5,Induces,-1,17254968
+MARCHF5,membrane associated ring-CH-type finger 5,Inhibits,1,20103533
+MARCKS,myristoylated alanine rich protein kinase C substrate,Induces,-1,22619307
+MAST1,microtubule associated serine/threonine kinase 1,Induces,-1,26583757
+MATK,megakaryocyte-associated tyrosine kinase,Induces,-1,26583757
+MAVS,mitochondrial antiviral signaling protein,Induces,-1,28471483
+MCAM,melanoma cell adhesion molecule,Inhibits,1,26941359
+MCL1,"MCL1 apoptosis regulator, BCL2 family member",Inhibits,1,22451485
+MCM3AP,minichromosome maintenance complex component 3 associated protein,Inhibits,1,19686285
+MCM7,minichromosome maintenance complex component 7,Inhibits,1,32264951
+MCRS1,microspherule protein 1,Induces,-1,22563078
+MCU,mitochondrial calcium uniporter,Induces,-1,24797322
+MDC1,mediator of DNA damage checkpoint 1,Inhibits,1,17158742
+MDH1,malate dehydrogenase 1,Inhibits,1,22971926
+MDK,midkine,Inhibits,1,31219803
+MDM2,MDM2 proto-oncogene,Inhibits,1,25803170
+MDP1,magnesium dependent phosphatase 1,Induces,-1,31218958
+ME1,malic enzyme 1,Inhibits,1,25994759
+ME2,malic enzyme 2,Inhibits,1,25994759
+MECP2,methyl-CpG binding protein 2,Inhibits,1,20065105
+MED12,mediator complex subunit 12,Inhibits,1,31072327
+MEF2A,myocyte enhancer factor 2A,Inhibits,1,31182679
+MEIS2,Meis homeobox 2,Inhibits,1,30975979
+MEN1,menin 1,Induces,-1,18267069
+MEOX1,mesenchyme homeobox 1,Induces,-1,22206000
+MET,"MET proto-oncogene, receptor tyrosine kinase",Inhibits,1,25726528
+METTL14,"methyltransferase 14, N6-adenosine-methyltransferase subunit",Induces,-1,28247949
+MIF,macrophage migration inhibitory factor,Inhibits,1,24274936
+MINK1,misshapen like kinase 1,Induces,-1,16337592
+MKRN1,makorin ring finger protein 1,Inhibits,1,19536131
+MME,membrane metalloendopeptidase,Induces,-1,30671946
+MMP7,matrix metallopeptidase 7,Inhibits,1,18207346
+MMP9,matrix metallopeptidase 9,Inhibits,1,17510426
+MNX1,motor neuron and pancreas homeobox 1,Induces,-1,30093397
+MOB3A,MOB kinase activator 3A,Induces,-1,26583757
+MORC3,MORC family CW-type zinc finger 3,Induces,-1,17332504
+MORF4L1,mortality factor 4 like 1,Inhibits,1,31219803
+MOS,"MOS proto-oncogene, serine/threonine kinase",Induces,-1,17136093
+MRTFA,myocardin related transcription factor A,Inhibits,1,23853104
+MRTFB,myocardin related transcription factor B,Inhibits,1,23853104
+MSN,moesin,Inhibits,1,20376899
+MST1,macrophage stimulating 1,Induces,-1,24334454
+MT1G,metallothionein 1G,Induces,-1,20705054
+MTDH,metadherin,Inhibits,1,28923415
+MTHFD2,"methylenetetrahydrofolate dehydrogenase (NADP+ dependent) 2, methenyltetrahydrofolate cyclohydrolase",Inhibits,1,32264951
+MTOR,mechanistic target of rapamycin kinase,Inhibits,1,31219803
+MUC4,"mucin 4, cell surface associated",Inhibits,1,24747969
+MUS81,MUS81 structure-specific endonuclease subunit,Inhibits,1,26415217;27255997
+MVK,mevalonate kinase,Induces,-1,26583757
+MVP,major vault protein,Induces,-1,24997994
+MXD4,MAX dimerization protein 4,Induces,-1,12761891
+MYBBP1A,MYB binding protein 1a,Inhibits,1,25543088
+MYBL2,MYB proto-oncogene like 2,Inhibits,1,17182682
+MYC,"MYC proto-oncogene, bHLH transcription factor",Inhibits,1,16537449
+MYCN,"MYCN proto-oncogene, bHLH transcription factor",Inhibits,1,29022893
+MYD88,MYD88 innate immune signal transduction adaptor,Inhibits,1,25231413
+MYLK,myosin light chain kinase,Inhibits,1,23324396
+NACC1,nucleus accumbens associated 1,Inhibits,1,28599472
+NADK,NAD kinase,Induces,-1,26583757
+NAMPT,nicotinamide phosphoribosyltransferase,Inhibits,1,17307730
+NANOG,Nanog homeobox,Inhibits,1,26795560
+NBN,nibrin,Inhibits,1,24141789
+NBR1,NBR1 autophagy cargo receptor,Inhibits,1,30260700
+NCAPG2,non-SMC condensin II complex subunit G2,Inhibits,1,25474630
+NCAPH2,non-SMC condensin II complex subunit H2,Induces,-1,26017022
+NDRG1,N-myc downstream regulated 1,Induces,-1,24302615
+NDST2,N-deacetylase and N-sulfotransferase 2,Induces,-1,27737960
+NEDD4,NEDD4 E3 ubiquitin protein ligase,Inhibits,1,23549616
+NEK1,NIMA related kinase 1,Inhibits,1,23324396
+NEK2,NIMA related kinase 2,Inhibits,1,32264951
+NEK4,NIMA related kinase 4,Induces,-1,22851694
+NEK6,NIMA related kinase 6,Inhibits,1,21099361
+NEK9,NIMA related kinase 9,Inhibits,1,29112787
+NF1,neurofibromin 1,Inhibits,1,25824590
+NF2,neurofibromin 2,Induces,-1,18267069
+NFE2L2,"nuclear factor, erythroid 2 like 2",Inhibits,1,20068043
+NFKB2,nuclear factor kappa B subunit 2,Inhibits,1,25255445
+NFKBIA,NFKB inhibitor alpha,Induces,-1,21552325
+NHEJ1,non-homologous end joining factor 1,Inhibits,1,28369633
+NINJ1,ninjurin 1,Induces,-1,15464245
+NIPA2,NIPA magnesium transporter 2,Inhibits,1,32264951
+NLK,nemo like kinase,Inhibits,1,23144700
+NLRX1,NLR family member X1,Induces,-1,29482578
+NOLC1,nucleolar and coiled-body phosphoprotein 1,Induces,-1,28493459
+NOTCH1,notch receptor 1,Induces,-1,24931169
+NOTCH3,notch receptor 3,Induces,-1,23610446
+NOX1,NADPH oxidase 1,Induces,-1,29042481
+NOX4,NADPH oxidase 4,Induces,-1,20523116;23216904
+NPM1,nucleophosmin 1,Inhibits,1,23536448
+NQO1,NAD(P)H quinone dehydrogenase 1,Induces,-1,26078718
+NR1H2,nuclear receptor subfamily 1 group H member 2,Inhibits,1,24398515
+NRAS,"NRAS proto-oncogene, GTPase",Induces,-1,16964246
+NRF1,nuclear respiratory factor 1,Inhibits,1,30486409
+NRSN2,neurensin 2,Induces,-1,26055238
+NSUN2,NOP2/Sun RNA methyltransferase 2,Inhibits,1,26687548
+NTN4,netrin 4,Inhibits,1,24265816
+NUAK1,NUAK family kinase 1,Induces,-1,19927127
+NUAK2,NUAK family kinase 2,Inhibits,1,21460252
+NUDT5,nudix hydrolase 5,Inhibits,1,23581889
+NUTF2,nuclear transport factor 2,Inhibits,1,29970603
+OGG1,8-oxoguanine DNA glycosylase,Inhibits,1,24618719
+OGT,O-linked N-acetylglucosamine (GlcNAc) transferase,Induces,-1,27217568
+OPA1,OPA1 mitochondrial dynamin like GTPase,Inhibits,1,17545159
+ORAI1,ORAI calcium release-activated calcium modulator 1,Induces,-1,26257076
+ORC1,origin recognition complex subunit 1,Inhibits,1,28216383
+OTX2,orthodenticle homeobox 2,Induces,-1,21047732
+OXTR,oxytocin receptor,Inhibits,1,31219803
+P2RY14,purinergic receptor P2Y14,Inhibits,1,28980705
+P3H1,prolyl 3-hydroxylase 1,Inhibits,1,26206181
+PAK2,p21 (RAC1) activated kinase 2,Induces,-1,31209047
+PAK4,p21 (RAC1) activated kinase 4,Induces,-1,26583757
+PAPSS2,3'-phosphoadenosine 5'-phosphosulfate synthase 2,Inhibits,1,26250908
+PARK7,Parkinsonism associated deglycase,Inhibits,1,28600848
+PARP1,poly(ADP-ribose) polymerase 1,Inhibits,1,29590171
+PATZ1,POZ/BTB and AT hook containing zinc finger 1,Inhibits,1,22052190
+PAX8,paired box 8,Inhibits,1,21602887
+PBRM1,polybromo 1,Induces,-1,26992241
+PCGF2,polycomb group ring finger 2,Induces,-1,17151361
+PDCD10,programmed cell death 10,Induces,-1,25655101
+PDCD11,programmed cell death 11,Inhibits,1,25732822
+PDCD4,programmed cell death 4,Inhibits,1,30687637
+PDGFB,platelet derived growth factor subunit B,Induces,-1,23934686
+PDIK1L,PDLIM1 interacting kinase 1 like,Induces,-1,26583757
+PDPK1,3-phosphoinositide dependent protein kinase 1,Induces,-1,26583757
+PDZD2,PDZ domain containing 2,Induces,-1,18639375
+PEA15,proliferation and apoptosis adaptor protein 15,Induces,-1,18267069
+PEBP1,phosphatidylethanolamine binding protein 1,Induces,-1,23814485
+PELP1,"proline, glutamate and leucine rich protein 1",Inhibits,1,24967003
+PES1,pescadillo ribosomal biogenesis factor 1,Inhibits,1,25732822
+PEX19,peroxisomal biogenesis factor 19,Induces,-1,17389721
+PGR,progesterone receptor,Induces,-1,23574718
+PHB,prohibitin,Induces,-1,16705168
+PHB2,prohibitin 2,Inhibits,1,29307834
+PHGDH,phosphoglycerate dehydrogenase,Inhibits,1,30250195
+PI4KB,phosphatidylinositol 4-kinase beta,Induces,-1,29420297
+PIK3R5,phosphoinositide-3-kinase regulatory subunit 5,Induces,-1,26583757
+PIM1,"Pim-1 proto-oncogene, serine/threonine kinase",Induces,-1,25040935
+PIN1,"peptidylprolyl cis/trans isomerase, NIMA-interacting 1",Induces,-1,28986099
+PINK1,PTEN induced kinase 1,Inhibits,1,29890141
+PINX1,PIN2 (TERF1) interacting telomerase inhibitor 1,Induces,-1,24839934
+PIR,pirin,Inhibits,1,21514450
+PITX1,paired like homeodomain 1,Induces,-1,31404068
+PLA2G2A,phospholipase A2 group IIA,Induces,-1,19197340
+PLA2R1,phospholipase A2 receptor 1,Induces,-1,19197340
+PLD2,phospholipase D2,Inhibits,1,25064843
+PLK1,polo like kinase 1,Inhibits,1,23525475
+PML,PML nuclear body scaffold,Induces,-1,10910364
+PMVK,phosphomevalonate kinase,Induces,-1,26583757
+PNPT1,polyribonucleotide nucleotidyltransferase 1,Induces,-1,12721301
+PON1,paraoxonase 1,Inhibits,1,22897574
+POT1,protection of telomeres 1,Inhibits,1,15657433
+POU3F1,POU class 3 homeobox 1,Induces,-1,31212703
+POU5F1,POU class 5 homeobox 1,Induces,-1,22746537
+PPARG,peroxisome proliferator activated receptor gamma,Induces,-1,18544633
+PPARGC1A,PPARG coactivator 1 alpha,Inhibits,1,26244551
+PPIB,peptidylprolyl isomerase B,Inhibits,1,24272483
+PPM1B,"protein phosphatase, Mg2+/Mn2+ dependent 1B",Inhibits,1,24674756
+PPM1D,"protein phosphatase, Mg2+/Mn2+ dependent 1D",Inhibits,1,19544416
+PPP1R13B,protein phosphatase 1 regulatory subunit 13B,Inhibits,1,22068052
+PPP2R1A,protein phosphatase 2 scaffold subunit Aalpha,Induces,-1,30021885
+PPP2R5A,protein phosphatase 2 regulatory subunit B'alpha,Induces,-1,21822300
+PRKAA2,protein kinase AMP-activated catalytic subunit alpha 2,Inhibits,1,26890602
+PRKCD,protein kinase C delta,Induces,-1,19279193
+PRKCH,protein kinase C eta,Induces,-1,25412309
+PRKD1,protein kinase D1,Induces,-1,24828530
+PRKD2,protein kinase D2,Inhibits,1,24463355
+PRKDC,"protein kinase, DNA-activated, catalytic subunit",Inhibits,1,22009179
+PRKN,parkin RBR E3 ubiquitin protein ligase,Inhibits,1,25714760
+PRMT1,protein arginine methyltransferase 1,Inhibits,1,30741995
+PRMT6,protein arginine methyltransferase 6,Inhibits,1,22987071
+PRODH,proline dehydrogenase 1,Induces,-1,27545311
+PROX1,prospero homeobox 1,Induces,-1,23291986
+PRPF19,pre-mRNA processing factor 19,Inhibits,1,16388800
+PSMA2,proteasome 20S subunit alpha 2,Inhibits,1,28806777
+PSMA5,proteasome 20S subunit alpha 5,Inhibits,1,28806777
+PSMB1,proteasome 20S subunit beta 1,Inhibits,1,28806777
+PSMB5,proteasome 20S subunit beta 5,Inhibits,1,24393841
+PSMD14,"proteasome 26S subunit, non-ATPase 14",Inhibits,1,19732767
+PTEN,phosphatase and tensin homolog,Inhibits,1,30337688
+PTGS2,prostaglandin-endoperoxide synthase 2,Induces,-1,28803844
+PTK2,protein tyrosine kinase 2,Inhibits,1,30761269
+PTPN6,protein tyrosine phosphatase non-receptor type 6,Inhibits,1,26215037
+PTTG1,"PTTG1 regulator of sister chromatid separation, securin",Induces,-1,20452981
+PURB,purine rich element binding protein B,Induces,-1,24379680
+PYGL,glycogen phosphorylase L,Inhibits,1,23177934
+RACGAP1,Rac GTPase activating protein 1,Inhibits,1,27216196
+RACK1,receptor for activated C kinase 1,Inhibits,1,29048616
+RAD21,RAD21 cohesin complex component,Inhibits,1,26529363
+RAD23B,"RAD23 homolog B, nucleotide excision repair protein",Inhibits,1,24823364
+RAD51C,RAD51 paralog C,Inhibits,1,26820992
+RAF1,"Raf-1 proto-oncogene, serine/threonine kinase",Induces,-1,9765202
+RAN,"RAN, member RAS oncogene family",Inhibits,1,23160023
+RANBP9,RAN binding protein 9,Inhibits,1,26943034
+RAP1GAP,RAP1 GTPase activating protein,Induces,-1,18267069
+RAPGEF4,Rap guanine nucleotide exchange factor 4,Inhibits,1,24169561
+RARB,retinoic acid receptor beta,Induces,-1,7737367
+RASSF1,Ras association domain family member 1,Induces,-1,19223555
+RASSF4,Ras association domain family member 4,Inhibits,1,24334454
+RASSF5,Ras association domain family member 5,Induces,-1,25778922
+RB1,RB transcriptional corepressor 1,Induces,-1,24231354
+RBBP4,"RB binding protein 4, chromatin remodeling factor",Inhibits,1,26491019
+RBL1,RB transcriptional corepressor like 1,Induces,-1,18418057
+RBL2,RB transcriptional corepressor like 2,Induces,-1,19648966
+RBM38,RNA binding motif protein 38,Induces,-1,30176896
+RBM39,RNA binding motif protein 39,Inhibits,1,24876127
+RBP1,retinol binding protein 1,Induces,-1,16479010
+RBP2,retinol binding protein 2,Inhibits,1,19850045
+RBPJ,recombination signal binding protein for immunoglobulin kappa J region,Induces,-1,24931169
+RBX1,ring-box 1,Inhibits,1,19509229
+RCC1,regulator of chromosome condensation 1,Inhibits,1,26864624
+RECK,reversion inducing cysteine rich protein with kazal motifs,Inhibits,1,20407016
+RECQL4,RecQ like helicase 4,Inhibits,1,29229926
+RELA,"RELA proto-oncogene, NF-kB subunit",Induces,-1,21552325
+RELB,"RELB proto-oncogene, NF-kB subunit",Induces,-1,21552325
+RHOA,ras homolog family member A,Inhibits,1,19147561
+RNASEH2A,ribonuclease H2 subunit A,Inhibits,1,30532030
+RNASEH2B,ribonuclease H2 subunit B,Inhibits,1,30532030
+RNASEL,ribonuclease L,Induces,-1,17130839
+ROMO1,reactive oxygen species modulator 1,Induces,-1,18836179
+RPL11,ribosomal protein L11,Induces,-1,20221446
+RPS14,ribosomal protein S14,Induces,-1,29941930
+RPS6KB1,ribosomal protein S6 kinase B1,Induces,-1,22928666;21544240
+RPS9,ribosomal protein S9,Inhibits,1,20221446
+RPTOR,regulatory associated protein of MTOR complex 1,Induces,-1,28888905
+RRAD,"RRAD, Ras related glycolysis inhibitor and calcium channel regulator",Inhibits,1,20460530
+RRAS2,RAS related 2,Inhibits,1,29440281
+RRM1,ribonucleotide reductase catalytic subunit M1,Inhibits,1,28806777
+RRM2,ribonucleotide reductase regulatory subunit M2,Inhibits,1,23249808
+RRM2B,ribonucleotide reductase regulatory TP53 inducible subunit M2B,Inhibits,1,23139867
+RRP8,ribosomal RNA processing 8,Induces,-1,26505814
+RTN4,reticulon 4,Induces,-1,30480803
+RUNX1,RUNX family transcription factor 1,Induces,-1,19448675
+RUVBL2,RuvB like AAA ATPase 2,Inhibits,1,22341977
+S100A6,S100 calcium binding protein A6,Inhibits,1,23095053
+SALL1,spalt like transcription factor 1,Induces,-1,29625565
+SAMHD1,SAM and HD domain containing deoxynucleoside triphosphate triphosphohydrolase 1,Inhibits,1,24445253
+SAT2,spermidine/spermine N1-acetyltransferase family member 2,Inhibits,1,26611489
+SDC1,syndecan 1,Inhibits,1,25462564
+SELENBP1,selenium binding protein 1,Induces,-1,20332323
+SELENOH,selenoprotein H,Inhibits,1,25336634
+SENP1,SUMO specific peptidase 1,Inhibits,1,18616636
+SENP7,SUMO specific peptidase 7,Inhibits,1,18616636
+SERPINB2,serpin family B member 2,Induces,-1,28794016
+SERPINE1,serpin family E member 1,Induces,-1,16862142
+SETD1A,"SET domain containing 1A, histone lysine methyltransferase",Inhibits,1,31253781
+SFN,stratifin,Induces,-1,19642975
+SFRP1,secreted frizzled related protein 1,Induces,-1,22927647
+SGK1,serum/glucocorticoid regulated kinase 1,Inhibits,1,26230157
+SIAH1,siah E3 ubiquitin protein ligase 1,Induces,-1,21057505
+SIK1,salt inducible kinase 1,Induces,-1,26583757
+SIN3B,SIN3 transcription regulator family member B,Induces,-1,19654306
+SIRT1,sirtuin 1,Inhibits,1,18320031
+SIRT2,sirtuin 2,Inhibits,1,25924011
+SIRT3,sirtuin 3,Inhibits,1,23494737
+SIRT6,sirtuin 6,Inhibits,1,25819580
+SIRT7,sirtuin 7,Inhibits,1,24885964
+SIX1,SIX homeobox 1,Inhibits,1,26500063
+SKP2,S-phase kinase associated protein 2,Inhibits,1,20237562
+SLC13A3,solute carrier family 13 member 3,Induces,-1,25384549
+SLC16A7,solute carrier family 16 member 7,Inhibits,1,22964484
+SLC25A5,solute carrier family 25 member 5,Inhibits,1,25220407
+SLC31A2,solute carrier family 31 member 2,Induces,-1,27737960
+SLC52A1,solute carrier family 52 member 1,Inhibits,1,27545311
+SLC5A2,solute carrier family 5 member 2,Induces,-1,24996978
+SMAD1,SMAD family member 1,Induces,-1,21050181
+SMAD2,SMAD family member 2,Inhibits,1,30971692
+SMAD3,SMAD family member 3,Induces,-1,27892764
+SMAD5,SMAD family member 5,Induces,-1,21050181
+SMAD6,SMAD family member 6,Inhibits,1,19269967
+SMARCA2,"SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a, member 2",Inhibits,1,23872584
+SMARCA4,"SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a, member 4",Inhibits,1,20697355
+SMARCB1,"SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily b, member 1",Induces,-1,14604992
+SMARCD1,"SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily d, member 1",Inhibits,1,28868154
+SMC1A,structural maintenance of chromosomes 1A,Inhibits,1,27731420
+SMC2,structural maintenance of chromosomes 2,Inhibits,1,25474630
+SMG1,SMG1 nonsense mediated mRNA decay associated PI3K related kinase,Inhibits,1,23324396
+SMURF2,SMAD specific E3 ubiquitin protein ligase 2,Induces,-1,15574587
+SNAI1,snail family transcriptional repressor 1,Inhibits,1,20397042
+SOCS1,suppressor of cytokine signaling 1,Induces,-1,20005840
+SOD1,superoxide dismutase 1,Inhibits,1,12871978
+SOD2,superoxide dismutase 2,Induces,-1,12592389
+SORBS2,sorbin and SH3 domain containing 2,Induces,-1,24165198
+SOX1,SRY-box transcription factor 1,Induces,-1,22767186
+SOX2,SRY-box transcription factor 2,Induces,-1,23451179
+SOX4,SRY-box transcription factor 4,Inhibits,1,27446439
+SOX5,SRY-box transcription factor 5,Induces,-1,19219070
+SP1,Sp1 transcription factor,Induces,-1,17225865
+SPAG9,sperm associated antigen 9,Inhibits,1,27449044
+SPARC,secreted protein acidic and cysteine rich,Induces,-1,20164124
+SPHK1,sphingosine kinase 1,Inhibits,1,30885289
+SPI1,Spi-1 proto-oncogene,Induces,-1,28912174
+SPIN1,spindlin 1,Induces,-1,18201843
+SPOP,speckle type BTB/POZ protein,Induces,-1,26527005
+SRC,"SRC proto-oncogene, non-receptor tyrosine kinase",Inhibits,1,16204065
+SREBF1,sterol regulatory element binding transcription factor 1,Induces,-1,24396695;20615871
+SRF,serum response factor,Inhibits,1,20096952
+SRSF1,serine and arginine rich splicing factor 1,Induces,-1,23478443
+SRSF2,serine and arginine rich splicing factor 2,Inhibits,1,30026406
+SRSF3,serine and arginine rich splicing factor 3,Inhibits,1,22777358
+SSX2,SSX family member 2,Induces,-1,25363656
+STAG2,stromal antigen 2,Induces,-1,28819029
+STAT1,signal transducer and activator of transcription 1,Induces,-1,22217266
+STAT3,signal transducer and activator of transcription 3,Induces,-1,22374671
+STAT5A,signal transducer and activator of transcription 5A,Induces,-1,17913706
+STAT5B,signal transducer and activator of transcription 5B,Induces,-1,20536843
+STAT6,signal transducer and activator of transcription 6,Induces,-1,23935100
+STK32C,serine/threonine kinase 32C,Induces,-1,26583757
+STK4,serine/threonine kinase 4,Induces,-1,26611489
+STK40,serine/threonine kinase 40,Induces,-1,26583757
+STN1,STN1 subunit of CST complex,Inhibits,1,22964711
+STUB1,STIP1 homology and U-box containing protein 1,Inhibits,1,28232384
+SUMO2,small ubiquitin like modifier 2,Induces,-1,17012228
+SUMO3,small ubiquitin like modifier 3,Induces,-1,17012228
+SUPT5H,"SPT5 homolog, DSIF elongation factor subunit",Inhibits,1,19210550
+SUV39H1,SUV39H1 histone lysine methyltransferase,Inhibits,1,26160351
+SUZ12,SUZ12 polycomb repressive complex 2 subunit,Inhibits,1,23455154
+SYK,spleen associated tyrosine kinase,Induces,-1,19293188
+SYT1,synaptotagmin 1,Inhibits,1,30647108
+SYT7,synaptotagmin 7,Inhibits,1,30647108
+TACC3,transforming acidic coiled-coil containing protein 3,Inhibits,1,20729911
+TAGLN,transgelin,Induces,-1,20705054
+TBK1,TANK binding kinase 1,Inhibits,1,24487029
+TBPL1,TATA-box binding protein like 1,Induces,-1,28082682
+TBX2,T-box transcription factor 2,Inhibits,1,15781639
+TBX3,T-box transcription factor 3,Inhibits,1,24876127
+TEAD1,TEA domain transcription factor 1,Inhibits,1,28759040
+TEAD4,TEA domain transcription factor 4,Inhibits,1,28759040
+TERF2,telomeric repeat binding factor 2,Inhibits,1,16539655
+TERT,telomerase reverse transcriptase,Inhibits,1,9454332
+TFDP1,transcription factor Dp-1,Inhibits,1,22012588
+TFG,trafficking from ER to golgi regulator,Inhibits,1,21809350
+TGFB1I1,transforming growth factor beta 1 induced transcript 1,Induces,-1,9032249
+TGFB2,transforming growth factor beta 2,Inhibits,1,30971692
+TGFBI,transforming growth factor beta induced,Induces,-1,22695319
+TGFBR1,transforming growth factor beta receptor 1,Inhibits,1,30971692
+TIGAR,TP53 induced glycolysis regulatory phosphatase,Induces,-1,19710698
+TIMELESS,timeless circadian regulator,Inhibits,1,30100061
+TLR10,toll like receptor 10,Induces,-1,31183403
+TLR2,toll like receptor 2,Induces,-1,31183403
+TLR3,toll like receptor 3,Induces,-1,24165198
+TLR4,toll like receptor 4,Inhibits,1,30790400
+TLR8,toll like receptor 8,Inhibits,1,25231413
+TMEM9B,TMEM9 domain family member B,Induces,-1,21740549
+TNFSF13,TNF superfamily member 13,Inhibits,1,19466596
+TNFSF15,TNF superfamily member 15,Induces,-1,20675618
+TOM1,target of myb1 membrane trafficking protein,Induces,-1,15265694
+TOP1,DNA topoisomerase I,Induces,-1,19435923
+TOP3A,DNA topoisomerase III alpha,Induces,-1,24526736
+TOPBP1,DNA topoisomerase II binding protein 1,Inhibits,1,21149450
+TP53,tumor protein p53,Induces,-1,9275177
+TP53BP1,tumor protein p53 binding protein 1,Induces,-1,27371829
+TP53BP2,tumor protein p53 binding protein 2,Induces,-1,23248303
+TP53I3,tumor protein p53 inducible protein 3,Inhibits,1,28259183
+TP53INP1,tumor protein p53 inducible nuclear protein 1,Induces,-1,21093163
+TP63,tumor protein p63,Induces,-1,19898465
+TPP1,tripeptidyl peptidase 1,Inhibits,1,27559927
+TPR,"translocated promoter region, nuclear basket protein",Inhibits,1,21811608
+TPX2,TPX2 microtubule nucleation factor,Inhibits,1,28638452
+TRA2B,transformer 2 beta homolog,Inhibits,1,27043659
+TRDMT1,tRNA aspartic acid methyltransferase 1,Inhibits,1,28843151
+TRIM28,tripartite motif containing 28,Induces,-1,25160591
+TRPM7,transient receptor potential cation channel subfamily M member 7,Inhibits,1,22166235
+TRPM8,transient receptor potential cation channel subfamily M member 8,Inhibits,1,22555807
+TRRAP,transformation/transcription domain associated protein,Inhibits,1,28806777
+TSC22D1,TSC22 domain family member 1,Inhibits,1,21448135
+TTK,TTK protein kinase,Inhibits,1,27618777
+TWIST1,twist family bHLH transcription factor 1,Inhibits,1,22654667;24974259
+TWIST2,twist family bHLH transcription factor 2,Inhibits,1,24974259
+TXN,thioredoxin,Inhibits,1,20074557
+TXNIP,thioredoxin interacting protein,Induces,-1,20656682
+TYK2,tyrosine kinase 2,Induces,-1,26583757
+TYMS,thymidylate synthetase,Inhibits,1,23249808
+UBE2C,ubiquitin conjugating enzyme E2 C,Inhibits,1,29904125
+UBE2I,ubiquitin conjugating enzyme E2 I,Inhibits,1,29773808
+UBE2N,ubiquitin conjugating enzyme E2 N,Inhibits,1,30224375
+UBE2V1,ubiquitin conjugating enzyme E2 V1,Inhibits,1,30224375
+UBE2V2,ubiquitin conjugating enzyme E2 V2,Inhibits,1,30224375
+UBE3A,ubiquitin protein ligase E3A,Inhibits,1,22689861
+UBTD1,ubiquitin domain containing 1,Induces,-1,25382750
+UHRF1,ubiquitin like with PHD and ring finger domains 1,Inhibits,1,28394343
+ULK3,unc-51 like kinase 3,Induces,-1,19279323
+USP1,ubiquitin specific peptidase 1,Inhibits,1,27160904
+USP28,ubiquitin specific peptidase 28,Induces,-1,27371829
+UTP6,UTP6 small subunit processome component,Inhibits,1,25732822
+VCAN,versican,Induces,-1,30622695
+VDR,vitamin D receptor,Inhibits,1,27041576
+VEGFA,vascular endothelial growth factor A,Inhibits,1,9160882
+VENTX,VENT homeobox,Induces,-1,21325273
+WEE1,WEE1 G2 checkpoint kinase,Inhibits,1,28806777
+WIF1,WNT inhibitory factor 1,Induces,-1,24853424
+WIPI1,"WD repeat domain, phosphoinositide interacting 1",Inhibits,1,30352807
+WNT16,Wnt family member 16,Induces,-1,19951988
+WNT2,Wnt family member 2,Inhibits,1,17643369
+WNT5A,Wnt family member 5A,Induces,-1,21816908
+WNT7B,Wnt family member 7B,Inhibits,1,30971692
+WRN,WRN RecQ like helicase,Inhibits,1,12842909
+WSB1,WD repeat and SOCS box containing 1,Inhibits,1,27958289
+WT1,WT1 transcription factor,Inhibits,1,20972333
+WWP1,WW domain containing E3 ubiquitin protein ligase 1,Inhibits,1,21795702
+XAF1,XIAP associated factor 1,Induces,-1,26802028
+XIAP,X-linked inhibitor of apoptosis,Inhibits,1,22760199
+XPC,"XPC complex subunit, DNA damage recognition and repair factor",Inhibits,1,20403967
+XPO1,exportin 1,Induces,-1,31305018
+YAP1,Yes1 associated transcriptional regulator,Inhibits,1,23576552
+YBX1,Y-box binding protein 1,Inhibits,1,29712925
+YEATS4,YEATS domain containing 4,Inhibits,1,24170126
+YPEL3,yippee like 3,Induces,-1,21671470
+YWHAB,tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein beta,Inhibits,1,28116547
+YWHAZ,tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein zeta,Inhibits,1,25412315
+YY1,YY1 transcription factor,Inhibits,1,18558095
+ZCCHC10,zinc finger CCHC-type containing 10,Induces,-1,31404068
+ZDHHC3,zinc finger DHHC-type palmitoyltransferase 3,Inhibits,1,29055014
+ZEB1,zinc finger E-box binding homeobox 1,Inhibits,1,27965283
+ZFP36,ZFP36 ring finger protein,Induces,-1,20157568
+ZFX,zinc finger protein X-linked,Inhibits,1,24228108
+ZMAT3,zinc finger matrin-type 3,Inhibits,1,23085987
+ZMPSTE24,zinc metallopeptidase STE24,Inhibits,1,24101728
+ZMYND11,zinc finger MYND-type containing 11,Inhibits,1,17721438
+ZNF148,zinc finger protein 148,Inhibits,1,19583777
+ZNF207,zinc finger protein 207,Inhibits,1,25918225
+ZNF217,zinc finger protein 217,Inhibits,1,11245413

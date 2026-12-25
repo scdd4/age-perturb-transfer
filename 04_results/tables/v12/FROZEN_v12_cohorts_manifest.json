@@ -1,0 +1,565 @@
+{
+  "schema": "ProB_v12_frozen_cohorts_v1",
+  "frozen_at_utc": "2026-12-23T02:08:25Z",
+  "directive": "00_admin/v11/V12_20COHORT_SCALEUP_DIRECTIVE.md",
+  "K_total": 11,
+  "total_healthy_donors": 3365,
+  "total_cd4_cells_known": 1588903,
+  "platform_composition": {
+    "bulk RNA-seq": 1,
+    "microarray": 4,
+    "scRNA-seq": 6
+  },
+  "ancestry_composition": {
+    "European": 4,
+    "Asian": 2,
+    "Mixed": 4
+  },
+  "cohorts": [
+    {
+      "cohort_id": "AIDA",
+      "independent": true,
+      "source": "CZ CELLxGENE Census 2025-11-08 collection ced320a1-29f3-47c1-a735-513c7084d508",
+      "accession": "ced320a1-29f3-47c1-a735-513c7084d508",
+      "doi": "",
+      "platform": "scRNA-seq",
+      "platform_group": "scRNA-seq",
+      "ancestry": "Asian",
+      "cell_type": "",
+      "value_type": "raw counts (CD4+ alpha-beta T subsets summed)",
+      "n_donors": 592,
+      "age_min": 19.0,
+      "age_max": 77.0,
+      "age_mean": 41.8936,
+      "age_sd": 12.2617,
+      "age_span": 58.0,
+      "n_cells_total": 361766,
+      "gene_coverage": 5116,
+      "gene_coverage_frac": 1.0,
+      "dedupe_note": "Asian Immune Diversity Atlas; collection ced320a1-29f3-47c1-a735-513c7084d508; independent; not overlapping existing 4",
+      "files": {
+        "npz": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/census/AIDA/pseudobulk_counts.npz",
+        "npz_md5": "98fe114af4dcfc42610dc27af02aa6b7",
+        "npz_sha256": "ea117bbf506d058204c3412ab5e34fe28d4b03ec409428fc4bea1abaa420131e",
+        "meta_csv": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/census/AIDA/donor_meta.csv",
+        "meta_md5": "31fa891ed8cf262e452e8e52a043e810"
+      }
+    },
+    {
+      "cohort_id": "Lupus_HC",
+      "independent": true,
+      "source": "CZ CELLxGENE Census 2025-11-08 collection 436154da-bcf1-4130-9c8b-120ff9a888f2",
+      "accession": "436154da-bcf1-4130-9c8b-120ff9a888f2",
+      "doi": "",
+      "platform": "scRNA-seq",
+      "platform_group": "scRNA-seq",
+      "ancestry": "European",
+      "cell_type": "",
+      "value_type": "raw counts (CD4+ alpha-beta T subsets summed)",
+      "n_donors": 99,
+      "age_min": 21.0,
+      "age_max": 75.0,
+      "age_mean": 37.1717,
+      "age_sd": 14.5518,
+      "age_span": 54.0,
+      "n_cells_total": 185152,
+      "gene_coverage": 5078,
+      "gene_coverage_frac": 0.9926,
+      "dedupe_note": "Lupus SLE study healthy controls; collection 436154da-bcf1-4130-9c8b-120ff9a888f2; independent; not overlapping existing 4",
+      "files": {
+        "npz": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/census/Lupus_HC/pseudobulk_counts.npz",
+        "npz_md5": "6aa35e493d2156ec0c88a192c7694ab8",
+        "npz_sha256": "15c1eda167f67858be7405a03f0086e8cdda25e5e50b864e778aa1eca4d4a431",
+        "meta_csv": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/census/Lupus_HC/donor_meta.csv",
+        "meta_md5": "70f3360cba94157f6839a3e55061a313"
+      }
+    },
+    {
+      "cohort_id": "GSE56033",
+      "independent": true,
+      "source": "GEO GSE56033 ImmVar CD4 naive",
+      "accession": "GSE56033",
+      "doi": "10.1016/j.cell.2014.03.043",
+      "platform": "microarray (Affymetrix HuGene 1.0 ST, GPL6244)",
+      "platform_group": "microarray",
+      "ancestry": "Mixed (ImmVar Boston: EU/AA/EA)",
+      "cell_type": "sorted naive CD4+ T cells (CD3+CD4+CD62L+CD25-)",
+      "value_type": "log2(intensity+1)",
+      "n_donors": 487,
+      "age_min": 9.0,
+      "age_max": 56.0,
+      "age_mean": 29.9692,
+      "age_sd": 9.9648,
+      "age_span": 47.0,
+      "n_cells_total": null,
+      "gene_coverage": 5004,
+      "gene_coverage_frac": 0.9781,
+      "dedupe_note": "ImmVar CD4 naive; independent; 499 samples collapsed to 487 donors (12 BR1 technical replicates averaged)",
+      "files": {
+        "npz": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/geo/GSE56033/pseudobulk_counts.npz",
+        "npz_md5": "239eb567860c0a7aa2423311a07af16c",
+        "npz_sha256": "053d3ab7f39ffe84273483f090adc1e40b5b90667c786505de9e5fa9d64e19fc",
+        "meta_csv": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/geo/GSE56033/donor_meta.csv",
+        "meta_md5": "6b6a42a868a452f466635ecf5868904a"
+      }
+    },
+    {
+      "cohort_id": "GSE56580",
+      "independent": true,
+      "source": "GEO GSE56580 MESA transcriptome",
+      "accession": "GSE56580",
+      "doi": "10.1161/CIRCULATIONAHA.117.031215",
+      "platform": "microarray (Illumina HumanHT-12 v4, GPL10558)",
+      "platform_group": "microarray",
+      "ancestry": "Mixed (MESA)",
+      "cell_type": "CD4+ T cells (magnetic bead isolated)",
+      "value_type": "log2 intensity (provided)",
+      "n_donors": 214,
+      "age_min": 45.0,
+      "age_max": 79.0,
+      "age_mean": 58.7664,
+      "age_sd": 8.6714,
+      "age_span": 34.0,
+      "n_cells_total": null,
+      "gene_coverage": 5115,
+      "gene_coverage_frac": 0.9998,
+      "dedupe_note": "MESA CD4; independent; one sample per donor",
+      "files": {
+        "npz": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/geo/GSE56580/pseudobulk_counts.npz",
+        "npz_md5": "d734ca402b705cc5b971000f1734586b",
+        "npz_sha256": "d4f637c421ab854fb3c57101f9b853781744be1e5ef572df346e6b268a084470",
+        "meta_csv": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/geo/GSE56580/donor_meta.csv",
+        "meta_md5": "251bb25f4a2dfa9240a2cb6eb893a0ef"
+      }
+    },
+    {
+      "cohort_id": "GSE131407",
+      "independent": true,
+      "source": "GEO GSE131407 BLSA CD4",
+      "accession": "GSE131407",
+      "doi": "10.1080/15548627.2021.1907514",
+      "platform": "microarray (Illumina HumanHT-12 v4, GPL10558)",
+      "platform_group": "microarray",
+      "ancestry": "European American (BLSA)",
+      "cell_type": "CD4+ T cells",
+      "value_type": "log2 intensity (provided)",
+      "n_donors": 33,
+      "age_min": 25.0,
+      "age_max": 82.0,
+      "age_mean": 63.303,
+      "age_sd": 19.3156,
+      "age_span": 57.0,
+      "n_cells_total": null,
+      "gene_coverage": 5116,
+      "gene_coverage_frac": 1.0,
+      "dedupe_note": "BLSA CD4; independent; one sample per donor",
+      "files": {
+        "npz": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/geo/GSE131407/pseudobulk_counts.npz",
+        "npz_md5": "5c078d73c1b90352c57b9e5ee987170c",
+        "npz_sha256": "381dff31bdbc07ee0c3ae5d9f87e6918029d897b65ed411e9a5cad32ef5c93a4",
+        "meta_csv": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/geo/GSE131407/donor_meta.csv",
+        "meta_md5": "12c38265b2c6b108f2300a82f04f6e17"
+      }
+    },
+    {
+      "cohort_id": "ImmuNexUT",
+      "independent": true,
+      "source": "NBDC/DDBJ ImmuNexUT E-GEAD-397",
+      "accession": "E-GEAD-397",
+      "doi": "10.1038/s41590-021-00976-4",
+      "platform": "bulk RNA-seq (9 sorted CD4+ T-cell subsets summed)",
+      "platform_group": "bulk RNA-seq",
+      "ancestry": "Japanese (Asian)",
+      "cell_type": "CD4+ T cells (Naive, Mem, Treg, Th1, Th2, Th17, Tfh)",
+      "value_type": "raw counts (sum of 9 CD4+ subsets)",
+      "n_donors": 79,
+      "age_min": 21.0,
+      "age_max": 85.0,
+      "age_mean": 48.2278,
+      "age_sd": 15.443,
+      "age_span": 64.0,
+      "n_cells_total": null,
+      "gene_coverage": 5115,
+      "gene_coverage_frac": 0.9998,
+      "dedupe_note": "NBDC E-GEAD-397 healthy controls; independent; 9 sorted CD4 subsets summed per donor",
+      "files": {
+        "npz": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/immunexut/pseudobulk_counts.npz",
+        "npz_md5": "5b9f994d86bc58883ad975fc878d2fa8",
+        "npz_sha256": "f5440a044ef5b9b8ac665adf6be144711b926ac14cc2a4e207f799f8864c55c5",
+        "meta_csv": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/immunexut/donor_meta.csv",
+        "meta_md5": "af84b706f5717acb7c3326700e60c2a0"
+      }
+    },
+    {
+      "cohort_id": "GSE214546",
+      "independent": true,
+      "source": "GEO GSE214546 naive T cell aging scRNA-seq",
+      "accession": "GSE214546",
+      "doi": "10.1038/s41590-025-02241-4",
+      "platform": "scRNA-seq (10x 5' / TEA-seq; processed labeled h5)",
+      "platform_group": "scRNA-seq",
+      "ancestry": "Mixed (Caucasian/African American/Other)",
+      "cell_type": "CD4 Naive + CD4 Memory T cells",
+      "value_type": "raw counts (CD4 Naive+Memory cells summed)",
+      "n_donors": 48,
+      "age_min": 11.0,
+      "age_max": 63.0,
+      "age_mean": 33.8542,
+      "age_sd": 20.1389,
+      "age_span": 52.0,
+      "n_cells_total": 417415,
+      "gene_coverage": 5116,
+      "gene_coverage_frac": 1.0,
+      "dedupe_note": "GEO GSE214546; independent; CD4 Naive+Memory cells; >=50 CD4 cells/donor",
+      "files": {
+        "npz": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/gse214546/pseudobulk_counts.npz",
+        "npz_md5": "d8dec58f136ef02e9d440c6529380d09",
+        "npz_sha256": "d6b058655c54f55caad4c35cc5c05f04c4e5bfcf01ac982a9884c551fac01b8f",
+        "meta_csv": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/gse214546/donor_meta.csv",
+        "meta_md5": "ed3616ad7fca1a0b8a6de99d52596a14"
+      }
+    },
+    {
+      "cohort_id": "Zhu_OneK1K",
+      "independent": true,
+      "source": "OneK1K/Yazar 2022 (published Zhu signature)",
+      "accession": "GSE314342/OneK1K",
+      "doi": "10.1126/science.abf3041",
+      "platform": "scRNA-seq",
+      "platform_group": "scRNA-seq",
+      "ancestry": "European (Australian)",
+      "cell_type": "CD4+ T cells",
+      "value_type": "published zscore signature",
+      "n_donors": 981,
+      "age_min": 19.0,
+      "age_max": 97.0,
+      "age_mean": null,
+      "age_sd": 16.5096,
+      "age_span": 78.0,
+      "n_cells_total": 624570,
+      "gene_coverage": 5116,
+      "gene_coverage_frac": 1.0,
+      "dedupe_note": "legacy v11 cohort; Census OneK1K collection dde06e0f is duplicate and not counted as new",
+      "files": {
+        "npz": null,
+        "npz_md5": null,
+        "npz_sha256": null,
+        "meta_csv": null,
+        "meta_md5": null
+      }
+    },
+    {
+      "cohort_id": "GSE78840",
+      "independent": true,
+      "source": "GSE78840/Kasela 2017 (published signature)",
+      "accession": "GSE78840",
+      "doi": "10.1371/journal.pgen.1006643",
+      "platform": "microarray (Illumina HumanHT-12 v4)",
+      "platform_group": "microarray",
+      "ancestry": "European (Estonian)",
+      "cell_type": "CD4+ T cells",
+      "value_type": "published t-statistic signature",
+      "n_donors": 200,
+      "age_min": 23.0,
+      "age_max": 81.0,
+      "age_mean": null,
+      "age_sd": 14.339,
+      "age_span": 58.0,
+      "n_cells_total": null,
+      "gene_coverage": 5116,
+      "gene_coverage_frac": 1.0,
+      "dedupe_note": "legacy v11 cohort; same donors as auxiliary GSE78840_unif, not double-counted",
+      "files": {
+        "npz": null,
+        "npz_md5": null,
+        "npz_sha256": null,
+        "meta_csv": null,
+        "meta_md5": null
+      }
+    },
+    {
+      "cohort_id": "SoundLife",
+      "independent": true,
+      "source": "SoundLife/Gong 2025 (GSE275067 discovery published signature)",
+      "accession": "GSE275067/GSE271896",
+      "doi": "10.1038/s41586-025-09686-5",
+      "platform": "scRNA-seq",
+      "platform_group": "scRNA-seq",
+      "ancestry": "Mixed/not reported",
+      "cell_type": "CD4+ T cells",
+      "value_type": "published beta signature",
+      "n_donors": 211,
+      "age_min": 40.0,
+      "age_max": 89.0,
+      "age_mean": null,
+      "age_sd": null,
+      "age_span": 49.0,
+      "n_cells_total": null,
+      "gene_coverage": 5114,
+      "gene_coverage_frac": 0.9996,
+      "dedupe_note": "legacy v11 cohort; Census SoundLife collection e9360 is duplicate and not counted as new",
+      "files": {
+        "npz": null,
+        "npz_md5": null,
+        "npz_sha256": null,
+        "meta_csv": null,
+        "meta_md5": null
+      }
+    },
+    {
+      "cohort_id": "CIMA_CD4",
+      "independent": true,
+      "source": "CIMA/Yin 2026 (published V2B_beta signature)",
+      "accession": "CIMA",
+      "doi": "10.1126/science.adt3130",
+      "platform": "scRNA-seq",
+      "platform_group": "scRNA-seq",
+      "ancestry": "Asian (Chinese)",
+      "cell_type": "CD4+ T cells",
+      "value_type": "published beta signature",
+      "n_donors": 421,
+      "age_min": 20.0,
+      "age_max": 77.0,
+      "age_mean": null,
+      "age_sd": null,
+      "age_span": 57.0,
+      "n_cells_total": null,
+      "gene_coverage": 5116,
+      "gene_coverage_frac": 1.0,
+      "dedupe_note": "legacy v11 cohort; donor-level matrix not available in frozen v11 files",
+      "files": {
+        "npz": null,
+        "npz_md5": null,
+        "npz_sha256": null,
+        "meta_csv": null,
+        "meta_md5": null
+      }
+    }
+  ],
+  "auxiliary_unified": {
+    "cohort_id": "GSE78840_unif",
+    "independent": false,
+    "source": "GEO GSE78840 Kasela 2017 CD4 (existing cohort, unified re-extraction)",
+    "accession": "GSE78840",
+    "doi": "10.1371/journal.pgen.1006643",
+    "platform": "microarray (Illumina HumanHT-12 v4, GPL10558)",
+    "platform_group": "microarray",
+    "ancestry": "European American (Estonian cohort)",
+    "cell_type": "CD4+ T cells",
+    "value_type": "log2 intensity (provided)",
+    "n_donors": 200,
+    "age_min": 23.0,
+    "age_max": 81.0,
+    "age_mean": 53.235,
+    "age_sd": 14.339,
+    "age_span": 58.0,
+    "n_cells_total": null,
+    "gene_coverage": 5116,
+    "gene_coverage_frac": 1.0,
+    "dedupe_note": "same cohort as legacy GSE78840; unified re-extraction; auxiliary only for W_unif, not counted in K_total",
+    "files": {
+      "npz": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/gse78840_unif/pseudobulk_counts.npz",
+      "npz_md5": "dd188d2fcbdf80b5b68f5b928ecd69db",
+      "npz_sha256": "504b2582eb109f1f1d2a27c0d78cb09b85b00d525ada17967dd377f4487a36e2",
+      "meta_csv": "/home/sine/ProB/01_data/raw_ext/v12_cohorts/gse78840_unif/donor_meta.csv",
+      "meta_md5": "5a14403ececf3405d4f72bb45ff11069"
+    }
+  },
+  "skipped": [
+    {
+      "candidate": "DICE",
+      "channel": 3,
+      "status": "SKIPPED_DATA_NOT_DONOR_RESOLVED",
+      "reason": "official CD4_NAIVE_TPM.csv rows are monotonically decreasing across sample columns (row-wise rank-sorted); donor-to-column mapping destroyed; 91 donors ages 18-61 cannot be used for donor-level age regression"
+    },
+    {
+      "candidate": "Terekhova2023_Immunity",
+      "channel": 2,
+      "status": "SKIPPED_ACCESS_CONTROLLED",
+      "reason": "Synapse syn49637038/AWS Open Data requires access/controlled download; no anonymous pseudobulk/DE table retrieved within timebox"
+    },
+    {
+      "candidate": "OASIS_2025",
+      "channel": 2,
+      "status": "SKIPPED_NO_PUBLIC_ANON_DOWNLOAD",
+      "reason": "no direct anonymous donor-level CD4 matrix/pseudobulk found within timebox"
+    },
+    {
+      "candidate": "Bian_2025",
+      "channel": 2,
+      "status": "SKIPPED_NO_PUBLIC_ANON_DOWNLOAD",
+      "reason": "no direct anonymous donor-level CD4 matrix/pseudobulk found within timebox"
+    },
+    {
+      "candidate": "GSE213516",
+      "channel": 2,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "17 donors with age; fails n_donors >= 25"
+    },
+    {
+      "candidate": "NatAging_2025_Tcell_atlas",
+      "channel": 2,
+      "status": "SKIPPED_NO_PUBLIC_ANON_DOWNLOAD",
+      "reason": "no direct anonymous donor-level CD4 matrix/pseudobulk found within timebox"
+    },
+    {
+      "candidate": "Census OneK1K collection dde06e0f",
+      "channel": 1,
+      "status": "SKIPPED_DUPLICATE",
+      "reason": "same cohort as existing Zhu_OneK1K; not counted as new"
+    },
+    {
+      "candidate": "Census SoundLife collection e9360edf",
+      "channel": 1,
+      "status": "SKIPPED_DUPLICATE",
+      "reason": "same cohort as existing SoundLife; not counted as new"
+    },
+    {
+      "candidate": "GSE74937",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_CELLTYPE",
+      "reason": "CD3+ T cells mixed CD4/CD8"
+    },
+    {
+      "candidate": "GSE62376/GSE62373",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "22 donors"
+    },
+    {
+      "candidate": "GSE65440/GSE65442/GSE95584",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_AGE",
+      "reason": "young/old categories only, no exact numeric age"
+    },
+    {
+      "candidate": "GSE65515",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_AGE",
+      "reason": "age categories only"
+    },
+    {
+      "candidate": "GSE247485",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "20 donors"
+    },
+    {
+      "candidate": "GSE36476",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "8 donors"
+    },
+    {
+      "candidate": "GSE157007",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "15 donors"
+    },
+    {
+      "candidate": "GSE178670",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_AGE",
+      "reason": "OLD/Young categories only"
+    },
+    {
+      "candidate": "GSE270554",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "24 samples"
+    },
+    {
+      "candidate": "GSE231906",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "22 donors PBMC"
+    },
+    {
+      "candidate": "GSE137143",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "21 healthy CD4 donors with age"
+    },
+    {
+      "candidate": "GSE240851",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_AGE",
+      "reason": "no age field"
+    },
+    {
+      "candidate": "GSE134416",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "~14 donors; young/elderly design"
+    },
+    {
+      "candidate": "GSE271284",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_CELLTYPE",
+      "reason": "PBMC/B cells, not purified CD4"
+    },
+    {
+      "candidate": "GSE302205/GSE256479",
+      "channel": 3,
+      "status": "SKIPPED_DISEASE",
+      "reason": "type 1 diabetes"
+    },
+    {
+      "candidate": "GSE282496",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_AGE",
+      "reason": "cord/adult, no exact numeric age"
+    },
+    {
+      "candidate": "GSE331005",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "fewer than 25 usable donors/timepoints"
+    },
+    {
+      "candidate": "GSE139242",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "18 samples"
+    },
+    {
+      "candidate": "GSE62375",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "10 samples"
+    },
+    {
+      "candidate": "GSE179609",
+      "channel": 3,
+      "status": "SKIPPED_FAIL_GATE_N",
+      "reason": "17 donors; small positive-control cohort used in v11 anchors only"
+    }
+  ],
+  "dedupe_summary": {
+    "existing4": [
+      "Zhu_OneK1K",
+      "GSE78840",
+      "SoundLife",
+      "CIMA_CD4"
+    ],
+    "new7": [
+      "AIDA",
+      "Lupus_HC",
+      "GSE56033",
+      "GSE56580",
+      "GSE131407",
+      "ImmuNexUT",
+      "GSE214546"
+    ],
+    "note": "Strict cohort-level dedupe against existing 4 and each other; GSE78840_unif is same cohort as GSE78840 and excluded from K_total; Census OneK1K/SoundLife collections are duplicates."
+  },
+  "gate_checks": {
+    "n_donors_ge25": "all 11 independent cohorts pass (min=33 GSE131407)",
+    "age_span_ge25": "all 11 pass (min=49 SoundLife; new min=34 GSE56580)",
+    "age_sd_ge8": "new 7 pass (min=8.6714 GSE56580); legacy v11 cohorts retained as frozen by directive (GSE78840 14.34; OneK1K 16.51; SoundLife/CIMA SD not reported in frozen v11 files)",
+    "cells_per_donor_ge50": "all scRNA cohorts pass (AIDA/Lupus/GSE214546 >=50 CD4 cells per donor); bulk/array not applicable",
+    "gene_coverage_ge3500": "all 11 pass (new min=5004 GSE56033; SoundLife 5114; others 5115-5116)"
+  },
+  "sha256_manifest_self": "4bd299c8c5ae06c079925724ae821fcdb5bf4b5aeeb0596a048dbd5be2b9dbb1",
+  "elapsed_sec": 0.4
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "prob_v18_polish_manifest_v1",
+  "frozen_at": "2026-12-25T18:33:37Z",
+  "n_files": 2,
+  "total_bytes": 69977,
+  "files": [
+    {
+      "path": "03_results/v18_polish/v18_1_polish_audits.json",
+      "bytes": 59275,
+      "md5": "9c3ded052af003231593c9c1141ad5fa",
+      "sha256": "1d26806ba0d87fc89cc5bcddf6cb9e52427b15e7a8361199f2bfe81073f4dfae",
+      "role": "v18_polish"
+    },
+    {
+      "path": "02_code/v17/unified_gls_nnqp.py",
+      "bytes": 10702,
+      "md5": "3bc464bd72b0a3b11da08da693c5fcab",
+      "sha256": "56c59610cb330d7ce9a54b1318a5e51230a48d144be152433699a3715c7449b3",
+      "role": "v17_core_solver"
+    }
+  ]
+}

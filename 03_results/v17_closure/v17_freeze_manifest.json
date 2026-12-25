@@ -1,0 +1,22 @@
+{
+  "schema": "prob_v17_closure_manifest_v1",
+  "frozen_at": "2026-12-25T14:21:23Z",
+  "n_files": 2,
+  "total_bytes": 201705,
+  "files": [
+    {
+      "path": "03_results/v17_closure/v17_1_nnqp_benchmark.json",
+      "bytes": 134655,
+      "md5": "5292a694b1a46f5c25c39bc2adb3a251",
+      "sha256": "f1d7de48fd4564174cef4be4c8e236a00d55d7bada47a1070e0789f1965053dd",
+      "role": "v17_closure"
+    },
+    {
+      "path": "03_results/v17_closure/v17_2_audits_and_candidates.json",
+      "bytes": 67050,
+      "md5": "01b4106dd52629d029222ce344260c80",
+      "sha256": "22a3c6f3aa9140eee3867f5049cd56d652db7eecc643bb838999965d93881811",
+      "role": "v17_closure"
+    }
+  ]
+}

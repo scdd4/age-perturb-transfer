@@ -1,0 +1,858 @@
+{
+ "meta": {
+  "script": "02_code/scripts/v11/D/04_gse179609_redesign.py",
+  "git_hash": "019d798490f789f2eca6066e8fc2122659b11d02",
+  "prereg_sha256": "71f54b9a354044192aedf7e56aa9e1e051347f6ed8fd23ebd27406d43f7caf32",
+  "seed": 20261223,
+  "inputs": [
+   {
+    "path": "/home/sine/ProB/01_data/derived/screen_logfc_5116.npy",
+    "size": 695428240,
+    "md5": "c66fc70bbc8867442db6e0980769f7fb",
+    "sha16": "29ba7bfc0aa18bca"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/screen_logfc_5116_meta.npz",
+    "size": 1101845,
+    "md5": "8fed540a302963bc94665d917dcf18f1",
+    "sha16": "ab149180f1086b45"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/arrays.npz",
+    "size": 5238758,
+    "md5": "1f5db5386c6a3149025b1877d7083e07",
+    "sha16": "e4f6d2b85c1b9f96"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_MODULES_V2.parquet",
+    "size": 176841,
+    "md5": "24fc0baf3519ad9a7c522d83a886cd40",
+    "sha16": "3ba6965ef4219299"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_EFFECTS.parquet",
+    "size": 15249604,
+    "md5": "64f877a357fba9b6770cbcf7cc29c115",
+    "sha16": "33303dd570a83d53"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_REPLICATION.parquet",
+    "size": 7632775,
+    "md5": "4f1176cc9ec4b5acdfac25b74894af03",
+    "sha16": "8f80cf8984fefa85"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_CIMA_AGE_EFFECTS_R2.parquet",
+    "size": 8029712,
+    "md5": "1ed8a477445b561b972d2e5adc392d4d",
+    "sha16": "37d8df7b0ea5ef6c"
+   },
+   {
+    "path": "/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables/CD4T_aging_signature_DE_results_full.suppl_table.csv",
+    "size": 1988893,
+    "md5": "b8e372ecc73bfe68ee8699f5c9b1d12b",
+    "sha16": "dafe362cab04045d"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/raw_ext/gse179609/GSE179609_CD4bulk_log2bc.csv.gz",
+    "size": 27683606,
+    "md5": "bde61ddd9dcca7b612bef5ff793ac6d5",
+    "sha16": "d1590092f6a6c5bd"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/raw_ext/gse179609/cd4_meta_clean.tsv",
+    "size": 4279,
+    "md5": "f1db37ff0ef99ef18de8759af2fbbe8f",
+    "sha16": "b338f8db110de885"
+   }
+  ],
+  "runtime_s": 29.8,
+  "definitions_version": "v11.0",
+  "note": "D3 GSE179609 redesign + power"
+ },
+ "tf_regulator_subset": [
+  "BATF",
+  "BATF3",
+  "BHLHE40",
+  "DEPDC5",
+  "FOXD2",
+  "GABPA",
+  "HIC1",
+  "JUN",
+  "KLF2",
+  "MYB",
+  "NFATC3",
+  "NPRL3",
+  "NR1D1",
+  "RPTOR",
+  "TSC1",
+  "TSC2"
+ ],
+ "tf11": [
+  "MYB",
+  "HIC1",
+  "FOXD2",
+  "NR1D1",
+  "NFATC3",
+  "BATF3",
+  "GABPA",
+  "BATF",
+  "JUN",
+  "BHLHE40",
+  "KLF2"
+ ],
+ "conditions": {
+  "Rest": {
+   "C0": {
+    "CD4_BulkNaive": {
+     "all": -0.0238,
+     "abs_all": 0.0238,
+     "tf_regulator": -0.3182,
+     "sign_concordance_all": 0.4907,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0048,
+     "abs_all": 0.0048,
+     "tf_regulator": -0.1091,
+     "sign_concordance_all": 0.4825,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0091,
+     "abs_all": 0.0091,
+     "tf_regulator": -0.0909,
+     "sign_concordance_all": 0.4953,
+     "n_common": 4763,
+     "n_reg": 11
+    }
+   },
+   "C1": {
+    "CD4_BulkNaive": {
+     "all": -0.0283,
+     "abs_all": 0.0283,
+     "tf_regulator": -0.4,
+     "sign_concordance_all": 0.4894,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0068,
+     "abs_all": 0.0068,
+     "tf_regulator": -0.2091,
+     "sign_concordance_all": 0.4854,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0095,
+     "abs_all": 0.0095,
+     "tf_regulator": -0.1818,
+     "sign_concordance_all": 0.4982,
+     "n_common": 4763,
+     "n_reg": 11
+    }
+   },
+   "C1_Pperp": {
+    "CD4_BulkNaive": {
+     "all": -0.0252,
+     "abs_all": 0.0252,
+     "tf_regulator": -0.2818,
+     "sign_concordance_all": 0.4873,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0145,
+     "abs_all": 0.0145,
+     "tf_regulator": -0.0818,
+     "sign_concordance_all": 0.4833,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0166,
+     "abs_all": 0.0166,
+     "tf_regulator": -0.0909,
+     "sign_concordance_all": 0.4835,
+     "n_common": 4763,
+     "n_reg": 11
+    }
+   },
+   "C1_src_Zhu_OneK1K": {
+    "CD4_BulkNaive": {
+     "all": -0.0178,
+     "abs_all": 0.0178,
+     "tf_regulator": -0.1455,
+     "sign_concordance_all": 0.4873,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.005,
+     "abs_all": 0.005,
+     "tf_regulator": 0.2455,
+     "sign_concordance_all": 0.4753,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0095,
+     "abs_all": 0.0095,
+     "tf_regulator": 0.4091,
+     "sign_concordance_all": 0.4877,
+     "n_common": 4763,
+     "n_reg": 11
+    }
+   },
+   "C1_src_GSE78840": {
+    "CD4_BulkNaive": {
+     "all": -0.0043,
+     "abs_all": 0.0043,
+     "tf_regulator": -0.3182,
+     "sign_concordance_all": 0.4888,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0099,
+     "abs_all": 0.0099,
+     "tf_regulator": -0.2545,
+     "sign_concordance_all": 0.4848,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": 0.014,
+     "abs_all": 0.014,
+     "tf_regulator": -0.0636,
+     "sign_concordance_all": 0.5026,
+     "n_common": 4763,
+     "n_reg": 11
+    }
+   },
+   "C1_src_GSE275067_disc": {
+    "CD4_BulkNaive": {
+     "all": -0.0281,
+     "abs_all": 0.0281,
+     "tf_regulator": -0.2818,
+     "sign_concordance_all": 0.4797,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0056,
+     "abs_all": 0.0056,
+     "tf_regulator": 0.0091,
+     "sign_concordance_all": 0.4862,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0045,
+     "abs_all": 0.0045,
+     "tf_regulator": 0.1364,
+     "sign_concordance_all": 0.494,
+     "n_common": 4763,
+     "n_reg": 11
+    }
+   },
+   "C1_src_GSE271896_rep": {
+    "CD4_BulkNaive": {
+     "all": -0.0207,
+     "abs_all": 0.0207,
+     "tf_regulator": -0.4091,
+     "sign_concordance_all": 0.4852,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.0011,
+     "abs_all": 0.0011,
+     "tf_regulator": -0.5,
+     "sign_concordance_all": 0.4862,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0056,
+     "abs_all": 0.0056,
+     "tf_regulator": -0.5091,
+     "sign_concordance_all": 0.4856,
+     "n_common": 4763,
+     "n_reg": 11
+    }
+   },
+   "C1_src_CIMA_CD4": {
+    "CD4_BulkNaive": {
+     "all": -0.0326,
+     "abs_all": 0.0326,
+     "tf_regulator": -0.2091,
+     "sign_concordance_all": 0.4774,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.0037,
+     "abs_all": 0.0037,
+     "tf_regulator": -0.3818,
+     "sign_concordance_all": 0.4902,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0146,
+     "abs_all": 0.0146,
+     "tf_regulator": -0.4091,
+     "sign_concordance_all": 0.4867,
+     "n_common": 4763,
+     "n_reg": 11
+    }
+   },
+   "C1_src_SoundLife_frozen": {
+    "CD4_BulkNaive": {
+     "all": -0.0326,
+     "abs_all": 0.0326,
+     "tf_regulator": -0.2,
+     "sign_concordance_all": 0.4812,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0226,
+     "abs_all": 0.0226,
+     "tf_regulator": -0.3909,
+     "sign_concordance_all": 0.481,
+     "n_common": 4763,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0241,
+     "abs_all": 0.0241,
+     "tf_regulator": -0.5545,
+     "sign_concordance_all": 0.4846,
+     "n_common": 4763,
+     "n_reg": 11
+    }
+   }
+  },
+  "Stim8hr": {
+   "C0": {
+    "CD4_BulkNaive": {
+     "all": -0.0244,
+     "abs_all": 0.0244,
+     "tf_regulator": -0.5091,
+     "sign_concordance_all": 0.4867,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0077,
+     "abs_all": 0.0077,
+     "tf_regulator": -0.4636,
+     "sign_concordance_all": 0.4911,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0086,
+     "abs_all": 0.0086,
+     "tf_regulator": -0.4091,
+     "sign_concordance_all": 0.4857,
+     "n_common": 4791,
+     "n_reg": 11
+    }
+   },
+   "C1": {
+    "CD4_BulkNaive": {
+     "all": -0.0245,
+     "abs_all": 0.0245,
+     "tf_regulator": -0.5545,
+     "sign_concordance_all": 0.484,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0096,
+     "abs_all": 0.0096,
+     "tf_regulator": -0.5091,
+     "sign_concordance_all": 0.4884,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0091,
+     "abs_all": 0.0091,
+     "tf_regulator": -0.3818,
+     "sign_concordance_all": 0.4851,
+     "n_common": 4791,
+     "n_reg": 11
+    }
+   },
+   "C1_Pperp": {
+    "CD4_BulkNaive": {
+     "all": -0.0384,
+     "abs_all": 0.0384,
+     "tf_regulator": -0.2545,
+     "sign_concordance_all": 0.4778,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0387,
+     "abs_all": 0.0387,
+     "tf_regulator": -0.1909,
+     "sign_concordance_all": 0.4705,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.029,
+     "abs_all": 0.029,
+     "tf_regulator": -0.1091,
+     "sign_concordance_all": 0.4796,
+     "n_common": 4791,
+     "n_reg": 11
+    }
+   },
+   "C1_src_Zhu_OneK1K": {
+    "CD4_BulkNaive": {
+     "all": -0.0121,
+     "abs_all": 0.0121,
+     "tf_regulator": -0.5818,
+     "sign_concordance_all": 0.4853,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.016,
+     "abs_all": 0.016,
+     "tf_regulator": -0.3636,
+     "sign_concordance_all": 0.4767,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0119,
+     "abs_all": 0.0119,
+     "tf_regulator": -0.2182,
+     "sign_concordance_all": 0.4842,
+     "n_common": 4791,
+     "n_reg": 11
+    }
+   },
+   "C1_src_GSE78840": {
+    "CD4_BulkNaive": {
+     "all": -0.0207,
+     "abs_all": 0.0207,
+     "tf_regulator": 0.2182,
+     "sign_concordance_all": 0.4776,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0145,
+     "abs_all": 0.0145,
+     "tf_regulator": 0.4909,
+     "sign_concordance_all": 0.479,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0043,
+     "abs_all": 0.0043,
+     "tf_regulator": 0.2364,
+     "sign_concordance_all": 0.479,
+     "n_common": 4791,
+     "n_reg": 11
+    }
+   },
+   "C1_src_GSE275067_disc": {
+    "CD4_BulkNaive": {
+     "all": -0.0174,
+     "abs_all": 0.0174,
+     "tf_regulator": -0.3727,
+     "sign_concordance_all": 0.4813,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0157,
+     "abs_all": 0.0157,
+     "tf_regulator": -0.2091,
+     "sign_concordance_all": 0.4811,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0099,
+     "abs_all": 0.0099,
+     "tf_regulator": -0.0909,
+     "sign_concordance_all": 0.484,
+     "n_common": 4791,
+     "n_reg": 11
+    }
+   },
+   "C1_src_GSE271896_rep": {
+    "CD4_BulkNaive": {
+     "all": -0.0184,
+     "abs_all": 0.0184,
+     "tf_regulator": -0.5273,
+     "sign_concordance_all": 0.4784,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.0046,
+     "abs_all": 0.0046,
+     "tf_regulator": -0.7091,
+     "sign_concordance_all": 0.4836,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": 0.0052,
+     "abs_all": 0.0052,
+     "tf_regulator": -0.4182,
+     "sign_concordance_all": 0.4882,
+     "n_common": 4791,
+     "n_reg": 11
+    }
+   },
+   "C1_src_CIMA_CD4": {
+    "CD4_BulkNaive": {
+     "all": -0.0082,
+     "abs_all": 0.0082,
+     "tf_regulator": -0.4455,
+     "sign_concordance_all": 0.493,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.0155,
+     "abs_all": 0.0155,
+     "tf_regulator": -0.5636,
+     "sign_concordance_all": 0.5037,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0007,
+     "abs_all": 0.0007,
+     "tf_regulator": -0.3091,
+     "sign_concordance_all": 0.4828,
+     "n_common": 4791,
+     "n_reg": 11
+    }
+   },
+   "C1_src_SoundLife_frozen": {
+    "CD4_BulkNaive": {
+     "all": -0.0276,
+     "abs_all": 0.0276,
+     "tf_regulator": -0.2455,
+     "sign_concordance_all": 0.4788,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.0244,
+     "abs_all": 0.0244,
+     "tf_regulator": -0.4273,
+     "sign_concordance_all": 0.479,
+     "n_common": 4791,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0231,
+     "abs_all": 0.0231,
+     "tf_regulator": -0.6909,
+     "sign_concordance_all": 0.484,
+     "n_common": 4791,
+     "n_reg": 11
+    }
+   }
+  },
+  "Stim48hr": {
+   "C0": {
+    "CD4_BulkNaive": {
+     "all": -0.0193,
+     "abs_all": 0.0193,
+     "tf_regulator": -0.1636,
+     "sign_concordance_all": 0.4925,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.0106,
+     "abs_all": 0.0106,
+     "tf_regulator": -0.3364,
+     "sign_concordance_all": 0.4931,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0014,
+     "abs_all": 0.0014,
+     "tf_regulator": -0.7545,
+     "sign_concordance_all": 0.4931,
+     "n_common": 4741,
+     "n_reg": 11
+    }
+   },
+   "C1": {
+    "CD4_BulkNaive": {
+     "all": -0.0223,
+     "abs_all": 0.0223,
+     "tf_regulator": -0.2273,
+     "sign_concordance_all": 0.4896,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.0073,
+     "abs_all": 0.0073,
+     "tf_regulator": -0.4091,
+     "sign_concordance_all": 0.4906,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": 0.0009,
+     "abs_all": 0.0009,
+     "tf_regulator": -0.7909,
+     "sign_concordance_all": 0.4881,
+     "n_common": 4741,
+     "n_reg": 11
+    }
+   },
+   "C1_Pperp": {
+    "CD4_BulkNaive": {
+     "all": -0.0216,
+     "abs_all": 0.0216,
+     "tf_regulator": -0.5909,
+     "sign_concordance_all": 0.4919,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.002,
+     "abs_all": 0.002,
+     "tf_regulator": -0.3818,
+     "sign_concordance_all": 0.4887,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0029,
+     "abs_all": 0.0029,
+     "tf_regulator": -0.2273,
+     "sign_concordance_all": 0.4896,
+     "n_common": 4741,
+     "n_reg": 11
+    }
+   },
+   "C1_src_Zhu_OneK1K": {
+    "CD4_BulkNaive": {
+     "all": -0.0195,
+     "abs_all": 0.0195,
+     "tf_regulator": -0.1818,
+     "sign_concordance_all": 0.4832,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.0033,
+     "abs_all": 0.0033,
+     "tf_regulator": 0.1455,
+     "sign_concordance_all": 0.4885,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": 0.0216,
+     "abs_all": 0.0216,
+     "tf_regulator": 0.1,
+     "sign_concordance_all": 0.4991,
+     "n_common": 4741,
+     "n_reg": 11
+    }
+   },
+   "C1_src_GSE78840": {
+    "CD4_BulkNaive": {
+     "all": -0.0133,
+     "abs_all": 0.0133,
+     "tf_regulator": 0.0364,
+     "sign_concordance_all": 0.4938,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.0118,
+     "abs_all": 0.0118,
+     "tf_regulator": 0.2273,
+     "sign_concordance_all": 0.491,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": 0.0171,
+     "abs_all": 0.0171,
+     "tf_regulator": 0.5091,
+     "sign_concordance_all": 0.494,
+     "n_common": 4741,
+     "n_reg": 11
+    }
+   },
+   "C1_src_GSE275067_disc": {
+    "CD4_BulkNaive": {
+     "all": -0.0177,
+     "abs_all": 0.0177,
+     "tf_regulator": -0.4545,
+     "sign_concordance_all": 0.4856,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.001,
+     "abs_all": 0.001,
+     "tf_regulator": -0.1091,
+     "sign_concordance_all": 0.4832,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": 0.0064,
+     "abs_all": 0.0064,
+     "tf_regulator": 0.0,
+     "sign_concordance_all": 0.49,
+     "n_common": 4741,
+     "n_reg": 11
+    }
+   },
+   "C1_src_GSE271896_rep": {
+    "CD4_BulkNaive": {
+     "all": -0.0214,
+     "abs_all": 0.0214,
+     "tf_regulator": -0.4091,
+     "sign_concordance_all": 0.4845,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.0002,
+     "abs_all": 0.0002,
+     "tf_regulator": -0.7364,
+     "sign_concordance_all": 0.4851,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": 0.0077,
+     "abs_all": 0.0077,
+     "tf_regulator": -0.8545,
+     "sign_concordance_all": 0.4915,
+     "n_common": 4741,
+     "n_reg": 11
+    }
+   },
+   "C1_src_CIMA_CD4": {
+    "CD4_BulkNaive": {
+     "all": -0.0143,
+     "abs_all": 0.0143,
+     "tf_regulator": -0.0182,
+     "sign_concordance_all": 0.4818,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": 0.012,
+     "abs_all": 0.012,
+     "tf_regulator": -0.0455,
+     "sign_concordance_all": 0.4917,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.0079,
+     "abs_all": 0.0079,
+     "tf_regulator": -0.4273,
+     "sign_concordance_all": 0.4803,
+     "n_common": 4741,
+     "n_reg": 11
+    }
+   },
+   "C1_src_SoundLife_frozen": {
+    "CD4_BulkNaive": {
+     "all": -0.0318,
+     "abs_all": 0.0318,
+     "tf_regulator": -0.2545,
+     "sign_concordance_all": 0.4877,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_BulkNonNaive": {
+     "all": -0.005,
+     "abs_all": 0.005,
+     "tf_regulator": -0.5818,
+     "sign_concordance_all": 0.4858,
+     "n_common": 4741,
+     "n_reg": 11
+    },
+    "CD4_Treg": {
+     "all": -0.024,
+     "abs_all": 0.024,
+     "tf_regulator": -0.7818,
+     "sign_concordance_all": 0.4799,
+     "n_common": 4741,
+     "n_reg": 11
+    }
+   }
+  }
+ },
+ "power": {
+  "CD4_BulkNaive": {
+   "n_samples": 17,
+   "n_donors": 17,
+   "n_donors_half": [
+    9,
+    8
+   ],
+   "r_half_donor_split": -0.0238,
+   "r_full_sb": -0.0487,
+   "rho_min_observed_80pct": 0.0392,
+   "rho_min_disattenuated_80pct": 39.2416,
+   "observed_C1_all": -0.0283,
+   "observed_C1_tf": -0.4
+  },
+  "CD4_BulkNonNaive": {
+   "n_samples": 18,
+   "n_donors": 18,
+   "n_donors_half": [
+    9,
+    9
+   ],
+   "r_half_donor_split": 0.0146,
+   "r_full_sb": 0.0289,
+   "rho_min_observed_80pct": 0.0392,
+   "rho_min_disattenuated_80pct": 0.231,
+   "observed_C1_all": -0.0068,
+   "observed_C1_tf": -0.2091
+  },
+  "CD4_Treg": {
+   "n_samples": 17,
+   "n_donors": 17,
+   "n_donors_half": [
+    9,
+    8
+   ],
+   "r_half_donor_split": -0.029,
+   "r_full_sb": -0.0597,
+   "rho_min_observed_80pct": 0.0392,
+   "rho_min_disattenuated_80pct": 39.2416,
+   "observed_C1_all": -0.0095,
+   "observed_C1_tf": -0.1818
+  }
+ }
+}

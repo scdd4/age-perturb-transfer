@@ -1,0 +1,118 @@
+{
+ "n_macros": 67,
+ "macros_file": "05_manuscript/ismb2027/v11_numbers.tex",
+ "stale_hits": [
+  {
+   "file": "ismb2027_main.tex",
+   "line": 31,
+   "pattern": "numpy/scipy;",
+   "reason": "old dependency claim in abstract"
+  },
+  {
+   "file": "ismb2027_main.tex",
+   "line": 156,
+   "pattern": "0.396",
+   "reason": "old EB lambda=0 module anchor (should be \\anchorModRest / 0.408)"
+  },
+  {
+   "file": "ismb2027_main.tex",
+   "line": 205,
+   "pattern": "0.396",
+   "reason": "old EB lambda=0 module anchor (should be \\anchorModRest / 0.408)"
+  },
+  {
+   "file": "ismb2027_main.tex",
+   "line": 205,
+   "pattern": "0.395",
+   "reason": "old EB module anchor Stim8hr (should be 0.421)"
+  },
+  {
+   "file": "ismb2027_main.tex",
+   "line": 205,
+   "pattern": "0.426",
+   "reason": "old EB module anchor Stim48hr (should be 0.433)"
+  },
+  {
+   "file": "ismb2027_main.tex",
+   "line": 233,
+   "pattern": ">11,000",
+   "reason": "bare > in text (use $>11{,}000$)"
+  },
+  {
+   "file": "ismb2027_supplement.tex",
+   "line": 122,
+   "pattern": "336 lines",
+   "reason": "old apt line count in supplement"
+  },
+  {
+   "file": "ismb2027_supplement.tex",
+   "line": 122,
+   "pattern": "numpy and scipy only",
+   "reason": "old dependency claim"
+  },
+  {
+   "file": "ismb2027_supplement.tex",
+   "line": 239,
+   "pattern": "0.396",
+   "reason": "old EB lambda=0 module anchor (should be \\anchorModRest / 0.408)"
+  },
+  {
+   "file": "ismb2027_supplement.tex",
+   "line": 249,
+   "pattern": "0.426",
+   "reason": "old EB module anchor Stim48hr (should be 0.433)"
+  },
+  {
+   "file": "supp_tables.tex",
+   "line": 423,
+   "pattern": "0.396",
+   "reason": "old EB lambda=0 module anchor (should be \\anchorModRest / 0.408)"
+  },
+  {
+   "file": "supp_tables.tex",
+   "line": 424,
+   "pattern": "0.396",
+   "reason": "old EB lambda=0 module anchor (should be \\anchorModRest / 0.408)"
+  },
+  {
+   "file": "supp_tables.tex",
+   "line": 428,
+   "pattern": "0.395",
+   "reason": "old EB module anchor Stim8hr (should be 0.421)"
+  },
+  {
+   "file": "supp_tables.tex",
+   "line": 892,
+   "pattern": "0.396",
+   "reason": "old EB lambda=0 module anchor (should be \\anchorModRest / 0.408)"
+  },
+  {
+   "file": "supp_tables.tex",
+   "line": 1102,
+   "pattern": "0.396",
+   "reason": "old EB lambda=0 module anchor (should be \\anchorModRest / 0.408)"
+  },
+  {
+   "file": "supp_tables.tex",
+   "line": 1226,
+   "pattern": "0.426",
+   "reason": "old EB module anchor Stim48hr (should be 0.433)"
+  },
+  {
+   "file": "supp_tables.tex",
+   "line": 1227,
+   "pattern": "0.396",
+   "reason": "old EB lambda=0 module anchor (should be \\anchorModRest / 0.408)"
+  },
+  {
+   "file": "supp_tables.tex",
+   "line": 1227,
+   "pattern": "0.426",
+   "reason": "old EB module anchor Stim48hr (should be 0.433)"
+  }
+ ],
+ "abstract_words": 255,
+ "abstract_ok": false,
+ "warnings": [],
+ "header_note": "oup-authoring-template.cls prints 'Bioinformatics, 2027, Volume , Issue' when \\volume/\\issue are unset; safe minimal fix: in the submission preamble (not the cls) set \\volume{}\\issue{} is not supported; instead patch the class option to suppress the running-head volume/issue string, or accept the production placeholder since OUP assigns volume/issue at production. Recommend: keep cls untouched for OUP compliance and note in cover letter; if a clean header is required, redefine \\journaltitle header macro locally in preamble."
+}

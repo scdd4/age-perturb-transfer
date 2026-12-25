@@ -1,0 +1,497 @@
+{
+ "conditions": {
+  "Rest": {
+   "C0": {
+    "sigma2_T": 0.0156,
+    "sigma2_TC": 0.6791,
+    "sigma2_E": 0.3053,
+    "recompute_diff": {
+     "s2T": 2.6e-05,
+     "s2TC": 4e-06,
+     "s2E": 4.8e-05
+    },
+    "dstudy_checks": {
+     "target_50": {
+      "K": 64,
+      "E_rho2_Km1": 0.4992,
+      "E_rho2_K": 0.5031,
+      "passed": true
+     },
+     "target_70": {
+      "K": 148,
+      "E_rho2_Km1": 0.6993,
+      "E_rho2_K": 0.7007,
+      "passed": true
+     },
+     "K_continuous_050": 63.212,
+     "K_continuous_070": 147.495
+    }
+   },
+   "C1": {
+    "sigma2_T": 0.3612,
+    "sigma2_TC": 0.2143,
+    "sigma2_E": 0.4245,
+    "recompute_diff": {
+     "s2T": 1.2e-05,
+     "s2TC": 2e-06,
+     "s2E": 3.5e-05
+    },
+    "dstudy_checks": {
+     "target_50": {
+      "K": 2,
+      "E_rho2_Km1": 0.3612,
+      "E_rho2_K": 0.5307,
+      "passed": true
+     },
+     "target_70": {
+      "K": 5,
+      "E_rho2_Km1": 0.6934,
+      "E_rho2_K": 0.7387,
+      "passed": true
+     },
+     "K_continuous_050": 1.769,
+     "K_continuous_070": 4.127
+    }
+   },
+   "C1_Pperp": {
+    "sigma2_T": 0.8456,
+    "sigma2_TC": 0.054,
+    "sigma2_E": 0.1005,
+    "recompute_diff": {
+     "s2T": 5e-06,
+     "s2TC": 1.9e-05,
+     "s2E": 3.6e-05
+    },
+    "dstudy_checks": {
+     "target_50": {
+      "K": 1,
+      "E_rho2_Km1": 0.0,
+      "E_rho2_K": 0.8455,
+      "passed": true
+     },
+     "target_70": {
+      "K": 1,
+      "E_rho2_Km1": 0.0,
+      "E_rho2_K": 0.8455,
+      "passed": true
+     },
+     "K_continuous_050": 0.183,
+     "K_continuous_070": 0.426
+    }
+   }
+  },
+  "Stim8hr": {
+   "C0": {
+    "sigma2_T": 0.0113,
+    "sigma2_TC": 0.6111,
+    "sigma2_E": 0.3776,
+    "recompute_diff": {
+     "s2T": 2.4e-05,
+     "s2TC": 4.6e-05,
+     "s2E": 4.6e-05
+    },
+    "dstudy_checks": {
+     "target_50": {
+      "K": 88,
+      "E_rho2_Km1": 0.4991,
+      "E_rho2_K": 0.502,
+      "passed": true
+     },
+     "target_70": {
+      "K": 204,
+      "E_rho2_Km1": 0.6993,
+      "E_rho2_K": 0.7003,
+      "passed": true
+     },
+     "K_continuous_050": 87.307,
+     "K_continuous_070": 203.717
+    }
+   },
+   "C1": {
+    "sigma2_T": 0.3282,
+    "sigma2_TC": 0.191,
+    "sigma2_E": 0.4809,
+    "recompute_diff": {
+     "s2T": 4e-05,
+     "s2TC": 1.3e-05,
+     "s2E": 6e-06
+    },
+    "dstudy_checks": {
+     "target_50": {
+      "K": 3,
+      "E_rho2_Km1": 0.4941,
+      "E_rho2_K": 0.5944,
+      "passed": true
+     },
+     "target_70": {
+      "K": 5,
+      "E_rho2_Km1": 0.6614,
+      "E_rho2_K": 0.7095,
+      "passed": true
+     },
+     "K_continuous_050": 2.047,
+     "K_continuous_070": 4.777
+    }
+   },
+   "C1_Pperp": {
+    "sigma2_T": 0.8519,
+    "sigma2_TC": 0.0684,
+    "sigma2_E": 0.0798,
+    "recompute_diff": {
+     "s2T": 3.1e-05,
+     "s2TC": 5e-06,
+     "s2E": 4.7e-05
+    },
+    "dstudy_checks": {
+     "target_50": {
+      "K": 1,
+      "E_rho2_Km1": 0.0,
+      "E_rho2_K": 0.8519,
+      "passed": true
+     },
+     "target_70": {
+      "K": 1,
+      "E_rho2_Km1": 0.0,
+      "E_rho2_K": 0.8519,
+      "passed": true
+     },
+     "K_continuous_050": 0.174,
+     "K_continuous_070": 0.406
+    }
+   }
+  },
+  "Stim48hr": {
+   "C0": {
+    "sigma2_T": 0.0597,
+    "sigma2_TC": 0.54,
+    "sigma2_E": 0.4003,
+    "recompute_diff": {
+     "s2T": 8e-06,
+     "s2TC": 3e-05,
+     "s2E": 1e-05
+    },
+    "dstudy_checks": {
+     "target_50": {
+      "K": 16,
+      "E_rho2_Km1": 0.4878,
+      "E_rho2_K": 0.504,
+      "passed": true
+     },
+     "target_70": {
+      "K": 37,
+      "E_rho2_Km1": 0.6957,
+      "E_rho2_K": 0.7014,
+      "passed": true
+     },
+     "K_continuous_050": 15.749,
+     "K_continuous_070": 36.747
+    }
+   },
+   "C1": {
+    "sigma2_T": 0.3449,
+    "sigma2_TC": 0.1822,
+    "sigma2_E": 0.4729,
+    "recompute_diff": {
+     "s2T": 2.4e-05,
+     "s2TC": 4e-05,
+     "s2E": 2e-05
+    },
+    "dstudy_checks": {
+     "target_50": {
+      "K": 2,
+      "E_rho2_Km1": 0.3449,
+      "E_rho2_K": 0.5129,
+      "passed": true
+     },
+     "target_70": {
+      "K": 5,
+      "E_rho2_Km1": 0.678,
+      "E_rho2_K": 0.7247,
+      "passed": true
+     },
+     "K_continuous_050": 1.899,
+     "K_continuous_070": 4.432
+    }
+   },
+   "C1_Pperp": {
+    "sigma2_T": 0.8278,
+    "sigma2_TC": 0.0718,
+    "sigma2_E": 0.1006,
+    "recompute_diff": {
+     "s2T": 3.7e-05,
+     "s2TC": 4.6e-05,
+     "s2E": 4.1e-05
+    },
+    "dstudy_checks": {
+     "target_50": {
+      "K": 1,
+      "E_rho2_Km1": 0.0,
+      "E_rho2_K": 0.8277,
+      "passed": true
+     },
+     "target_70": {
+      "K": 1,
+      "E_rho2_Km1": 0.0,
+      "E_rho2_K": 0.8277,
+      "passed": true
+     },
+     "K_continuous_050": 0.208,
+     "K_continuous_070": 0.486
+    }
+   }
+  }
+ },
+ "assertions": [
+  {
+   "condition": "Rest",
+   "variant": "C0",
+   "target": 0.5,
+   "K": 64,
+   "E_rho2_Km1": 0.4992,
+   "E_rho2_K": 0.5031,
+   "passed": true
+  },
+  {
+   "condition": "Rest",
+   "variant": "C0",
+   "target": 0.7,
+   "K": 148,
+   "E_rho2_Km1": 0.6993,
+   "E_rho2_K": 0.7007,
+   "passed": true
+  },
+  {
+   "condition": "Rest",
+   "variant": "C1",
+   "target": 0.5,
+   "K": 2,
+   "E_rho2_Km1": 0.3612,
+   "E_rho2_K": 0.5307,
+   "passed": true
+  },
+  {
+   "condition": "Rest",
+   "variant": "C1",
+   "target": 0.7,
+   "K": 5,
+   "E_rho2_Km1": 0.6934,
+   "E_rho2_K": 0.7387,
+   "passed": true
+  },
+  {
+   "condition": "Rest",
+   "variant": "C1_Pperp",
+   "target": 0.5,
+   "K": 1,
+   "E_rho2_Km1": 0.0,
+   "E_rho2_K": 0.8455,
+   "passed": true
+  },
+  {
+   "condition": "Rest",
+   "variant": "C1_Pperp",
+   "target": 0.7,
+   "K": 1,
+   "E_rho2_Km1": 0.0,
+   "E_rho2_K": 0.8455,
+   "passed": true
+  },
+  {
+   "condition": "Stim8hr",
+   "variant": "C0",
+   "target": 0.5,
+   "K": 88,
+   "E_rho2_Km1": 0.4991,
+   "E_rho2_K": 0.502,
+   "passed": true
+  },
+  {
+   "condition": "Stim8hr",
+   "variant": "C0",
+   "target": 0.7,
+   "K": 204,
+   "E_rho2_Km1": 0.6993,
+   "E_rho2_K": 0.7003,
+   "passed": true
+  },
+  {
+   "condition": "Stim8hr",
+   "variant": "C1",
+   "target": 0.5,
+   "K": 3,
+   "E_rho2_Km1": 0.4941,
+   "E_rho2_K": 0.5944,
+   "passed": true
+  },
+  {
+   "condition": "Stim8hr",
+   "variant": "C1",
+   "target": 0.7,
+   "K": 5,
+   "E_rho2_Km1": 0.6614,
+   "E_rho2_K": 0.7095,
+   "passed": true
+  },
+  {
+   "condition": "Stim8hr",
+   "variant": "C1_Pperp",
+   "target": 0.5,
+   "K": 1,
+   "E_rho2_Km1": 0.0,
+   "E_rho2_K": 0.8519,
+   "passed": true
+  },
+  {
+   "condition": "Stim8hr",
+   "variant": "C1_Pperp",
+   "target": 0.7,
+   "K": 1,
+   "E_rho2_Km1": 0.0,
+   "E_rho2_K": 0.8519,
+   "passed": true
+  },
+  {
+   "condition": "Stim48hr",
+   "variant": "C0",
+   "target": 0.5,
+   "K": 16,
+   "E_rho2_Km1": 0.4878,
+   "E_rho2_K": 0.504,
+   "passed": true
+  },
+  {
+   "condition": "Stim48hr",
+   "variant": "C0",
+   "target": 0.7,
+   "K": 37,
+   "E_rho2_Km1": 0.6957,
+   "E_rho2_K": 0.7014,
+   "passed": true
+  },
+  {
+   "condition": "Stim48hr",
+   "variant": "C1",
+   "target": 0.5,
+   "K": 2,
+   "E_rho2_Km1": 0.3449,
+   "E_rho2_K": 0.5129,
+   "passed": true
+  },
+  {
+   "condition": "Stim48hr",
+   "variant": "C1",
+   "target": 0.7,
+   "K": 5,
+   "E_rho2_Km1": 0.678,
+   "E_rho2_K": 0.7247,
+   "passed": true
+  },
+  {
+   "condition": "Stim48hr",
+   "variant": "C1_Pperp",
+   "target": 0.5,
+   "K": 1,
+   "E_rho2_Km1": 0.0,
+   "E_rho2_K": 0.8277,
+   "passed": true
+  },
+  {
+   "condition": "Stim48hr",
+   "variant": "C1_Pperp",
+   "target": 0.7,
+   "K": 1,
+   "E_rho2_Km1": 0.0,
+   "E_rho2_K": 0.8277,
+   "passed": true
+  }
+ ],
+ "report_discrepancy": {
+  "script": "02_code/scripts/v11/E/03_gtheory_model.py",
+  "script_formula": "dstudy(): k = ceil((s2_TC+s2_E)*(t/(1-t))/s2_T - 1e-9); JSON values already correct (Rest C1 K50=2 K70=5; Stim8hr 3/5; Stim48hr 2/5)",
+  "report_error": "Report text stated K*(0.50)=K*(0.70)=1 for Rest C1; this contradicts the script and JSON. No v11 script/JSON/tex was modified.",
+  "report_hits": [
+   {
+    "file": "00_admin/v11/reports/REPORT_V11_MASTER.md",
+    "line": 116,
+    "text": "**E. G-theory 与 K***：Rest C1 σ²_T 0.3612 / TC 0.2143 / E 0.4245（share 36.1/21.4/42.5%）；Stim8hr 0.3281/0.1910/0.4809；Stim48hr 0.3449/0.1822/0.4729；K*(0.50) = K*(0.70) = 1（4 队列已够，但受 EXPANSION_LIMITED 限制）；E0 旧 bootstrap bias +0.1481、覆盖 0.885；E3 6 研究 C1 between mean 0.3351（LOO 0.3080–0.3645）、C0 0.1229（0"
+   },
+   {
+    "file": "00_admin/v11/reports/REPORT_E_stats.md",
+    "line": 9,
+    "text": "2. G-theory（E2）：以 Rest C1 为例 σ²_T 0.3612，σ²_TC 0.2143，σ²_E 0.4245（和 1.000）；恒等校验 σ²_T≈between12 0.3612，σ²_T+σ²_TC≈within3 0.5755；D-study K*=1 达到 0.50 与 0.70 可靠度（4 队列已足够，但见 C 模块 EXPANSION_LIMITED 限制外推）。"
+   },
+   {
+    "file": "00_admin/v11/reports/REPORT_E_stats.md",
+    "line": 44,
+    "text": "**E2 G-theory（Rest C1）**：σ²_T 0.3612（share 36.1%），σ²_TC 0.2143，σ²_E 0.4245，total 1.000；ρ_between 0.3612，ρ_within 0.5755；D-study K*=1（0.50 与 0.70）。Stim48hr C1_Pperp σ² 0.8278/0.0718/0.1006，total 1.0001。"
+   }
+  ],
+  "v11_files_modified": false
+ },
+ "all_assertions_passed": true,
+ "meta": {
+  "script": "02_code/scripts/v11b/03_gtheory_fix.py",
+  "git_hash": "019d798490f789f2eca6066e8fc2122659b11d02",
+  "prereg_sha256": "71f54b9a354044192aedf7e56aa9e1e051347f6ed8fd23ebd27406d43f7caf32",
+  "seed": 20261223,
+  "inputs": [
+   {
+    "path": "/home/sine/ProB/01_data/derived/screen_logfc_5116.npy",
+    "size": 695428240,
+    "md5": "c66fc70bbc8867442db6e0980769f7fb",
+    "sha16": "29ba7bfc0aa18bca"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/screen_logfc_5116_meta.npz",
+    "size": 1101845,
+    "md5": "8fed540a302963bc94665d917dcf18f1",
+    "sha16": "ab149180f1086b45"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/arrays.npz",
+    "size": 5238758,
+    "md5": "1f5db5386c6a3149025b1877d7083e07",
+    "sha16": "e4f6d2b85c1b9f96"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_MODULES_V2.parquet",
+    "size": 176841,
+    "md5": "24fc0baf3519ad9a7c522d83a886cd40",
+    "sha16": "3ba6965ef4219299"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_EFFECTS.parquet",
+    "size": 15249604,
+    "md5": "64f877a357fba9b6770cbcf7cc29c115",
+    "sha16": "33303dd570a83d53"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_REPLICATION.parquet",
+    "size": 7632775,
+    "md5": "4f1176cc9ec4b5acdfac25b74894af03",
+    "sha16": "8f80cf8984fefa85"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_CIMA_AGE_EFFECTS_R2.parquet",
+    "size": 8029712,
+    "md5": "1ed8a477445b561b972d2e5adc392d4d",
+    "sha16": "37d8df7b0ea5ef6c"
+   },
+   {
+    "path": "/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables/CD4T_aging_signature_DE_results_full.suppl_table.csv",
+    "size": 1988893,
+    "md5": "b8e372ecc73bfe68ee8699f5c9b1d12b",
+    "sha16": "dafe362cab04045d"
+   },
+   {
+    "path": "/home/sine/ProB/04_results/tables/v11/E/screen_v11_E_gtheory.json",
+    "size": 11161,
+    "md5": "04f3d43c852cc5823a9e8f716fd7723a",
+    "sha16": "bd185f74e9707cad"
+   }
+  ],
+  "runtime_s": 11.7,
+  "definitions_version": "v11.0",
+  "note": "Suite5 G-theory K* verification; assertions E[rho2](K*-1)<target<=E[rho2](K*)"
+ }
+}

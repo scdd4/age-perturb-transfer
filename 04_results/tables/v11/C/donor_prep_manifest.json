@@ -1,0 +1,222 @@
+{
+ "meta": {
+  "script": "02_code/scripts/v11/C/01_donor_prep.py",
+  "git_hash": "019d798490f789f2eca6066e8fc2122659b11d02",
+  "prereg_sha256": "71f54b9a354044192aedf7e56aa9e1e051347f6ed8fd23ebd27406d43f7caf32",
+  "seed": 20261223,
+  "inputs": [
+   {
+    "path": "/home/sine/oa35/02_data/cache/by_donors_cache.npz",
+    "size": 9639835609,
+    "md5": "3aba00f7a3e3d1b77007a2fd3d91ac5c",
+    "sha16": "cb5d4096935881d4",
+    "partial_head_bytes": 3000000000
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/arrays.npz",
+    "size": 5238758,
+    "md5": "1f5db5386c6a3149025b1877d7083e07",
+    "sha16": "e4f6d2b85c1b9f96"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/gse278572_cells.npz",
+    "size": 335400637,
+    "md5": "4eaf894502d693ae1845b627a5443fc3",
+    "sha16": "2b05c4a6b5e4b371"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/jurkat_scmageck_v6.npz",
+    "size": 1420694866,
+    "md5": "b0bea7c33b79ddce50216f7c29ac11e4",
+    "sha16": "29a009815770f847"
+   }
+  ],
+  "runtime_s": 46.9,
+  "definitions_version": "v11.0",
+  "note": "C0 donor prep manifest"
+ },
+ "disk": {
+  "total_gb": 1967.3,
+  "used_gb": 1756.8,
+  "free_gb": 110.5
+ },
+ "url_head": {
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE314nnn/GSE314342/suppl/GWCD4i.DE_stats.by_donors.h5mu",
+  "reachable": false,
+  "error": "HTTP Error 404: Not Found"
+ },
+ "geo_suppl_listing": {
+  "n_files": 55,
+  "by_donor_files": [
+   "GSE314342_Donor10_bulkRNAseq.csv.gz",
+   "GSE314342_Donor5_bulkRNAseq.csv.gz",
+   "GSE314342_Donor6_bulkRNAseq.csv.gz",
+   "GSE314342_Donor7_bulkRNAseq.csv.gz",
+   "GSE314342_Donor8_bulkRNAseq.csv.gz",
+   "GSE314342_Donor9_bulkRNAseq.csv.gz",
+   "GSE314342_IL10IL21_validation_Diff087_DonorA_bulkRNAseq.csv.gz",
+   "GSE314342_IL10IL21_validation_Diff087_DonorC_bulkRNAseq.csv.gz",
+   "GSE314342_IL10IL21_validation_Diff087_DonorF_bulkRNAseq.csv.gz",
+   "GSE314342_IL10IL21_validation_Diff087_DonorG_bulkRNAseq.csv.gz",
+   "GSE314342_IL10IL21_validation_Diff092_DonorB_bulkRNAseq.csv.gz",
+   "GSE314342_IL10IL21_validation_Diff092_DonorC2_bulkRNAseq.csv.gz",
+   "GSE314342_IL10IL21_validation_Diff092_DonorD_bulkRNAseq.csv.gz",
+   "GSE314342_IL10IL21_validation_Diff092_DonorH_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff081_non_DonorX_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff081_non_DonorY_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff081_non_DonorZ_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th1_DonorA_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th1_DonorB_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th1_DonorC_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th1_DonorE_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th1_DonorF_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th1_DonorG_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th2_DonorA_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th2_DonorB_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th2_DonorC_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th2_DonorE_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th2_DonorF_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_Th2_DonorG_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_non_DonorA_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_non_DonorB_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_non_DonorC_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_non_DonorE_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_non_DonorF_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff084_non_DonorG_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_Th1_DonorA_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_Th1_DonorB_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_Th1_DonorC_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_Th1_DonorF_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_Th2_DonorA_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_Th2_DonorB_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_Th2_DonorC_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_Th2_DonorF_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_non_DonorA_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_non_DonorB_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_non_DonorC_bulkRNAseq.csv.gz",
+   "GSE314342_Th1Th2_validation_Diff089_non_DonorF_bulkRNAseq.csv.gz"
+  ]
+ },
+ "path1_ok": false,
+ "chosen_path": "path2_fallback_existing_caches",
+ "inventory": {
+  "by_donors_cache": {
+   "path": "/home/sine/oa35/02_data/cache/by_donors_cache.npz",
+   "size_gb": 9.64,
+   "n_pairs": 6,
+   "pairs": {
+    "CE0006864_CE0008162": {
+     "log_fc_shape": [
+      4880,
+      10273
+     ],
+     "conditions": {
+      "Rest": 1584,
+      "Stim48hr": 1602,
+      "Stim8hr": 1694
+     },
+     "n_genes": 10273
+    },
+    "CE0006864_CE0008678": {
+     "log_fc_shape": [
+      4880,
+      10273
+     ],
+     "conditions": {
+      "Rest": 1584,
+      "Stim48hr": 1602,
+      "Stim8hr": 1694
+     },
+     "n_genes": 10273
+    },
+    "CE0006864_CE0010866": {
+     "log_fc_shape": [
+      4880,
+      10273
+     ],
+     "conditions": {
+      "Rest": 1584,
+      "Stim48hr": 1602,
+      "Stim8hr": 1694
+     },
+     "n_genes": 10273
+    },
+    "CE0008162_CE0008678": {
+     "log_fc_shape": [
+      4879,
+      10273
+     ],
+     "conditions": {
+      "Rest": 1584,
+      "Stim48hr": 1601,
+      "Stim8hr": 1694
+     },
+     "n_genes": 10273
+    },
+    "CE0008162_CE0010866": {
+     "log_fc_shape": [
+      4880,
+      10273
+     ],
+     "conditions": {
+      "Rest": 1584,
+      "Stim48hr": 1602,
+      "Stim8hr": 1694
+     },
+     "n_genes": 10273
+    },
+    "CE0008678_CE0010866": {
+     "log_fc_shape": [
+      4880,
+      10273
+     ],
+     "conditions": {
+      "Rest": 1584,
+      "Stim48hr": 1602,
+      "Stim8hr": 1694
+     },
+     "n_genes": 10273
+    }
+   },
+   "keys_head": [
+    "CE0006864_CE0008162__log_fc",
+    "CE0006864_CE0008162__adj_p_value",
+    "CE0006864_CE0008162__lfcSE",
+    "CE0006864_CE0008162__baseMean",
+    "CE0006864_CE0008162__target_condition",
+    "CE0006864_CE0008162__target_contrast",
+    "CE0006864_CE0008162__target_contrast_gene_name",
+    "CE0006864_CE0008162__culture_condition",
+    "CE0006864_CE0008162__n_cells_target",
+    "CE0006864_CE0008162__n_guides",
+    "CE0006864_CE0008162__target_baseMean",
+    "CE0006864_CE0008162__n_total_de_genes"
+   ],
+   "n_keys": 102
+  },
+  "donor_pair_consistency": "/home/sine/oa35/07_results/R8_01R/03_CD4_SCREEN/CD4_DONOR_PAIR_CONSISTENCY.parquet",
+  "guide_concordance": "/home/sine/oa35/07_results/R8_01R/03_CD4_SCREEN/CD4_GUIDE_CONCORDANCE.parquet",
+  "proA_responses": true,
+  "panels": {
+   "freimer": {
+    "Y2": [
+     3,
+     22,
+     5116
+    ]
+   },
+   "gse271788": true,
+   "gse218985": true,
+   "gse278572": {
+    "cells": true,
+    "n_cells": 133149,
+    "hto_channels": 4
+   },
+   "jurkat": {
+    "scmageck_glsplit": true,
+    "n_targets": 5083
+   }
+  }
+ },
+ "deviation": "path 2 fallback: by-donor h5mu not reachable on GEO FTP (404 / not listed); existing caches used"
+}

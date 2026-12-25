@@ -1,0 +1,831 @@
+{
+ "meta": {
+  "script": "03_lomo_ablation.py",
+  "git_hash": "019d798490f789f2eca6066e8fc2122659b11d02",
+  "prereg_sha256": "71f54b9a354044192aedf7e56aa9e1e051347f6ed8fd23ebd27406d43f7caf32",
+  "seed": 20261223,
+  "inputs": [
+   {
+    "path": "/home/sine/ProB/01_data/derived/screen_logfc_5116.npy",
+    "size": 695428240,
+    "md5": "c66fc70bbc8867442db6e0980769f7fb",
+    "sha16": "29ba7bfc0aa18bca"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/screen_logfc_5116_meta.npz",
+    "size": 1101845,
+    "md5": "8fed540a302963bc94665d917dcf18f1",
+    "sha16": "ab149180f1086b45"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/arrays.npz",
+    "size": 5238758,
+    "md5": "1f5db5386c6a3149025b1877d7083e07",
+    "sha16": "e4f6d2b85c1b9f96"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_MODULES_V2.parquet",
+    "size": 176841,
+    "md5": "24fc0baf3519ad9a7c522d83a886cd40",
+    "sha16": "3ba6965ef4219299"
+   },
+   {
+    "path": "/home/sine/ProB/04_results/tables/v11b/FROZEN_v11b_standards/FROZEN_MANIFEST.json",
+    "size": 5323,
+    "md5": "6810418bc46444ce27ad326156ccd7a6",
+    "sha16": "7cb448bee9071016"
+   }
+  ],
+  "runtime_s": 38.6,
+  "definitions_version": "v11.0",
+  "alpha": 1.0
+ },
+ "design": {
+  "basis": "SoundLife V2 10 modules",
+  "alpha": 1.0,
+  "n_modules": 10,
+  "suite1_cima_train": [
+   "OneK1K/Yazar2022",
+   "GSE78840/Kasela2017",
+   "SoundLife"
+  ],
+  "suite4_driver_test": "tcell|driver_vs_bg",
+  "note": "Post-hoc mechanism attribution only; never fed back into any predictor. Cross-cohort stability rbar is computed from module-restricted signature scores across the 4 cohorts (the literal rank-one module score A(q q^T w_c) has degenerate +/-1 cross-cohort correlations; recorded metric is the meaningful module-restricted score correlation)."
+ },
+ "full_v2": {
+  "suite1_cima_rho": {
+   "Rest": 0.2093,
+   "Stim8hr": 0.1275,
+   "Stim48hr": 0.1659
+  },
+  "suite1_cima_mean3": 0.1676,
+  "driver": {
+   "Rest": {
+    "auroc": 0.6557,
+    "partial_auroc": 0.6386
+   },
+   "Stim8hr": {
+    "auroc": 0.5624,
+    "partial_auroc": 0.5416
+   },
+   "Stim48hr": {
+    "auroc": 0.6361,
+    "partial_auroc": 0.6328
+   }
+  }
+ },
+ "modules": [
+  {
+   "module_index": 0,
+   "module": "CD4_CD8_SHARED_DOWN",
+   "n_genes": 80,
+   "stability_by_condition": {
+    "Rest": 0.8585,
+    "Stim8hr": 0.8487,
+    "Stim48hr": 0.826
+   },
+   "rbar_stability": 0.8444,
+   "u_cohort": {
+    "OneK1K/Yazar2022": -0.2137,
+    "GSE78840/Kasela2017": -0.081,
+    "SoundLife": -0.3019,
+    "CIMA/Yin2026": -0.2461
+   },
+   "soundlife_exclusive_ratio": 1.6749
+  },
+  {
+   "module_index": 1,
+   "module": "CD4_CD8_SHARED_UP",
+   "n_genes": 64,
+   "stability_by_condition": {
+    "Rest": 0.7309,
+    "Stim8hr": 0.7715,
+    "Stim48hr": 0.782
+   },
+   "rbar_stability": 0.7615,
+   "u_cohort": {
+    "OneK1K/Yazar2022": 0.2265,
+    "GSE78840/Kasela2017": 0.0507,
+    "SoundLife": 0.2166,
+    "CIMA/Yin2026": 0.1456
+   },
+   "soundlife_exclusive_ratio": 1.5365
+  },
+  {
+   "module_index": 2,
+   "module": "CD4_MEMORY_DOWN",
+   "n_genes": 115,
+   "stability_by_condition": {
+    "Rest": 0.8055,
+    "Stim8hr": 0.7806,
+    "Stim48hr": 0.7683
+   },
+   "rbar_stability": 0.7848,
+   "u_cohort": {
+    "OneK1K/Yazar2022": -0.1683,
+    "GSE78840/Kasela2017": -0.1081,
+    "SoundLife": -0.245,
+    "CIMA/Yin2026": -0.0248
+   },
+   "soundlife_exclusive_ratio": 2.4405
+  },
+  {
+   "module_index": 3,
+   "module": "CD4_MEMORY_UP",
+   "n_genes": 70,
+   "stability_by_condition": {
+    "Rest": 0.7508,
+    "Stim8hr": 0.7019,
+    "Stim48hr": 0.7156
+   },
+   "rbar_stability": 0.7228,
+   "u_cohort": {
+    "OneK1K/Yazar2022": 0.2365,
+    "GSE78840/Kasela2017": 0.0591,
+    "SoundLife": 0.193,
+    "CIMA/Yin2026": 0.0588
+   },
+   "soundlife_exclusive_ratio": 1.6343
+  },
+  {
+   "module_index": 4,
+   "module": "CD4_NAIVE_DOWN",
+   "n_genes": 93,
+   "stability_by_condition": {
+    "Rest": 0.8538,
+    "Stim8hr": 0.8564,
+    "Stim48hr": 0.8267
+   },
+   "rbar_stability": 0.8456,
+   "u_cohort": {
+    "OneK1K/Yazar2022": -0.2405,
+    "GSE78840/Kasela2017": -0.0886,
+    "SoundLife": -0.3434,
+    "CIMA/Yin2026": -0.2433
+   },
+   "soundlife_exclusive_ratio": 1.7999
+  },
+  {
+   "module_index": 5,
+   "module": "CD4_NAIVE_UP",
+   "n_genes": 99,
+   "stability_by_condition": {
+    "Rest": 0.5278,
+    "Stim8hr": 0.539,
+    "Stim48hr": 0.5573
+   },
+   "rbar_stability": 0.5414,
+   "u_cohort": {
+    "OneK1K/Yazar2022": 0.2453,
+    "GSE78840/Kasela2017": 0.0515,
+    "SoundLife": 0.2474,
+    "CIMA/Yin2026": 0.2143
+   },
+   "soundlife_exclusive_ratio": 1.4524
+  },
+  {
+   "module_index": 6,
+   "module": "CD4_SPECIFIC_DOWN",
+   "n_genes": 112,
+   "stability_by_condition": {
+    "Rest": 0.7921,
+    "Stim8hr": 0.7916,
+    "Stim48hr": 0.7672
+   },
+   "rbar_stability": 0.7836,
+   "u_cohort": {
+    "OneK1K/Yazar2022": -0.1562,
+    "GSE78840/Kasela2017": -0.0673,
+    "SoundLife": -0.1918,
+    "CIMA/Yin2026": -0.0702
+   },
+   "soundlife_exclusive_ratio": 1.9599
+  },
+  {
+   "module_index": 7,
+   "module": "CD4_SPECIFIC_UP",
+   "n_genes": 44,
+   "stability_by_condition": {
+    "Rest": 0.5154,
+    "Stim8hr": 0.4046,
+    "Stim48hr": 0.393
+   },
+   "rbar_stability": 0.4377,
+   "u_cohort": {
+    "OneK1K/Yazar2022": 0.195,
+    "GSE78840/Kasela2017": 0.0195,
+    "SoundLife": 0.1581,
+    "CIMA/Yin2026": 0.0591
+   },
+   "soundlife_exclusive_ratio": 1.734
+  },
+  {
+   "module_index": 8,
+   "module": "CD8_SPECIFIC_DOWN",
+   "n_genes": 71,
+   "stability_by_condition": {
+    "Rest": 0.2853,
+    "Stim8hr": 0.3004,
+    "Stim48hr": 0.2836
+   },
+   "rbar_stability": 0.2898,
+   "u_cohort": {
+    "OneK1K/Yazar2022": -0.0406,
+    "GSE78840/Kasela2017": -0.0104,
+    "SoundLife": -0.0983,
+    "CIMA/Yin2026": -0.1405
+   },
+   "soundlife_exclusive_ratio": 1.5404
+  },
+  {
+   "module_index": 9,
+   "module": "CD8_SPECIFIC_UP",
+   "n_genes": 126,
+   "stability_by_condition": {
+    "Rest": 0.415,
+    "Stim8hr": 0.5963,
+    "Stim48hr": 0.5953
+   },
+   "rbar_stability": 0.5355,
+   "u_cohort": {
+    "OneK1K/Yazar2022": 0.1139,
+    "GSE78840/Kasela2017": 0.028,
+    "SoundLife": 0.1184,
+    "CIMA/Yin2026": 0.228
+   },
+   "soundlife_exclusive_ratio": 0.9603
+  }
+ ],
+ "lomo": [
+  {
+   "module_index": 0,
+   "module": "CD4_CD8_SHARED_DOWN",
+   "n_genes": 80,
+   "suite1_cima_rho": {
+    "Rest": 0.1543,
+    "Stim8hr": 0.082,
+    "Stim48hr": 0.125
+   },
+   "suite1_cima_mean3": 0.1204,
+   "delta_cima_by_condition": {
+    "Rest": -0.055,
+    "Stim8hr": -0.0455,
+    "Stim48hr": -0.0409
+   },
+   "delta_cima_mean3": -0.0472,
+   "driver": {
+    "Rest": {
+     "auroc": 0.623,
+     "partial_auroc": 0.6052
+    },
+    "Stim8hr": {
+     "auroc": 0.5406,
+     "partial_auroc": 0.5146
+    },
+    "Stim48hr": {
+     "auroc": 0.6249,
+     "partial_auroc": 0.6214
+    }
+   },
+   "driver_delta": {
+    "Rest": -0.0327,
+    "Stim8hr": -0.0218,
+    "Stim48hr": -0.0112
+   },
+   "driver_delta_stim8hr": -0.0218,
+   "driver_partial_delta_stim8hr": -0.027,
+   "rbar_stability": 0.8444,
+   "soundlife_exclusive_ratio": 1.6749
+  },
+  {
+   "module_index": 1,
+   "module": "CD4_CD8_SHARED_UP",
+   "n_genes": 64,
+   "suite1_cima_rho": {
+    "Rest": 0.1956,
+    "Stim8hr": 0.1151,
+    "Stim48hr": 0.1362
+   },
+   "suite1_cima_mean3": 0.149,
+   "delta_cima_by_condition": {
+    "Rest": -0.0137,
+    "Stim8hr": -0.0124,
+    "Stim48hr": -0.0297
+   },
+   "delta_cima_mean3": -0.0186,
+   "driver": {
+    "Rest": {
+     "auroc": 0.656,
+     "partial_auroc": 0.6451
+    },
+    "Stim8hr": {
+     "auroc": 0.5532,
+     "partial_auroc": 0.5314
+    },
+    "Stim48hr": {
+     "auroc": 0.6117,
+     "partial_auroc": 0.6043
+    }
+   },
+   "driver_delta": {
+    "Rest": 0.0003,
+    "Stim8hr": -0.0092,
+    "Stim48hr": -0.0244
+   },
+   "driver_delta_stim8hr": -0.0092,
+   "driver_partial_delta_stim8hr": -0.0102,
+   "rbar_stability": 0.7615,
+   "soundlife_exclusive_ratio": 1.5365
+  },
+  {
+   "module_index": 2,
+   "module": "CD4_MEMORY_DOWN",
+   "n_genes": 115,
+   "suite1_cima_rho": {
+    "Rest": 0.2851,
+    "Stim8hr": 0.1989,
+    "Stim48hr": 0.2484
+   },
+   "suite1_cima_mean3": 0.2441,
+   "delta_cima_by_condition": {
+    "Rest": 0.0758,
+    "Stim8hr": 0.0714,
+    "Stim48hr": 0.0825
+   },
+   "delta_cima_mean3": 0.0765,
+   "driver": {
+    "Rest": {
+     "auroc": 0.6534,
+     "partial_auroc": 0.6365
+    },
+    "Stim8hr": {
+     "auroc": 0.5618,
+     "partial_auroc": 0.5499
+    },
+    "Stim48hr": {
+     "auroc": 0.6443,
+     "partial_auroc": 0.646
+    }
+   },
+   "driver_delta": {
+    "Rest": -0.0023,
+    "Stim8hr": -0.0006,
+    "Stim48hr": 0.0082
+   },
+   "driver_delta_stim8hr": -0.0006,
+   "driver_partial_delta_stim8hr": 0.0083,
+   "rbar_stability": 0.7848,
+   "soundlife_exclusive_ratio": 2.4405
+  },
+  {
+   "module_index": 3,
+   "module": "CD4_MEMORY_UP",
+   "n_genes": 70,
+   "suite1_cima_rho": {
+    "Rest": 0.2518,
+    "Stim8hr": 0.1261,
+    "Stim48hr": 0.177
+   },
+   "suite1_cima_mean3": 0.185,
+   "delta_cima_by_condition": {
+    "Rest": 0.0425,
+    "Stim8hr": -0.0014,
+    "Stim48hr": 0.0111
+   },
+   "delta_cima_mean3": 0.0174,
+   "driver": {
+    "Rest": {
+     "auroc": 0.6549,
+     "partial_auroc": 0.6392
+    },
+    "Stim8hr": {
+     "auroc": 0.5628,
+     "partial_auroc": 0.5359
+    },
+    "Stim48hr": {
+     "auroc": 0.6401,
+     "partial_auroc": 0.6353
+    }
+   },
+   "driver_delta": {
+    "Rest": -0.0008,
+    "Stim8hr": 0.0004,
+    "Stim48hr": 0.004
+   },
+   "driver_delta_stim8hr": 0.0004,
+   "driver_partial_delta_stim8hr": -0.0057,
+   "rbar_stability": 0.7228,
+   "soundlife_exclusive_ratio": 1.6343
+  },
+  {
+   "module_index": 4,
+   "module": "CD4_NAIVE_DOWN",
+   "n_genes": 93,
+   "suite1_cima_rho": {
+    "Rest": 0.2349,
+    "Stim8hr": 0.165,
+    "Stim48hr": 0.1959
+   },
+   "suite1_cima_mean3": 0.1986,
+   "delta_cima_by_condition": {
+    "Rest": 0.0256,
+    "Stim8hr": 0.0375,
+    "Stim48hr": 0.03
+   },
+   "delta_cima_mean3": 0.031,
+   "driver": {
+    "Rest": {
+     "auroc": 0.6813,
+     "partial_auroc": 0.6649
+    },
+    "Stim8hr": {
+     "auroc": 0.585,
+     "partial_auroc": 0.57
+    },
+    "Stim48hr": {
+     "auroc": 0.6416,
+     "partial_auroc": 0.6395
+    }
+   },
+   "driver_delta": {
+    "Rest": 0.0256,
+    "Stim8hr": 0.0226,
+    "Stim48hr": 0.0055
+   },
+   "driver_delta_stim8hr": 0.0226,
+   "driver_partial_delta_stim8hr": 0.0284,
+   "rbar_stability": 0.8456,
+   "soundlife_exclusive_ratio": 1.7999
+  },
+  {
+   "module_index": 5,
+   "module": "CD4_NAIVE_UP",
+   "n_genes": 99,
+   "suite1_cima_rho": {
+    "Rest": 0.189,
+    "Stim8hr": 0.1159,
+    "Stim48hr": 0.1428
+   },
+   "suite1_cima_mean3": 0.1492,
+   "delta_cima_by_condition": {
+    "Rest": -0.0203,
+    "Stim8hr": -0.0116,
+    "Stim48hr": -0.0231
+   },
+   "delta_cima_mean3": -0.0184,
+   "driver": {
+    "Rest": {
+     "auroc": 0.6585,
+     "partial_auroc": 0.6407
+    },
+    "Stim8hr": {
+     "auroc": 0.5674,
+     "partial_auroc": 0.5438
+    },
+    "Stim48hr": {
+     "auroc": 0.665,
+     "partial_auroc": 0.6599
+    }
+   },
+   "driver_delta": {
+    "Rest": 0.0028,
+    "Stim8hr": 0.005,
+    "Stim48hr": 0.0289
+   },
+   "driver_delta_stim8hr": 0.005,
+   "driver_partial_delta_stim8hr": 0.0022,
+   "rbar_stability": 0.5414,
+   "soundlife_exclusive_ratio": 1.4524
+  },
+  {
+   "module_index": 6,
+   "module": "CD4_SPECIFIC_DOWN",
+   "n_genes": 112,
+   "suite1_cima_rho": {
+    "Rest": 0.214,
+    "Stim8hr": 0.1425,
+    "Stim48hr": 0.1913
+   },
+   "suite1_cima_mean3": 0.1826,
+   "delta_cima_by_condition": {
+    "Rest": 0.0047,
+    "Stim8hr": 0.015,
+    "Stim48hr": 0.0254
+   },
+   "delta_cima_mean3": 0.015,
+   "driver": {
+    "Rest": {
+     "auroc": 0.6603,
+     "partial_auroc": 0.6397
+    },
+    "Stim8hr": {
+     "auroc": 0.5686,
+     "partial_auroc": 0.551
+    },
+    "Stim48hr": {
+     "auroc": 0.6431,
+     "partial_auroc": 0.6435
+    }
+   },
+   "driver_delta": {
+    "Rest": 0.0046,
+    "Stim8hr": 0.0062,
+    "Stim48hr": 0.007
+   },
+   "driver_delta_stim8hr": 0.0062,
+   "driver_partial_delta_stim8hr": 0.0094,
+   "rbar_stability": 0.7836,
+   "soundlife_exclusive_ratio": 1.9599
+  },
+  {
+   "module_index": 7,
+   "module": "CD4_SPECIFIC_UP",
+   "n_genes": 44,
+   "suite1_cima_rho": {
+    "Rest": 0.2246,
+    "Stim8hr": 0.1346,
+    "Stim48hr": 0.1735
+   },
+   "suite1_cima_mean3": 0.1776,
+   "delta_cima_by_condition": {
+    "Rest": 0.0153,
+    "Stim8hr": 0.0071,
+    "Stim48hr": 0.0076
+   },
+   "delta_cima_mean3": 0.01,
+   "driver": {
+    "Rest": {
+     "auroc": 0.6552,
+     "partial_auroc": 0.6361
+    },
+    "Stim8hr": {
+     "auroc": 0.5662,
+     "partial_auroc": 0.5457
+    },
+    "Stim48hr": {
+     "auroc": 0.6286,
+     "partial_auroc": 0.6245
+    }
+   },
+   "driver_delta": {
+    "Rest": -0.0005,
+    "Stim8hr": 0.0038,
+    "Stim48hr": -0.0075
+   },
+   "driver_delta_stim8hr": 0.0038,
+   "driver_partial_delta_stim8hr": 0.0041,
+   "rbar_stability": 0.4377,
+   "soundlife_exclusive_ratio": 1.734
+  },
+  {
+   "module_index": 8,
+   "module": "CD8_SPECIFIC_DOWN",
+   "n_genes": 71,
+   "suite1_cima_rho": {
+    "Rest": 0.1581,
+    "Stim8hr": 0.1051,
+    "Stim48hr": 0.1499
+   },
+   "suite1_cima_mean3": 0.1377,
+   "delta_cima_by_condition": {
+    "Rest": -0.0512,
+    "Stim8hr": -0.0224,
+    "Stim48hr": -0.016
+   },
+   "delta_cima_mean3": -0.0299,
+   "driver": {
+    "Rest": {
+     "auroc": 0.6425,
+     "partial_auroc": 0.6297
+    },
+    "Stim8hr": {
+     "auroc": 0.557,
+     "partial_auroc": 0.5422
+    },
+    "Stim48hr": {
+     "auroc": 0.6144,
+     "partial_auroc": 0.6174
+    }
+   },
+   "driver_delta": {
+    "Rest": -0.0132,
+    "Stim8hr": -0.0054,
+    "Stim48hr": -0.0217
+   },
+   "driver_delta_stim8hr": -0.0054,
+   "driver_partial_delta_stim8hr": 0.0006,
+   "rbar_stability": 0.2898,
+   "soundlife_exclusive_ratio": 1.5404
+  },
+  {
+   "module_index": 9,
+   "module": "CD8_SPECIFIC_UP",
+   "n_genes": 126,
+   "suite1_cima_rho": {
+    "Rest": 0.1378,
+    "Stim8hr": 0.0557,
+    "Stim48hr": 0.0808
+   },
+   "suite1_cima_mean3": 0.0914,
+   "delta_cima_by_condition": {
+    "Rest": -0.0715,
+    "Stim8hr": -0.0718,
+    "Stim48hr": -0.0851
+   },
+   "delta_cima_mean3": -0.0762,
+   "driver": {
+    "Rest": {
+     "auroc": 0.6426,
+     "partial_auroc": 0.6256
+    },
+    "Stim8hr": {
+     "auroc": 0.5368,
+     "partial_auroc": 0.503
+    },
+    "Stim48hr": {
+     "auroc": 0.5995,
+     "partial_auroc": 0.585
+    }
+   },
+   "driver_delta": {
+    "Rest": -0.0131,
+    "Stim8hr": -0.0256,
+    "Stim48hr": -0.0366
+   },
+   "driver_delta_stim8hr": -0.0256,
+   "driver_partial_delta_stim8hr": -0.0386,
+   "rbar_stability": 0.5355,
+   "soundlife_exclusive_ratio": 0.9603
+  }
+ ],
+ "rankings": {
+  "by_delta_cima_mean3": [
+   [
+    "CD4_MEMORY_DOWN",
+    0.0765
+   ],
+   [
+    "CD4_NAIVE_DOWN",
+    0.031
+   ],
+   [
+    "CD4_MEMORY_UP",
+    0.0174
+   ],
+   [
+    "CD4_SPECIFIC_DOWN",
+    0.015
+   ],
+   [
+    "CD4_SPECIFIC_UP",
+    0.01
+   ],
+   [
+    "CD4_NAIVE_UP",
+    -0.0184
+   ],
+   [
+    "CD4_CD8_SHARED_UP",
+    -0.0186
+   ],
+   [
+    "CD8_SPECIFIC_DOWN",
+    -0.0299
+   ],
+   [
+    "CD4_CD8_SHARED_DOWN",
+    -0.0472
+   ],
+   [
+    "CD8_SPECIFIC_UP",
+    -0.0762
+   ]
+  ],
+  "by_driver_delta_stim8hr": [
+   [
+    "CD4_NAIVE_DOWN",
+    0.0226
+   ],
+   [
+    "CD4_SPECIFIC_DOWN",
+    0.0062
+   ],
+   [
+    "CD4_NAIVE_UP",
+    0.005
+   ],
+   [
+    "CD4_SPECIFIC_UP",
+    0.0038
+   ],
+   [
+    "CD4_MEMORY_UP",
+    0.0004
+   ],
+   [
+    "CD4_MEMORY_DOWN",
+    -0.0006
+   ],
+   [
+    "CD8_SPECIFIC_DOWN",
+    -0.0054
+   ],
+   [
+    "CD4_CD8_SHARED_UP",
+    -0.0092
+   ],
+   [
+    "CD4_CD8_SHARED_DOWN",
+    -0.0218
+   ],
+   [
+    "CD8_SPECIFIC_UP",
+    -0.0256
+   ]
+  ],
+  "by_rbar_stability": [
+   [
+    "CD8_SPECIFIC_DOWN",
+    0.2898
+   ],
+   [
+    "CD4_SPECIFIC_UP",
+    0.4377
+   ],
+   [
+    "CD8_SPECIFIC_UP",
+    0.5355
+   ],
+   [
+    "CD4_NAIVE_UP",
+    0.5414
+   ],
+   [
+    "CD4_MEMORY_UP",
+    0.7228
+   ],
+   [
+    "CD4_CD8_SHARED_UP",
+    0.7615
+   ],
+   [
+    "CD4_SPECIFIC_DOWN",
+    0.7836
+   ],
+   [
+    "CD4_MEMORY_DOWN",
+    0.7848
+   ],
+   [
+    "CD4_CD8_SHARED_DOWN",
+    0.8444
+   ],
+   [
+    "CD4_NAIVE_DOWN",
+    0.8456
+   ]
+  ],
+  "by_soundlife_exclusive": [
+   [
+    "CD4_MEMORY_DOWN",
+    2.4405
+   ],
+   [
+    "CD4_SPECIFIC_DOWN",
+    1.9599
+   ],
+   [
+    "CD4_NAIVE_DOWN",
+    1.7999
+   ],
+   [
+    "CD4_SPECIFIC_UP",
+    1.734
+   ],
+   [
+    "CD4_CD8_SHARED_DOWN",
+    1.6749
+   ],
+   [
+    "CD4_MEMORY_UP",
+    1.6343
+   ],
+   [
+    "CD8_SPECIFIC_DOWN",
+    1.5404
+   ],
+   [
+    "CD4_CD8_SHARED_UP",
+    1.5365
+   ],
+   [
+    "CD4_NAIVE_UP",
+    1.4524
+   ],
+   [
+    "CD8_SPECIFIC_UP",
+    0.9603
+   ]
+  ]
+ }
+}

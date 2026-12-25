@@ -1,0 +1,668 @@
+{
+  "meta": {
+    "seed": 20261225,
+    "nperm": 1000,
+    "nboot": 10000,
+    "B_grid": [
+      1,
+      5,
+      10,
+      25,
+      50
+    ]
+  },
+  "part1_hb_bin_scan": {
+    "B1": {
+      "B": 1,
+      "K2_mean3": 0.6645,
+      "K5_mean3": 0.7453,
+      "LOCO_mix_mean3": 0.5445,
+      "LOCO_unif_mean3": 0.571,
+      "Driver_30g_mean3": 0.6792,
+      "Driver_30g_n_sig": 3,
+      "Arce_108g_mean3": 0.629,
+      "Arce_108g_n_sig": 3,
+      "pos_controls_mean3": {
+        "Activation": 0.3995,
+        "IFN": 0.8808,
+        "Naive_Memory": 0.4882,
+        "Th2_Th1": 0.7996
+      }
+    },
+    "B5": {
+      "B": 5,
+      "K2_mean3": 0.7038,
+      "K5_mean3": 0.7743,
+      "LOCO_mix_mean3": 0.5578,
+      "LOCO_unif_mean3": 0.5838,
+      "Driver_30g_mean3": 0.6802,
+      "Driver_30g_n_sig": 3,
+      "Arce_108g_mean3": 0.6303,
+      "Arce_108g_n_sig": 3,
+      "pos_controls_mean3": {
+        "Activation": 0.3829,
+        "IFN": 0.8758,
+        "Naive_Memory": 0.4666,
+        "Th2_Th1": 0.7977
+      }
+    },
+    "B10": {
+      "B": 10,
+      "K2_mean3": 0.7074,
+      "K5_mean3": 0.777,
+      "LOCO_mix_mean3": 0.5593,
+      "LOCO_unif_mean3": 0.5858,
+      "Driver_30g_mean3": 0.68,
+      "Driver_30g_n_sig": 3,
+      "Arce_108g_mean3": 0.6303,
+      "Arce_108g_n_sig": 3,
+      "pos_controls_mean3": {
+        "Activation": 0.3852,
+        "IFN": 0.8743,
+        "Naive_Memory": 0.471,
+        "Th2_Th1": 0.7994
+      }
+    },
+    "B25": {
+      "B": 25,
+      "K2_mean3": 0.7067,
+      "K5_mean3": 0.7768,
+      "LOCO_mix_mean3": 0.5592,
+      "LOCO_unif_mean3": 0.5861,
+      "Driver_30g_mean3": 0.6812,
+      "Driver_30g_n_sig": 3,
+      "Arce_108g_mean3": 0.6303,
+      "Arce_108g_n_sig": 3,
+      "pos_controls_mean3": {
+        "Activation": 0.3816,
+        "IFN": 0.8716,
+        "Naive_Memory": 0.4816,
+        "Th2_Th1": 0.7994
+      }
+    },
+    "B50": {
+      "B": 50,
+      "K2_mean3": 0.7077,
+      "K5_mean3": 0.7773,
+      "LOCO_mix_mean3": 0.5592,
+      "LOCO_unif_mean3": 0.5858,
+      "Driver_30g_mean3": 0.6819,
+      "Driver_30g_n_sig": 3,
+      "Arce_108g_mean3": 0.6293,
+      "Arce_108g_n_sig": 3,
+      "pos_controls_mean3": {
+        "Activation": 0.3805,
+        "IFN": 0.8737,
+        "Naive_Memory": 0.484,
+        "Th2_Th1": 0.7988
+      }
+    }
+  },
+  "part2_hb_minus_h1_uncertainty": {
+    "LOCO_mix_11c_mean3": {
+      "K": 11,
+      "mean_diff": 0.0147,
+      "n_improved": 10,
+      "jackknife_se": 0.0033,
+      "jackknife_ci95": [
+        0.0082,
+        0.0211
+      ],
+      "boot_ci95": [
+        0.0084,
+        0.0207
+      ],
+      "boot_p1": 0.0001,
+      "exact_sign_p1": 0.00098,
+      "paired_t_p1": 0.0006,
+      "per_unit_diffs": [
+        0.0257,
+        0.0324,
+        0.0254,
+        0.0031,
+        0.0092,
+        0.0158,
+        -0.003,
+        0.0174,
+        0.0183,
+        0.0032,
+        0.0136
+      ]
+    },
+    "LOCO_unif_8c_mean3": {
+      "K": 8,
+      "mean_diff": 0.0152,
+      "n_improved": 5,
+      "jackknife_se": 0.009,
+      "jackknife_ci95": [
+        -0.0024,
+        0.0328
+      ],
+      "boot_ci95": [
+        -0.0,
+        0.0329
+      ],
+      "boot_p1": 0.0253,
+      "exact_sign_p1": 0.11328,
+      "paired_t_p1": 0.0672,
+      "per_unit_diffs": [
+        0.0464,
+        0.043,
+        0.0,
+        0.0012,
+        -0.0014,
+        -0.0101,
+        -0.0047,
+        0.0471
+      ]
+    },
+    "K5_100splits_mean3": {
+      "K": 100,
+      "mean_diff": 0.0314,
+      "n_improved": 80,
+      "jackknife_se": 0.004,
+      "jackknife_ci95": [
+        0.0237,
+        0.0392
+      ],
+      "boot_ci95": [
+        0.024,
+        0.0394
+      ],
+      "boot_p1": 0.0001,
+      "exact_sign_p1": 0.0001,
+      "paired_t_p1": 0.0,
+      "per_unit_diffs": [
+        0.1005,
+        0.0967,
+        0.1093,
+        0.0212,
+        -0.005,
+        0.0997,
+        0.035,
+        0.021,
+        0.0195,
+        -0.004,
+        -0.0043,
+        0.0485,
+        -0.0042,
+        -0.005,
+        0.1269,
+        0.0252,
+        -0.0094,
+        0.0088,
+        0.0158,
+        0.0041,
+        0.0019,
+        0.0498,
+        0.0098,
+        0.0474,
+        0.1155,
+        0.0418,
+        -0.0058,
+        0.0428,
+        0.0794,
+        -0.0008,
+        -0.0102,
+        0.0396,
+        0.0633,
+        0.0083,
+        0.097,
+        0.0006,
+        0.0794,
+        0.0069,
+        -0.0094,
+        0.036,
+        0.0421,
+        0.1363,
+        0.0882,
+        0.0119,
+        0.0103,
+        0.0041,
+        0.0747,
+        0.1235,
+        0.0312,
+        0.0031,
+        0.0182,
+        0.0231,
+        0.0376,
+        -0.007,
+        -0.0017,
+        0.0162,
+        0.0101,
+        0.0064,
+        0.1269,
+        0.0092,
+        0.0175,
+        0.065,
+        0.0043,
+        0.1296,
+        -0.0168,
+        0.0044,
+        -0.004,
+        0.059,
+        0.0462,
+        0.0283,
+        -0.0008,
+        0.0119,
+        -0.0058,
+        0.0666,
+        -0.0092,
+        0.0028,
+        0.0144,
+        0.009,
+        0.0186,
+        0.0069,
+        0.0186,
+        0.0002,
+        0.0235,
+        0.1235,
+        -0.0047,
+        0.0083,
+        0.0069,
+        0.0047,
+        -0.0013,
+        0.0453,
+        0.0101,
+        -0.0092,
+        0.0001,
+        0.0157,
+        0.0345,
+        0.0758,
+        0.0318,
+        0.015,
+        0.066,
+        0.0729
+      ]
+    },
+    "LOCO_mix_by_cond": {
+      "Rest": {
+        "K": 11,
+        "mean_diff": 0.0203,
+        "n_improved": 11,
+        "jackknife_se": 0.0034,
+        "jackknife_ci95": [
+          0.0136,
+          0.027
+        ],
+        "boot_ci95": [
+          0.0139,
+          0.0267
+        ],
+        "boot_p1": 0.0001,
+        "exact_sign_p1": 0.00049,
+        "paired_t_p1": 7e-05,
+        "per_unit_diffs": [
+          0.021,
+          0.0352,
+          0.0182,
+          0.0126,
+          0.0143,
+          0.0291,
+          0.0047,
+          0.0341,
+          0.035,
+          0.0085,
+          0.0106
+        ]
+      },
+      "Stim8hr": {
+        "K": 11,
+        "mean_diff": 0.0146,
+        "n_improved": 10,
+        "jackknife_se": 0.0035,
+        "jackknife_ci95": [
+          0.0078,
+          0.0215
+        ],
+        "boot_ci95": [
+          0.0081,
+          0.0211
+        ],
+        "boot_p1": 0.0001,
+        "exact_sign_p1": 0.00195,
+        "paired_t_p1": 0.00094,
+        "per_unit_diffs": [
+          0.0252,
+          0.0337,
+          0.0243,
+          0.0024,
+          0.004,
+          0.0127,
+          -0.0043,
+          0.0192,
+          0.0219,
+          0.0058,
+          0.0162
+        ]
+      },
+      "Stim48hr": {
+        "K": 11,
+        "mean_diff": 0.009,
+        "n_improved": 6,
+        "jackknife_se": 0.0047,
+        "jackknife_ci95": [
+          -0.0002,
+          0.0183
+        ],
+        "boot_ci95": [
+          0.0005,
+          0.018
+        ],
+        "boot_p1": 0.0191,
+        "exact_sign_p1": 0.04834,
+        "paired_t_p1": 0.0424,
+        "per_unit_diffs": [
+          0.0308,
+          0.0285,
+          0.0337,
+          -0.0056,
+          0.0093,
+          0.0057,
+          -0.0093,
+          -0.001,
+          -0.0019,
+          -0.0047,
+          0.014
+        ]
+      }
+    },
+    "cohorts_11_order": [
+      "[-0.00782942  0.00410976 -0.00032169 ...  0.01723389  0.00763924\n -0.00316481]",
+      "[ 0.01143035 -0.00569847 -0.00294948 ...  0.00463648 -0.02791134\n  0.00497494]",
+      "[ 0.0100676   0.00148758 -0.0051136  ...  0.02256677  0.00241037\n -0.0077054 ]",
+      "[ 0.01403219  0.00649583  0.01718615 ...  0.02089281  0.00061542\n -0.00073839]",
+      "[-0.01807663 -0.00970973  0.00671289 ... -0.00381974 -0.00641052\n -0.00269128]",
+      "[ 0.01000791 -0.00690083  0.02144557 ...  0.00151208  0.00516678\n  0.00046958]",
+      "[-0.00110208 -0.0007605  -0.00107951 ...  0.          0.\n -0.00160163]",
+      "[ 0.01152997  0.00143765 -0.00744918 ... -0.01684927 -0.01558698\n  0.02043151]",
+      "[ 0.01446597 -0.00698391 -0.00076697 ... -0.01358464 -0.0153799\n -0.00049084]",
+      "[ 0.03320393  0.01075847  0.0128813  ... -0.00617679  0.00370094\n  0.02418522]",
+      "[-0.02417373  0.00091881  0.00849138 ...  0.02265572 -0.00018348\n  0.00033991]"
+    ]
+  },
+  "part3_standardized_beta_check": {
+    "per_cohort": [
+      {
+        "cohort": "GSE78840_unif",
+        "platform": "microarray",
+        "n_donors": 200,
+        "sum_w_tstat": 6.336,
+        "sum_w_beta_std": 6.2667,
+        "sum_w_beta_raw": 9.0794,
+        "spearman_t_vs_bstd": 0.9999,
+        "cosine_t_vs_bstd": 0.9998
+      },
+      {
+        "cohort": "AIDA",
+        "platform": "scRNA-seq",
+        "n_donors": 592,
+        "sum_w_tstat": 22.0385,
+        "sum_w_beta_std": 22.6883,
+        "sum_w_beta_raw": 11.5696,
+        "spearman_t_vs_bstd": 1.0,
+        "cosine_t_vs_bstd": 0.9996
+      },
+      {
+        "cohort": "Lupus_HC",
+        "platform": "scRNA-seq",
+        "n_donors": 99,
+        "sum_w_tstat": -41.4742,
+        "sum_w_beta_std": -42.1788,
+        "sum_w_beta_raw": -44.0223,
+        "spearman_t_vs_bstd": 1.0,
+        "cosine_t_vs_bstd": 0.9987
+      },
+      {
+        "cohort": "GSE56033",
+        "platform": "microarray",
+        "n_donors": 487,
+        "sum_w_tstat": 9.1778,
+        "sum_w_beta_std": 9.104,
+        "sum_w_beta_raw": 11.7681,
+        "spearman_t_vs_bstd": 1.0,
+        "cosine_t_vs_bstd": 0.9996
+      },
+      {
+        "cohort": "GSE56580",
+        "platform": "microarray",
+        "n_donors": 214,
+        "sum_w_tstat": -13.2224,
+        "sum_w_beta_std": -13.2935,
+        "sum_w_beta_raw": -8.7843,
+        "spearman_t_vs_bstd": 1.0,
+        "cosine_t_vs_bstd": 0.9999
+      },
+      {
+        "cohort": "GSE131407",
+        "platform": "microarray",
+        "n_donors": 33,
+        "sum_w_tstat": -22.5793,
+        "sum_w_beta_std": -22.6738,
+        "sum_w_beta_raw": -15.7423,
+        "spearman_t_vs_bstd": 0.9998,
+        "cosine_t_vs_bstd": 0.9981
+      },
+      {
+        "cohort": "ImmuNexUT",
+        "platform": "bulk RNA-seq",
+        "n_donors": 79,
+        "sum_w_tstat": -9.8043,
+        "sum_w_beta_std": -10.0765,
+        "sum_w_beta_raw": -2.8896,
+        "spearman_t_vs_bstd": 1.0,
+        "cosine_t_vs_bstd": 0.9989
+      },
+      {
+        "cohort": "GSE214546",
+        "platform": "scRNA-seq",
+        "n_donors": 48,
+        "sum_w_tstat": 28.1585,
+        "sum_w_beta_std": 29.8492,
+        "sum_w_beta_raw": 25.6234,
+        "spearman_t_vs_bstd": 0.9998,
+        "cosine_t_vs_bstd": 0.9901
+      }
+    ],
+    "variants": {
+      "t_stat": {
+        "sum_w_min": -41.4742,
+        "sum_w_max": 28.1585,
+        "n_pos": 4,
+        "n_neg": 4,
+        "by_cond": {
+          "Rest": {
+            "C0_mean": 0.2626,
+            "C1_mean": 0.3832,
+            "diff_mean": 0.1206,
+            "boot_ci95": [
+              0.0086,
+              0.2666
+            ],
+            "boot_p1": 0.0174,
+            "neg_frac_C0": 0.2857,
+            "neg_frac_C1": 0.1429
+          },
+          "Stim8hr": {
+            "C0_mean": 0.1876,
+            "C1_mean": 0.3847,
+            "diff_mean": 0.1971,
+            "boot_ci95": [
+              -0.0477,
+              0.4288
+            ],
+            "boot_p1": 0.05589,
+            "neg_frac_C0": 0.2857,
+            "neg_frac_C1": 0.0
+          },
+          "Stim48hr": {
+            "C0_mean": 0.241,
+            "C1_mean": 0.4379,
+            "diff_mean": 0.1969,
+            "boot_ci95": [
+              0.0101,
+              0.3977
+            ],
+            "boot_p1": 0.0179,
+            "neg_frac_C0": 0.2857,
+            "neg_frac_C1": 0.0
+          }
+        },
+        "mean3": {
+          "C0_mean": 0.2304,
+          "C1_mean": 0.4019,
+          "diff_mean": 0.1715,
+          "boot_ci95": [
+            0.0071,
+            0.3592
+          ],
+          "boot_p1": 0.0208,
+          "neg_frac_C0": 0.2857,
+          "neg_frac_C1": 0.0
+        }
+      },
+      "beta_std": {
+        "sum_w_min": -42.1788,
+        "sum_w_max": 29.8492,
+        "n_pos": 4,
+        "n_neg": 4,
+        "by_cond": {
+          "Rest": {
+            "C0_mean": 0.2528,
+            "C1_mean": 0.3755,
+            "diff_mean": 0.1227,
+            "boot_ci95": [
+              0.0101,
+              0.2729
+            ],
+            "boot_p1": 0.0166,
+            "neg_frac_C0": 0.2857,
+            "neg_frac_C1": 0.1071
+          },
+          "Stim8hr": {
+            "C0_mean": 0.1794,
+            "C1_mean": 0.3742,
+            "diff_mean": 0.1949,
+            "boot_ci95": [
+              -0.0467,
+              0.4266
+            ],
+            "boot_p1": 0.06279,
+            "neg_frac_C0": 0.2857,
+            "neg_frac_C1": 0.0
+          },
+          "Stim48hr": {
+            "C0_mean": 0.2314,
+            "C1_mean": 0.4284,
+            "diff_mean": 0.197,
+            "boot_ci95": [
+              0.0165,
+              0.4093
+            ],
+            "boot_p1": 0.0163,
+            "neg_frac_C0": 0.2857,
+            "neg_frac_C1": 0.0
+          }
+        },
+        "mean3": {
+          "C0_mean": 0.2212,
+          "C1_mean": 0.3927,
+          "diff_mean": 0.1715,
+          "boot_ci95": [
+            0.0103,
+            0.3682
+          ],
+          "boot_p1": 0.0197,
+          "neg_frac_C0": 0.2857,
+          "neg_frac_C1": 0.0
+        }
+      },
+      "beta_raw": {
+        "sum_w_min": -44.0223,
+        "sum_w_max": 25.6234,
+        "n_pos": 4,
+        "n_neg": 4,
+        "by_cond": {
+          "Rest": {
+            "C0_mean": 0.3449,
+            "C1_mean": 0.437,
+            "diff_mean": 0.092,
+            "boot_ci95": [
+              -0.0343,
+              0.2869
+            ],
+            "boot_p1": 0.17448,
+            "neg_frac_C0": 0.1429,
+            "neg_frac_C1": 0.0
+          },
+          "Stim8hr": {
+            "C0_mean": 0.2788,
+            "C1_mean": 0.4116,
+            "diff_mean": 0.1327,
+            "boot_ci95": [
+              -0.1076,
+              0.3899
+            ],
+            "boot_p1": 0.17888,
+            "neg_frac_C0": 0.25,
+            "neg_frac_C1": 0.0
+          },
+          "Stim48hr": {
+            "C0_mean": 0.3082,
+            "C1_mean": 0.4467,
+            "diff_mean": 0.1386,
+            "boot_ci95": [
+              -0.0456,
+              0.3609
+            ],
+            "boot_p1": 0.08889,
+            "neg_frac_C0": 0.1786,
+            "neg_frac_C1": 0.0
+          }
+        },
+        "mean3": {
+          "C0_mean": 0.3107,
+          "C1_mean": 0.4318,
+          "diff_mean": 0.1211,
+          "boot_ci95": [
+            -0.0545,
+            0.3476
+          ],
+          "boot_p1": 0.14629,
+          "neg_frac_C0": 0.1786,
+          "neg_frac_C1": 0.0
+        }
+      }
+    }
+  },
+  "summary": {
+    "hb_minus_h1_loco11_mean3": 0.0147,
+    "hb_minus_h1_loco11_ci95": [
+      0.0084,
+      0.0207
+    ],
+    "hb_minus_h1_loco11_p1": 0.00098,
+    "hb_minus_h1_k5_mean3": 0.0314,
+    "hb_minus_h1_k5_ci95": [
+      0.024,
+      0.0394
+    ],
+    "beta_std_sum_w_range": [
+      -42.1788,
+      29.8492
+    ],
+    "beta_std_n_pos_neg": [
+      4,
+      4
+    ],
+    "beta_std_mean3_C0_to_C1": [
+      0.2212,
+      0.3927
+    ],
+    "beta_std_mean3_diff_ci95": [
+      0.0103,
+      0.3682
+    ],
+    "elapsed_sec": 64.8
+  }
+}

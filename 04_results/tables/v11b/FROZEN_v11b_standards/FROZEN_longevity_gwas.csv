@@ -1,0 +1,241 @@
+study,gene,table
+Timmers2019_eLife,AC006126.4,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,ALDH2,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,AP4B1-AS1,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,APOC1,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,CCHCR1,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,CEACAM19,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,CELSR2,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,CUX2,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,FES,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,FURIN,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,PMS2P3,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,PSORS1C1,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,PSRC1,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,RCCD1,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,RP11-650L12.2,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Timmers2019_eLife,SLC22A1,Supplementary file 2 SMR_eQTL SMR Prioritized Genes
+Deelen2019_NatCommun,(ANRIL),Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,(intergenic),Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,5,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,ABO,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,ANKRD20A9P,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,ANRIL,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,ASB18,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,ATXN2,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,B3GALTL,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,BEND3,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,BRAP,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,BSND,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,C1orf198,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,C20orf187,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,C5orf67,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CAPN9,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CDKN2A,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CDKN2B-AS1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CDKN2BAS,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CELSR2,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CELSR2...PSRC1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CHRNA3,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CHRNA4,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CHRNA5,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,CYP2A6,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,DPP4,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,DRB1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,EBF1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,EGLN2,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,ELOVL6,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,EPHX2,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,EXOC3L2…MARK4,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,FES,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,FOXO3,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,FPGT,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,FTH1P5,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,FTO,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,FURIN,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,GBX2,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,GRHL1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,GRIK2,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,HIST1H2BD,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,HLA-DQA1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,HLA-DRB1…HLA-DQA1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,HP,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,HTT,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,IGF2R,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,IL13,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,IL6,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,KCNK3,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,KLF6,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,LDLR,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,LPA,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,LPL,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,MAGI3,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,MC2R,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,MICA,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,MICB,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,MSANTD1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,MYOF,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,NBPF5,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,NBPF6,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,NPIPB8,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,POM121C,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,PPAP2B,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,PROX2,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,PSORS1C3,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,PSRC,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,RAD50,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,SEMA6D,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,SH2B3,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,SIAH1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,SMAD7,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,SNX29,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,TMEM18,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,TMTC2,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,TNNI3K,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,TOX,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,TRAIP,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,USP2-AS1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,USP42,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,ZC3HC1,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,ZW10,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,[x],Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,…,Supplementary Data 1 Candidate gene
+Deelen2019_NatCommun,ANKRD31,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,APOC2,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,ARL17A,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,BLOC1S1,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,BLOC1S3,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,CD3EAP,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,CRHR1,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,DMPK,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,ERCC1,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,GEMIN7,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,KANSL1,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,LRRC37A2,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,PVRL2,Supplementary Data 2 MetaXcan Gene
+Deelen2019_NatCommun,RELB,Supplementary Data 2 MetaXcan Gene
+Zenin2019_CommunBiol,AFG3L1P,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ALS2CR12,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ASXL1,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,C20orf112,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CASP8,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CDKN2B-AS,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CENPBD1,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,DEF8,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,FGFR2,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,GRM5,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,IRF4,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,KIF3B,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,LPA,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,LPAL2,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,MAP3K4,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,NOX4,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PLAGL2,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PLG,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,POFUT1,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,RCC2,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,SLC22A2,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,SLC22A3,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TCERG1L,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TCF7L2,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TM9SF4,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TOX3,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TRAK2,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TYR,MOESM13.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ACSS2,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,AFG3L1P,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,AHCY,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ALS2CR12,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ASIP,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,BPIFB9P,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,C20orf134,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,C20orf144,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CASP8,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CBFA2T2,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CDK5RAP1,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CENPBD1,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,DEF8,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,DYNLRB1,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,E2F1,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,EDEM2,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,EIF2S2,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,FAM83C,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,FAM83C-AS1,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,FGFR1OP,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,FOXP1,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,GGT7,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,GRM5,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,GSS,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,HMGB3P1,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,IRF4,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ITCH,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,MAP1LC3A,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,MMP24,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,MT1P3,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,MYH7B,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,NANOS3,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,NCOA6,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,NECAB3,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,NOX4,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PIGU,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PROCR,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PXMP4,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,RALY,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,RCC2,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,RHOU,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,RNASET2,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,SNTA1,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,STMN3,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TERT,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TGM3,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TOX3,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TP53INP2,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TRPC4AP,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TYR,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,UQCC,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ZNF341,MOESM14.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ACAD10,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ADAM1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ALDH2,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ASXL1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ATXN2,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,BRAP,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,C12orf47,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,C12orf51,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,C20orf112,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CARD9,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CCND2,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CDC123,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CDKAL1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,CUX2,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ERP29,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,FAM109A,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,GPSM1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,IL20RB,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,KIF3B,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,LINGO2,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,LPA,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,MAGI3,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,MAPKAPK5,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,MEF2C,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,NAA25,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,NCK1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PCCB,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PHTF1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PLAGL2,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PLG,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,POFUT1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,PTPN22,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,RPGRIP1L,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,RSBN1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,SH2B3,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,ST6GALNAC1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,STAG1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TCF7L2,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TM9SF4,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TMEM116,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TMEM132E,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TMEM184A,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TMEM22,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,TRAFD1,MOESM15.xlsx 5e-8_geneprioritization Gene symbol
+Zenin2019_CommunBiol,UNC5C,MOESM15.xlsx 5e-8_geneprioritization Gene symbol

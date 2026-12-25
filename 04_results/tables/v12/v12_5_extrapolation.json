@@ -1,0 +1,487 @@
+{
+  "meta": {
+    "seed": 20261223,
+    "nrep": 100,
+    "K": 11,
+    "elapsed_sec": 1611.3
+  },
+  "conditions": {
+    "Rest": {
+      "n_targets": 11287,
+      "baseline": {
+        "gb_raw_cross_consistency": {
+          "mean": 0.3302,
+          "sd": 0.0763,
+          "ci95": [
+            0.2193,
+            0.4919
+          ],
+          "min": 0.1978,
+          "max": 0.5436
+        },
+        "ga_c1_cons_pred": {
+          "mean": 0.4886,
+          "sd": 0.0826,
+          "ci95": [
+            0.3054,
+            0.5977
+          ],
+          "min": 0.197,
+          "max": 0.6119
+        },
+        "ga_c0_cons_pred": {
+          "mean": 0.4607,
+          "sd": 0.083,
+          "ci95": [
+            0.2846,
+            0.6045
+          ],
+          "min": 0.2837,
+          "max": 0.6171
+        }
+      },
+      "operators": {
+        "ridge_gd": {
+          "pred_vs_truth": {
+            "mean": NaN,
+            "sd": NaN,
+            "ci95": [
+              NaN,
+              NaN
+            ],
+            "min": NaN,
+            "max": NaN
+          },
+          "gb_cross_consistency": {
+            "mean": NaN,
+            "sd": NaN,
+            "ci95": [
+              NaN,
+              NaN
+            ],
+            "min": NaN,
+            "max": NaN
+          },
+          "extra": {
+            "r": {
+              "mean": 1.02,
+              "sd": 0.1407,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "min": 1.0,
+              "max": 2.0
+            },
+            "sigma_noise2": {
+              "mean": 1.6932,
+              "sd": 0.2123,
+              "ci95": [
+                1.2538,
+                1.9802
+              ],
+              "min": 1.0792,
+              "max": 1.9896
+            }
+          }
+        },
+        "ridge_tail": {
+          "pred_vs_truth": {
+            "mean": 0.524,
+            "sd": 0.0991,
+            "ci95": [
+              0.2984,
+              0.6678
+            ],
+            "min": 0.2334,
+            "max": 0.6789
+          },
+          "gb_cross_consistency": {
+            "mean": 0.9424,
+            "sd": 0.0833,
+            "ci95": [
+              0.7922,
+              1.0
+            ],
+            "min": 0.3333,
+            "max": 1.0
+          },
+          "extra": {
+            "r": {
+              "mean": 2.23,
+              "sd": 1.1879,
+              "ci95": [
+                1.0,
+                4.0
+              ],
+              "min": 1.0,
+              "max": 4.0
+            },
+            "sigma_noise2": {
+              "mean": 0.5423,
+              "sd": 0.0794,
+              "ci95": [
+                0.425,
+                0.7011
+              ],
+              "min": 0.3908,
+              "max": 0.7539
+            }
+          }
+        },
+        "soft_multi": {
+          "pred_vs_truth": {
+            "mean": 0.9567,
+            "sd": 0.0873,
+            "ci95": [
+              0.6404,
+              0.9957
+            ],
+            "min": 0.4643,
+            "max": 0.9972
+          },
+          "gb_cross_consistency": {
+            "mean": 0.462,
+            "sd": 0.1174,
+            "ci95": [
+              0.3076,
+              0.7381
+            ],
+            "min": 0.2827,
+            "max": 0.9365
+          },
+          "extra": {
+            "alpha": {
+              "mean": 0.449,
+              "sd": 0.2018,
+              "ci95": [
+                0.3,
+                1.0
+              ],
+              "min": 0.3,
+              "max": 1.0
+            }
+          }
+        }
+      }
+    },
+    "Stim8hr": {
+      "n_targets": 11415,
+      "baseline": {
+        "gb_raw_cross_consistency": {
+          "mean": 0.3389,
+          "sd": 0.0693,
+          "ci95": [
+            0.2108,
+            0.4657
+          ],
+          "min": 0.2043,
+          "max": 0.4786
+        },
+        "ga_c1_cons_pred": {
+          "mean": 0.4956,
+          "sd": 0.0693,
+          "ci95": [
+            0.3598,
+            0.6219
+          ],
+          "min": 0.2765,
+          "max": 0.6283
+        },
+        "ga_c0_cons_pred": {
+          "mean": 0.4572,
+          "sd": 0.0862,
+          "ci95": [
+            0.2984,
+            0.6042
+          ],
+          "min": 0.1595,
+          "max": 0.6243
+        }
+      },
+      "operators": {
+        "ridge_gd": {
+          "pred_vs_truth": {
+            "mean": NaN,
+            "sd": NaN,
+            "ci95": [
+              NaN,
+              NaN
+            ],
+            "min": NaN,
+            "max": NaN
+          },
+          "gb_cross_consistency": {
+            "mean": NaN,
+            "sd": NaN,
+            "ci95": [
+              NaN,
+              NaN
+            ],
+            "min": NaN,
+            "max": NaN
+          },
+          "extra": {
+            "r": {
+              "mean": 1.05,
+              "sd": 0.219,
+              "ci95": [
+                1.0,
+                2.0
+              ],
+              "min": 1.0,
+              "max": 2.0
+            },
+            "sigma_noise2": {
+              "mean": 1.7027,
+              "sd": 0.2141,
+              "ci95": [
+                1.1844,
+                1.9679
+              ],
+              "min": 1.0792,
+              "max": 1.9784
+            }
+          }
+        },
+        "ridge_tail": {
+          "pred_vs_truth": {
+            "mean": 0.5319,
+            "sd": 0.0774,
+            "ci95": [
+              0.3937,
+              0.6783
+            ],
+            "min": 0.3473,
+            "max": 0.6907
+          },
+          "gb_cross_consistency": {
+            "mean": 0.9446,
+            "sd": 0.0552,
+            "ci95": [
+              0.8146,
+              1.0
+            ],
+            "min": 0.7669,
+            "max": 1.0
+          },
+          "extra": {
+            "r": {
+              "mean": 2.46,
+              "sd": 1.2179,
+              "ci95": [
+                1.0,
+                4.0
+              ],
+              "min": 1.0,
+              "max": 4.0
+            },
+            "sigma_noise2": {
+              "mean": 0.5611,
+              "sd": 0.0878,
+              "ci95": [
+                0.4024,
+                0.733
+              ],
+              "min": 0.3908,
+              "max": 0.7582
+            }
+          }
+        },
+        "soft_multi": {
+          "pred_vs_truth": {
+            "mean": 0.9747,
+            "sd": 0.0534,
+            "ci95": [
+              0.9055,
+              0.9961
+            ],
+            "min": 0.6011,
+            "max": 0.9969
+          },
+          "gb_cross_consistency": {
+            "mean": 0.4372,
+            "sd": 0.1056,
+            "ci95": [
+              0.286,
+              0.6449
+            ],
+            "min": 0.2808,
+            "max": 0.8185
+          },
+          "extra": {
+            "alpha": {
+              "mean": 0.388,
+              "sd": 0.161,
+              "ci95": [
+                0.3,
+                0.7
+              ],
+              "min": 0.3,
+              "max": 1.0
+            }
+          }
+        }
+      }
+    },
+    "Stim48hr": {
+      "n_targets": 11281,
+      "baseline": {
+        "gb_raw_cross_consistency": {
+          "mean": 0.3988,
+          "sd": 0.067,
+          "ci95": [
+            0.2929,
+            0.5261
+          ],
+          "min": 0.2377,
+          "max": 0.5387
+        },
+        "ga_c1_cons_pred": {
+          "mean": 0.5547,
+          "sd": 0.0531,
+          "ci95": [
+            0.4566,
+            0.6337
+          ],
+          "min": 0.378,
+          "max": 0.6734
+        },
+        "ga_c0_cons_pred": {
+          "mean": 0.5177,
+          "sd": 0.0707,
+          "ci95": [
+            0.3752,
+            0.6326
+          ],
+          "min": 0.3411,
+          "max": 0.6472
+        }
+      },
+      "operators": {
+        "ridge_gd": {
+          "pred_vs_truth": {
+            "mean": NaN,
+            "sd": NaN,
+            "ci95": [
+              NaN,
+              NaN
+            ],
+            "min": NaN,
+            "max": NaN
+          },
+          "gb_cross_consistency": {
+            "mean": NaN,
+            "sd": NaN,
+            "ci95": [
+              NaN,
+              NaN
+            ],
+            "min": NaN,
+            "max": NaN
+          },
+          "extra": {
+            "r": {
+              "mean": 1.01,
+              "sd": 0.1,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "min": 1.0,
+              "max": 2.0
+            },
+            "sigma_noise2": {
+              "mean": 1.7012,
+              "sd": 0.2052,
+              "ci95": [
+                1.3008,
+                1.9779
+              ],
+              "min": 1.1376,
+              "max": 2.0026
+            }
+          }
+        },
+        "ridge_tail": {
+          "pred_vs_truth": {
+            "mean": 0.5818,
+            "sd": 0.0704,
+            "ci95": [
+              0.4286,
+              0.6792
+            ],
+            "min": 0.3748,
+            "max": 0.6855
+          },
+          "gb_cross_consistency": {
+            "mean": 0.9276,
+            "sd": 0.1004,
+            "ci95": [
+              0.7535,
+              1.0
+            ],
+            "min": 0.3333,
+            "max": 1.0
+          },
+          "extra": {
+            "r": {
+              "mean": 2.86,
+              "sd": 1.2555,
+              "ci95": [
+                1.0,
+                4.0
+              ],
+              "min": 1.0,
+              "max": 4.0
+            },
+            "sigma_noise2": {
+              "mean": 0.5368,
+              "sd": 0.0814,
+              "ci95": [
+                0.4015,
+                0.6838
+              ],
+              "min": 0.3684,
+              "max": 0.7698
+            }
+          }
+        },
+        "soft_multi": {
+          "pred_vs_truth": {
+            "mean": 0.9899,
+            "sd": 0.0065,
+            "ci95": [
+              0.971,
+              0.9968
+            ],
+            "min": 0.9681,
+            "max": 0.9972
+          },
+          "gb_cross_consistency": {
+            "mean": 0.4807,
+            "sd": 0.0552,
+            "ci95": [
+              0.3755,
+              0.5704
+            ],
+            "min": 0.3407,
+            "max": 0.5844
+          },
+          "extra": {
+            "alpha": {
+              "mean": 0.334,
+              "sd": 0.0755,
+              "ci95": [
+                0.3,
+                0.5
+              ],
+              "min": 0.3,
+              "max": 0.5
+            }
+          }
+        }
+      }
+    }
+  }
+}

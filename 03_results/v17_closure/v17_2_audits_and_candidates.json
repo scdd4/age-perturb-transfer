@@ -1,0 +1,2833 @@
+{
+  "meta": {
+    "seed": 20261227,
+    "n_common_3cond_targets": 11086,
+    "n_sex_cohorts": 7,
+    "sex_cohorts": [
+      "GSE78840_unif",
+      "AIDA",
+      "Lupus_HC",
+      "GSE56033",
+      "GSE131407",
+      "ImmuNexUT",
+      "GSE214546"
+    ],
+    "elapsed_sec": 693.1
+  },
+  "part1_correlated_noise_stress_sim": {
+    "single_factor_eta020": [
+      {
+        "rho_noise": 0.0,
+        "eta_emp": 0.206,
+        "balanced": {
+          "Equal": 0.714,
+          "Pure_GLS": 0.4855,
+          "PG_FA_1fac": 0.7272,
+          "UGLS_OffDiag": 0.7283,
+          "UGLS_Comm": 0.7272
+        },
+        "worst_cluster": {
+          "Equal": 0.7026,
+          "Pure_GLS": 0.4787,
+          "PG_FA_1fac": 0.7071,
+          "UGLS_OffDiag": 0.7148,
+          "UGLS_Comm": 0.714
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.5486,
+          "PG_FA_1fac": 0.0009,
+          "UGLS_OffDiag": 0.0053,
+          "UGLS_Comm": 0.0559
+        }
+      },
+      {
+        "rho_noise": 0.2,
+        "eta_emp": 0.224,
+        "balanced": {
+          "Equal": 0.7109,
+          "Pure_GLS": 0.5091,
+          "PG_FA_1fac": 0.7268,
+          "UGLS_OffDiag": 0.7279,
+          "UGLS_Comm": 0.7243
+        },
+        "worst_cluster": {
+          "Equal": 0.6994,
+          "Pure_GLS": 0.5034,
+          "PG_FA_1fac": 0.7059,
+          "UGLS_OffDiag": 0.7141,
+          "UGLS_Comm": 0.7108
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.5003,
+          "PG_FA_1fac": 0.0008,
+          "UGLS_OffDiag": 0.0128,
+          "UGLS_Comm": 0.0923
+        }
+      },
+      {
+        "rho_noise": 0.4,
+        "eta_emp": 0.258,
+        "balanced": {
+          "Equal": 0.7083,
+          "Pure_GLS": 0.5274,
+          "PG_FA_1fac": 0.727,
+          "UGLS_OffDiag": 0.7281,
+          "UGLS_Comm": 0.7201
+        },
+        "worst_cluster": {
+          "Equal": 0.6968,
+          "Pure_GLS": 0.5215,
+          "PG_FA_1fac": 0.7057,
+          "UGLS_OffDiag": 0.7141,
+          "UGLS_Comm": 0.7066
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.4614,
+          "PG_FA_1fac": 0.0008,
+          "UGLS_OffDiag": 0.0197,
+          "UGLS_Comm": 0.1231
+        }
+      },
+      {
+        "rho_noise": 0.6,
+        "eta_emp": 0.294,
+        "balanced": {
+          "Equal": 0.7055,
+          "Pure_GLS": 0.5436,
+          "PG_FA_1fac": 0.727,
+          "UGLS_OffDiag": 0.7277,
+          "UGLS_Comm": 0.7144
+        },
+        "worst_cluster": {
+          "Equal": 0.6941,
+          "Pure_GLS": 0.538,
+          "PG_FA_1fac": 0.7065,
+          "UGLS_OffDiag": 0.7141,
+          "UGLS_Comm": 0.7013
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.4276,
+          "PG_FA_1fac": 0.0006,
+          "UGLS_OffDiag": 0.029,
+          "UGLS_Comm": 0.1464
+        }
+      },
+      {
+        "rho_noise": 0.8,
+        "eta_emp": 0.33,
+        "balanced": {
+          "Equal": 0.7027,
+          "Pure_GLS": 0.5571,
+          "PG_FA_1fac": 0.727,
+          "UGLS_OffDiag": 0.7272,
+          "UGLS_Comm": 0.7078
+        },
+        "worst_cluster": {
+          "Equal": 0.6913,
+          "Pure_GLS": 0.5522,
+          "PG_FA_1fac": 0.7063,
+          "UGLS_OffDiag": 0.7135,
+          "UGLS_Comm": 0.6947
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.3979,
+          "PG_FA_1fac": 0.0005,
+          "UGLS_OffDiag": 0.0385,
+          "UGLS_Comm": 0.1653
+        }
+      }
+    ],
+    "two_factor_eta050": [
+      {
+        "rho_noise": 0.0,
+        "eta_emp": 0.487,
+        "balanced": {
+          "Equal": 0.624,
+          "Pure_GLS": 0.452,
+          "PG_FA_1fac": 0.6174,
+          "UGLS_OffDiag": 0.6382,
+          "UGLS_Comm": 0.6322
+        },
+        "worst_cluster": {
+          "Equal": 0.5924,
+          "Pure_GLS": 0.4435,
+          "PG_FA_1fac": 0.5044,
+          "UGLS_OffDiag": 0.5978,
+          "UGLS_Comm": 0.6123
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.4945,
+          "PG_FA_1fac": 0.0012,
+          "UGLS_OffDiag": 0.0105,
+          "UGLS_Comm": 0.1384
+        }
+      },
+      {
+        "rho_noise": 0.2,
+        "eta_emp": 0.485,
+        "balanced": {
+          "Equal": 0.6205,
+          "Pure_GLS": 0.4715,
+          "PG_FA_1fac": 0.6156,
+          "UGLS_OffDiag": 0.6371,
+          "UGLS_Comm": 0.6296
+        },
+        "worst_cluster": {
+          "Equal": 0.5886,
+          "Pure_GLS": 0.4649,
+          "PG_FA_1fac": 0.4987,
+          "UGLS_OffDiag": 0.5958,
+          "UGLS_Comm": 0.5995
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.4474,
+          "PG_FA_1fac": 0.0012,
+          "UGLS_OffDiag": 0.0409,
+          "UGLS_Comm": 0.1373
+        }
+      },
+      {
+        "rho_noise": 0.4,
+        "eta_emp": 0.487,
+        "balanced": {
+          "Equal": 0.6172,
+          "Pure_GLS": 0.4877,
+          "PG_FA_1fac": 0.6178,
+          "UGLS_OffDiag": 0.6352,
+          "UGLS_Comm": 0.6293
+        },
+        "worst_cluster": {
+          "Equal": 0.5863,
+          "Pure_GLS": 0.481,
+          "PG_FA_1fac": 0.5066,
+          "UGLS_OffDiag": 0.5954,
+          "UGLS_Comm": 0.594
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.4075,
+          "PG_FA_1fac": 0.0013,
+          "UGLS_OffDiag": 0.0732,
+          "UGLS_Comm": 0.1259
+        }
+      },
+      {
+        "rho_noise": 0.6,
+        "eta_emp": 0.485,
+        "balanced": {
+          "Equal": 0.6147,
+          "Pure_GLS": 0.501,
+          "PG_FA_1fac": 0.6172,
+          "UGLS_OffDiag": 0.6331,
+          "UGLS_Comm": 0.6238
+        },
+        "worst_cluster": {
+          "Equal": 0.5834,
+          "Pure_GLS": 0.495,
+          "PG_FA_1fac": 0.5039,
+          "UGLS_OffDiag": 0.5919,
+          "UGLS_Comm": 0.5876
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.375,
+          "PG_FA_1fac": 0.0009,
+          "UGLS_OffDiag": 0.0905,
+          "UGLS_Comm": 0.1469
+        }
+      },
+      {
+        "rho_noise": 0.8,
+        "eta_emp": 0.487,
+        "balanced": {
+          "Equal": 0.6118,
+          "Pure_GLS": 0.5116,
+          "PG_FA_1fac": 0.6186,
+          "UGLS_OffDiag": 0.6325,
+          "UGLS_Comm": 0.617
+        },
+        "worst_cluster": {
+          "Equal": 0.5815,
+          "Pure_GLS": 0.5059,
+          "PG_FA_1fac": 0.5083,
+          "UGLS_OffDiag": 0.5899,
+          "UGLS_Comm": 0.5826
+        },
+        "noisy_weight_sum": {
+          "Equal": 0.1818,
+          "Pure_GLS": 0.3477,
+          "PG_FA_1fac": 0.0006,
+          "UGLS_OffDiag": 0.0883,
+          "UGLS_Comm": 0.1653
+        }
+      }
+    ]
+  },
+  "part2_confounder_vs_mediator_nnqp": {
+    "Rest": {
+      "Unresidualized": {
+        "Stemness_NaiveCM": {
+          "n_on_screen": 9,
+          "auroc": 0.414,
+          "boot_ci95": [
+            0.1707,
+            0.6517
+          ],
+          "p_dual": 0.78861
+        },
+        "Effector_Exhaustion_TFs": {
+          "n_on_screen": 10,
+          "auroc": 0.7409,
+          "boot_ci95": [
+            0.5626,
+            0.904
+          ],
+          "p_dual": 0.004
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "n_on_screen": 7,
+          "auroc": 0.7124,
+          "boot_ci95": [
+            0.4296,
+            0.929
+          ],
+          "p_dual": 0.02499
+        },
+        "Arce_108g": {
+          "auroc": 0.633
+        }
+      },
+      "NM_only_2vec": {
+        "Stemness_NaiveCM": {
+          "n_on_screen": 9,
+          "auroc": 0.3455,
+          "boot_ci95": [
+            0.1574,
+            0.5665
+          ],
+          "p_dual": 0.94103
+        },
+        "Effector_Exhaustion_TFs": {
+          "n_on_screen": 10,
+          "auroc": 0.5959,
+          "boot_ci95": [
+            0.399,
+            0.7527
+          ],
+          "p_dual": 0.12044
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "n_on_screen": 7,
+          "auroc": 0.8083,
+          "boot_ci95": [
+            0.6128,
+            0.965
+          ],
+          "p_dual": 0.0015
+        },
+        "Arce_108g": {
+          "auroc": 0.5459
+        }
+      },
+      "Expanded6_All": {
+        "Stemness_NaiveCM": {
+          "n_on_screen": 9,
+          "auroc": 0.371,
+          "boot_ci95": [
+            0.1681,
+            0.5781
+          ],
+          "p_dual": 0.89305
+        },
+        "Effector_Exhaustion_TFs": {
+          "n_on_screen": 10,
+          "auroc": 0.6016,
+          "boot_ci95": [
+            0.4044,
+            0.7804
+          ],
+          "p_dual": 0.10995
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "n_on_screen": 7,
+          "auroc": 0.7867,
+          "boot_ci95": [
+            0.5581,
+            0.9604
+          ],
+          "p_dual": 0.004
+        },
+        "Arce_108g": {
+          "auroc": 0.5533
+        }
+      }
+    },
+    "Stim8hr": {
+      "Unresidualized": {
+        "Stemness_NaiveCM": {
+          "n_on_screen": 10,
+          "auroc": 0.4184,
+          "boot_ci95": [
+            0.2292,
+            0.6044
+          ],
+          "p_dual": 0.81309
+        },
+        "Effector_Exhaustion_TFs": {
+          "n_on_screen": 10,
+          "auroc": 0.6687,
+          "boot_ci95": [
+            0.4863,
+            0.8428
+          ],
+          "p_dual": 0.02449
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "n_on_screen": 8,
+          "auroc": 0.6643,
+          "boot_ci95": [
+            0.4204,
+            0.8836
+          ],
+          "p_dual": 0.05447
+        },
+        "Arce_108g": {
+          "auroc": 0.6332
+        }
+      },
+      "NM_only_2vec": {
+        "Stemness_NaiveCM": {
+          "n_on_screen": 10,
+          "auroc": 0.4783,
+          "boot_ci95": [
+            0.2325,
+            0.7149
+          ],
+          "p_dual": 0.5967
+        },
+        "Effector_Exhaustion_TFs": {
+          "n_on_screen": 10,
+          "auroc": 0.6194,
+          "boot_ci95": [
+            0.4142,
+            0.807
+          ],
+          "p_dual": 0.07046
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "n_on_screen": 8,
+          "auroc": 0.8023,
+          "boot_ci95": [
+            0.6561,
+            0.9325
+          ],
+          "p_dual": 0.002
+        },
+        "Arce_108g": {
+          "auroc": 0.598
+        }
+      },
+      "Expanded6_All": {
+        "Stemness_NaiveCM": {
+          "n_on_screen": 10,
+          "auroc": 0.4908,
+          "boot_ci95": [
+            0.25,
+            0.7275
+          ],
+          "p_dual": 0.49025
+        },
+        "Effector_Exhaustion_TFs": {
+          "n_on_screen": 10,
+          "auroc": 0.6214,
+          "boot_ci95": [
+            0.4205,
+            0.8119
+          ],
+          "p_dual": 0.06897
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "n_on_screen": 8,
+          "auroc": 0.8135,
+          "boot_ci95": [
+            0.636,
+            0.9468
+          ],
+          "p_dual": 0.003
+        },
+        "Arce_108g": {
+          "auroc": 0.6098
+        }
+      }
+    },
+    "Stim48hr": {
+      "Unresidualized": {
+        "Stemness_NaiveCM": {
+          "n_on_screen": 10,
+          "auroc": 0.4309,
+          "boot_ci95": [
+            0.2431,
+            0.6433
+          ],
+          "p_dual": 0.8081
+        },
+        "Effector_Exhaustion_TFs": {
+          "n_on_screen": 10,
+          "auroc": 0.5819,
+          "boot_ci95": [
+            0.3601,
+            0.8069
+          ],
+          "p_dual": 0.15892
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "n_on_screen": 8,
+          "auroc": 0.7025,
+          "boot_ci95": [
+            0.4921,
+            0.888
+          ],
+          "p_dual": 0.02099
+        },
+        "Arce_108g": {
+          "auroc": 0.6267
+        }
+      },
+      "NM_only_2vec": {
+        "Stemness_NaiveCM": {
+          "n_on_screen": 10,
+          "auroc": 0.474,
+          "boot_ci95": [
+            0.294,
+            0.6765
+          ],
+          "p_dual": 0.68916
+        },
+        "Effector_Exhaustion_TFs": {
+          "n_on_screen": 10,
+          "auroc": 0.6094,
+          "boot_ci95": [
+            0.4177,
+            0.7805
+          ],
+          "p_dual": 0.08296
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "n_on_screen": 8,
+          "auroc": 0.7265,
+          "boot_ci95": [
+            0.4998,
+            0.9265
+          ],
+          "p_dual": 0.0075
+        },
+        "Arce_108g": {
+          "auroc": 0.5444
+        }
+      },
+      "Expanded6_All": {
+        "Stemness_NaiveCM": {
+          "n_on_screen": 10,
+          "auroc": 0.479,
+          "boot_ci95": [
+            0.2784,
+            0.6788
+          ],
+          "p_dual": 0.64968
+        },
+        "Effector_Exhaustion_TFs": {
+          "n_on_screen": 10,
+          "auroc": 0.6331,
+          "boot_ci95": [
+            0.415,
+            0.8118
+          ],
+          "p_dual": 0.05247
+        },
+        "Senescence_CellCycle_mTOR_NFkB": {
+          "n_on_screen": 8,
+          "auroc": 0.7646,
+          "boot_ci95": [
+            0.5408,
+            0.9187
+          ],
+          "p_dual": 0.0025
+        },
+        "Arce_108g": {
+          "auroc": 0.5496
+        }
+      }
+    }
+  },
+  "part2b_global_maxT_27tests_nnqp": {
+    "sen_exp6_global_p": [
+      {
+        "test": "Rest|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.7867147922998987,
+        "z": 2.611360288458869,
+        "p_global_maxAUC_27": 0.0265,
+        "p_global_maxZ_27": 0.063
+      },
+      {
+        "test": "Stim8hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.8134807574296484,
+        "z": 2.840816235018307,
+        "p_global_maxAUC_27": 0.01,
+        "p_global_maxZ_27": 0.029
+      },
+      {
+        "test": "Stim48hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.7646034773352257,
+        "z": 2.78881140152665,
+        "p_global_maxAUC_27": 0.049,
+        "p_global_maxZ_27": 0.032
+      }
+    ],
+    "all_27_tests": [
+      {
+        "test": "Rest|Unresidualized|Stemness_NaiveCM",
+        "auroc": 0.4140016945478907,
+        "z": -0.8379696340128666,
+        "p_global_maxAUC_27": 1.0,
+        "p_global_maxZ_27": 1.0
+      },
+      {
+        "test": "Rest|NM_only_2vec|Stemness_NaiveCM",
+        "auroc": 0.3455005812693346,
+        "z": -1.5877863031812294,
+        "p_global_maxAUC_27": 1.0,
+        "p_global_maxZ_27": 1.0
+      },
+      {
+        "test": "Rest|Expanded6_All|Stemness_NaiveCM",
+        "auroc": 0.3709976158105259,
+        "z": -1.31510455951374,
+        "p_global_maxAUC_27": 1.0,
+        "p_global_maxZ_27": 1.0
+      },
+      {
+        "test": "Rest|Unresidualized|Effector_Exhaustion_TFs",
+        "auroc": 0.7408885341846235,
+        "z": 2.718406158980319,
+        "p_global_maxAUC_27": 0.1004,
+        "p_global_maxZ_27": 0.043
+      },
+      {
+        "test": "Rest|NM_only_2vec|Effector_Exhaustion_TFs",
+        "auroc": 0.5959297685554669,
+        "z": 1.2244222715718789,
+        "p_global_maxAUC_27": 0.9035,
+        "p_global_maxZ_27": 0.8381
+      },
+      {
+        "test": "Rest|Expanded6_All|Effector_Exhaustion_TFs",
+        "auroc": 0.6016139044072005,
+        "z": 1.2742534325584216,
+        "p_global_maxAUC_27": 0.8841,
+        "p_global_maxZ_27": 0.8186
+      },
+      {
+        "test": "Rest|Unresidualized|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.7124493414387031,
+        "z": 1.9367406491372359,
+        "p_global_maxAUC_27": 0.2014,
+        "p_global_maxZ_27": 0.3513
+      },
+      {
+        "test": "Rest|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.8083333333333333,
+        "z": 2.8037958385306494,
+        "p_global_maxAUC_27": 0.0105,
+        "p_global_maxZ_27": 0.0305
+      },
+      {
+        "test": "Rest|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.7867147922998987,
+        "z": 2.611360288458869,
+        "p_global_maxAUC_27": 0.0265,
+        "p_global_maxZ_27": 0.063
+      },
+      {
+        "test": "Stim8hr|Unresidualized|Stemness_NaiveCM",
+        "auroc": 0.41843051293292416,
+        "z": -0.8976538994898449,
+        "p_global_maxAUC_27": 1.0,
+        "p_global_maxZ_27": 1.0
+      },
+      {
+        "test": "Stim8hr|NM_only_2vec|Stemness_NaiveCM",
+        "auroc": 0.478255151249452,
+        "z": -0.21289205917319828,
+        "p_global_maxAUC_27": 1.0,
+        "p_global_maxZ_27": 1.0
+      },
+      {
+        "test": "Stim8hr|Expanded6_All|Stemness_NaiveCM",
+        "auroc": 0.4907759754493643,
+        "z": -0.053401850167013425,
+        "p_global_maxAUC_27": 1.0,
+        "p_global_maxZ_27": 1.0
+      },
+      {
+        "test": "Stim8hr|Unresidualized|Effector_Exhaustion_TFs",
+        "auroc": 0.668680403331872,
+        "z": 1.9983063775694372,
+        "p_global_maxAUC_27": 0.4598,
+        "p_global_maxZ_27": 0.3153
+      },
+      {
+        "test": "Stim8hr|NM_only_2vec|Effector_Exhaustion_TFs",
+        "auroc": 0.6193774660236738,
+        "z": 1.5358900083420781,
+        "p_global_maxAUC_27": 0.8031,
+        "p_global_maxZ_27": 0.6472
+      },
+      {
+        "test": "Stim8hr|Expanded6_All|Effector_Exhaustion_TFs",
+        "auroc": 0.6214116615519509,
+        "z": 1.5557336839564524,
+        "p_global_maxAUC_27": 0.7936,
+        "p_global_maxZ_27": 0.6352
+      },
+      {
+        "test": "Stim8hr|Unresidualized|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.664263171736653,
+        "z": 1.5617327012579365,
+        "p_global_maxAUC_27": 0.4903,
+        "p_global_maxZ_27": 0.6322
+      },
+      {
+        "test": "Stim8hr|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.8023253265538705,
+        "z": 2.7681002696904815,
+        "p_global_maxAUC_27": 0.0145,
+        "p_global_maxZ_27": 0.0355
+      },
+      {
+        "test": "Stim8hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.8134807574296484,
+        "z": 2.840816235018307,
+        "p_global_maxAUC_27": 0.01,
+        "p_global_maxZ_27": 0.029
+      },
+      {
+        "test": "Stim48hr|Unresidualized|Stemness_NaiveCM",
+        "auroc": 0.4309289326590365,
+        "z": -0.9261928263698187,
+        "p_global_maxAUC_27": 1.0,
+        "p_global_maxZ_27": 1.0
+      },
+      {
+        "test": "Stim48hr|NM_only_2vec|Stemness_NaiveCM",
+        "auroc": 0.47402182592494013,
+        "z": -0.47776125408586023,
+        "p_global_maxAUC_27": 1.0,
+        "p_global_maxZ_27": 1.0
+      },
+      {
+        "test": "Stim48hr|Expanded6_All|Stemness_NaiveCM",
+        "auroc": 0.4790435631266081,
+        "z": -0.41503902492258377,
+        "p_global_maxAUC_27": 1.0,
+        "p_global_maxZ_27": 1.0
+      },
+      {
+        "test": "Stim48hr|Unresidualized|Effector_Exhaustion_TFs",
+        "auroc": 0.5818560908526307,
+        "z": 1.016953191903702,
+        "p_global_maxAUC_27": 0.9495,
+        "p_global_maxZ_27": 0.9205
+      },
+      {
+        "test": "Stim48hr|NM_only_2vec|Effector_Exhaustion_TFs",
+        "auroc": 0.6094401561529589,
+        "z": 1.3898374111155327,
+        "p_global_maxAUC_27": 0.8526,
+        "p_global_maxZ_27": 0.7571
+      },
+      {
+        "test": "Stim48hr|Expanded6_All|Effector_Exhaustion_TFs",
+        "auroc": 0.6331026528258362,
+        "z": 1.623157124919431,
+        "p_global_maxAUC_27": 0.7221,
+        "p_global_maxZ_27": 0.5807
+      },
+      {
+        "test": "Stim48hr|Unresidualized|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.702452763239599,
+        "z": 2.0987984019013113,
+        "p_global_maxAUC_27": 0.2454,
+        "p_global_maxZ_27": 0.2534
+      },
+      {
+        "test": "Stim48hr|NM_only_2vec|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.7265035926550164,
+        "z": 2.4863875381453457,
+        "p_global_maxAUC_27": 0.1494,
+        "p_global_maxZ_27": 0.094
+      },
+      {
+        "test": "Stim48hr|Expanded6_All|Senescence_CellCycle_mTOR_NFkB",
+        "auroc": 0.7646034773352257,
+        "z": 2.78881140152665,
+        "p_global_maxAUC_27": 0.049,
+        "p_global_maxZ_27": 0.032
+      }
+    ]
+  },
+  "part2c_ezh2_and_mtor_sensitivity_nnqp": {
+    "ezh2": {
+      "Rest": {
+        "drop_EZH2": {
+          "n_on_screen": 6,
+          "auroc": 0.8434,
+          "p_dual": 0.0015
+        },
+        "invert_EZH2_sign": {
+          "n_on_screen": 7,
+          "auroc": 0.8322,
+          "p_dual": 0.0005
+        }
+      },
+      "Stim8hr": {
+        "drop_EZH2": {
+          "n_on_screen": 7,
+          "auroc": 0.7947,
+          "p_dual": 0.004
+        },
+        "invert_EZH2_sign": {
+          "n_on_screen": 8,
+          "auroc": 0.7065,
+          "p_dual": 0.03098
+        }
+      },
+      "Stim48hr": {
+        "drop_EZH2": {
+          "n_on_screen": 7,
+          "auroc": 0.7758,
+          "p_dual": 0.003
+        },
+        "invert_EZH2_sign": {
+          "n_on_screen": 8,
+          "auroc": 0.7432,
+          "p_dual": 0.006
+        }
+      }
+    },
+    "mtor_rptor": {
+      "Rest": {
+        "drop_MTOR_RPTOR": {
+          "n_on_screen": 6,
+          "auroc": 0.7597,
+          "p_dual": 0.01299
+        }
+      },
+      "Stim8hr": {
+        "drop_MTOR_RPTOR": {
+          "n_on_screen": 6,
+          "auroc": 0.799,
+          "p_dual": 0.005
+        }
+      },
+      "Stim48hr": {
+        "drop_MTOR_RPTOR": {
+          "n_on_screen": 6,
+          "auroc": 0.7388,
+          "p_dual": 0.02299
+        }
+      }
+    }
+  },
+  "part3_sex_negative_control_nnqp": {
+    "by_cond": {
+      "Rest": {
+        "Driver_30g": {
+          "Sex_UGLS_HB": 0.5979,
+          "Sex_CObl6": 0.4867
+        },
+        "Sen_mTOR_subgroup": {
+          "Sex_UGLS_HB": 0.4905,
+          "Sex_CObl6": 0.4483
+        },
+        "Arce_108g": {
+          "Sex_UGLS_HB": 0.569,
+          "Sex_CObl6": 0.5481
+        },
+        "Reactome_TCR_65g": {
+          "Sex_UGLS_HB": 0.5053,
+          "Sex_CObl6": 0.5263
+        },
+        "Reactome_PD1_20g": {
+          "Sex_UGLS_HB": 0.4879,
+          "Sex_CObl6": 0.4607
+        }
+      },
+      "Stim8hr": {
+        "Driver_30g": {
+          "Sex_UGLS_HB": 0.5909,
+          "Sex_CObl6": 0.6038
+        },
+        "Sen_mTOR_subgroup": {
+          "Sex_UGLS_HB": 0.732,
+          "Sex_CObl6": 0.7795
+        },
+        "Arce_108g": {
+          "Sex_UGLS_HB": 0.6114,
+          "Sex_CObl6": 0.5754
+        },
+        "Reactome_TCR_65g": {
+          "Sex_UGLS_HB": 0.5432,
+          "Sex_CObl6": 0.5839
+        },
+        "Reactome_PD1_20g": {
+          "Sex_UGLS_HB": 0.4323,
+          "Sex_CObl6": 0.6149
+        }
+      },
+      "Stim48hr": {
+        "Driver_30g": {
+          "Sex_UGLS_HB": 0.5409,
+          "Sex_CObl6": 0.5058
+        },
+        "Sen_mTOR_subgroup": {
+          "Sex_UGLS_HB": 0.4963,
+          "Sex_CObl6": 0.4356
+        },
+        "Arce_108g": {
+          "Sex_UGLS_HB": 0.6156,
+          "Sex_CObl6": 0.5868
+        },
+        "Reactome_TCR_65g": {
+          "Sex_UGLS_HB": 0.585,
+          "Sex_CObl6": 0.626
+        },
+        "Reactome_PD1_20g": {
+          "Sex_UGLS_HB": 0.5893,
+          "Sex_CObl6": 0.5942
+        }
+      }
+    },
+    "mean3": {
+      "Driver_30g": {
+        "Sex_UGLS_HB": 0.5766,
+        "Sex_CObl6": 0.5321
+      },
+      "Sen_mTOR_subgroup": {
+        "Sex_UGLS_HB": 0.5729,
+        "Sex_CObl6": 0.5545
+      },
+      "Arce_108g": {
+        "Sex_UGLS_HB": 0.5987,
+        "Sex_CObl6": 0.5701
+      },
+      "Reactome_TCR_65g": {
+        "Sex_UGLS_HB": 0.5445,
+        "Sex_CObl6": 0.5787
+      },
+      "Reactome_PD1_20g": {
+        "Sex_UGLS_HB": 0.5032,
+        "Sex_CObl6": 0.5566
+      }
+    }
+  },
+  "part4_top50_overlap_audit": {
+    "younger_tail_top50": {
+      "UGLS_vs_RawC0": {
+        "overlap_of_50": 40,
+        "jaccard": 0.6667
+      },
+      "UGLS_vs_CObl6": {
+        "overlap_of_50": 13,
+        "jaccard": 0.1494
+      },
+      "UGLS_vs_L2norm": {
+        "overlap_of_50": 1,
+        "jaccard": 0.0101
+      },
+      "CObl6_vs_RawC0": {
+        "overlap_of_50": 9,
+        "jaccard": 0.0989
+      },
+      "CObl6_vs_L2norm": {
+        "overlap_of_50": 1,
+        "jaccard": 0.0101
+      }
+    },
+    "older_tail_top50": {
+      "UGLS_vs_RawC0": {
+        "overlap_of_50": 44,
+        "jaccard": 0.7857
+      },
+      "UGLS_vs_CObl6": {
+        "overlap_of_50": 19,
+        "jaccard": 0.2346
+      },
+      "UGLS_vs_L2norm": {
+        "overlap_of_50": 7,
+        "jaccard": 0.0753
+      },
+      "CObl6_vs_RawC0": {
+        "overlap_of_50": 19,
+        "jaccard": 0.2346
+      },
+      "CObl6_vs_L2norm": {
+        "overlap_of_50": 6,
+        "jaccard": 0.0638
+      }
+    }
+  },
+  "part5_candidates_nnqp": {
+    "UGLS_OffDiag_HB_top20_younger_like": [
+      {
+        "gene": "SMARCE1",
+        "rank_product_pct": 0.014,
+        "mean_rank_3cond": 1.7,
+        "raw_C0_mean_rank_3cond": 1.3,
+        "rank_gain_from_C0": -0.3,
+        "z_Rest_8hr_48hr": [
+          -7.83,
+          -6.23,
+          -5.5
+        ],
+        "rank_Rest_8hr_48hr": [
+          2,
+          1,
+          2
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 1
+      },
+      {
+        "gene": "STAT5B",
+        "rank_product_pct": 0.0754,
+        "mean_rank_3cond": 20.0,
+        "raw_C0_mean_rank_3cond": 19.3,
+        "rank_gain_from_C0": -0.7,
+        "z_Rest_8hr_48hr": [
+          -4.22,
+          -5.73,
+          -2.78
+        ],
+        "rank_Rest_8hr_48hr": [
+          6,
+          2,
+          52
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "Arce2025",
+          "GenAge_H",
+          "CellAge"
+        ],
+        "top_rank": 2
+      },
+      {
+        "gene": "BHLHE40",
+        "rank_product_pct": 0.0896,
+        "mean_rank_3cond": 22.3,
+        "raw_C0_mean_rank_3cond": 19.3,
+        "rank_gain_from_C0": -3.0,
+        "z_Rest_8hr_48hr": [
+          -2.86,
+          -4.59,
+          -4.2
+        ],
+        "rank_Rest_8hr_48hr": [
+          58,
+          3,
+          6
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "30g:Effector",
+          "CellAge"
+        ],
+        "top_rank": 3
+      },
+      {
+        "gene": "GOLGA8A",
+        "rank_product_pct": 0.2999,
+        "mean_rank_3cond": 79.0,
+        "raw_C0_mean_rank_3cond": 49.3,
+        "rank_gain_from_C0": -29.7,
+        "z_Rest_8hr_48hr": [
+          -2.06,
+          -3.34,
+          -3.05
+        ],
+        "rank_Rest_8hr_48hr": [
+          198,
+          6,
+          33
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 4
+      },
+      {
+        "gene": "CREBBP",
+        "rank_product_pct": 0.3684,
+        "mean_rank_3cond": 72.0,
+        "raw_C0_mean_rank_3cond": 52.0,
+        "rank_gain_from_C0": -20.0,
+        "z_Rest_8hr_48hr": [
+          -3.63,
+          -2.75,
+          -2.06
+        ],
+        "rank_Rest_8hr_48hr": [
+          15,
+          28,
+          173
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "GenAge_H"
+        ],
+        "top_rank": 5
+      },
+      {
+        "gene": "KLF2",
+        "rank_product_pct": 0.3746,
+        "mean_rank_3cond": 67.0,
+        "raw_C0_mean_rank_3cond": 71.3,
+        "rank_gain_from_C0": 4.3,
+        "z_Rest_8hr_48hr": [
+          -2.18,
+          -2.75,
+          -3.34
+        ],
+        "rank_Rest_8hr_48hr": [
+          155,
+          29,
+          17
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "30g:Stemness",
+          "Arce2025"
+        ],
+        "top_rank": 6
+      },
+      {
+        "gene": "SRSF4",
+        "rank_product_pct": 0.4346,
+        "mean_rank_3cond": 72.0,
+        "raw_C0_mean_rank_3cond": 83.3,
+        "rank_gain_from_C0": 11.3,
+        "z_Rest_8hr_48hr": [
+          -2.76,
+          -3.08,
+          -2.23
+        ],
+        "rank_Rest_8hr_48hr": [
+          68,
+          13,
+          135
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 7
+      },
+      {
+        "gene": "MOCS3",
+        "rank_product_pct": 0.4351,
+        "mean_rank_3cond": 84.7,
+        "raw_C0_mean_rank_3cond": 70.7,
+        "rank_gain_from_C0": -14.0,
+        "z_Rest_8hr_48hr": [
+          -4.04,
+          -1.98,
+          -2.55
+        ],
+        "rank_Rest_8hr_48hr": [
+          10,
+          176,
+          68
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 8
+      },
+      {
+        "gene": "CCNK",
+        "rank_product_pct": 0.4664,
+        "mean_rank_3cond": 178.7,
+        "raw_C0_mean_rank_3cond": 202.3,
+        "rank_gain_from_C0": 23.7,
+        "z_Rest_8hr_48hr": [
+          -2.81,
+          -3.7,
+          -1.62
+        ],
+        "rank_Rest_8hr_48hr": [
+          63,
+          5,
+          468
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 9
+      },
+      {
+        "gene": "KRBOX5",
+        "rank_product_pct": 0.496,
+        "mean_rank_3cond": 67.7,
+        "raw_C0_mean_rank_3cond": 64.3,
+        "rank_gain_from_C0": -3.3,
+        "z_Rest_8hr_48hr": [
+          -3.19,
+          -2.62,
+          -2.27
+        ],
+        "rank_Rest_8hr_48hr": [
+          33,
+          42,
+          128
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 10
+      },
+      {
+        "gene": "SMARCB1",
+        "rank_product_pct": 0.5029,
+        "mean_rank_3cond": 290.7,
+        "raw_C0_mean_rank_3cond": 705.7,
+        "rank_gain_from_C0": 415.0,
+        "z_Rest_8hr_48hr": [
+          -1.35,
+          -3.92,
+          -2.72
+        ],
+        "rank_Rest_8hr_48hr": [
+          811,
+          4,
+          57
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "Arce2025",
+          "CellAge"
+        ],
+        "top_rank": 11
+      },
+      {
+        "gene": "TRIP12",
+        "rank_product_pct": 0.5121,
+        "mean_rank_3cond": 189.7,
+        "raw_C0_mean_rank_3cond": 361.0,
+        "rank_gain_from_C0": 171.3,
+        "z_Rest_8hr_48hr": [
+          -1.58,
+          -3.28,
+          -2.75
+        ],
+        "rank_Rest_8hr_48hr": [
+          507,
+          7,
+          55
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 12
+      },
+      {
+        "gene": "FBXO11",
+        "rank_product_pct": 0.5902,
+        "mean_rank_3cond": 109.7,
+        "raw_C0_mean_rank_3cond": 67.7,
+        "rank_gain_from_C0": -42.0,
+        "z_Rest_8hr_48hr": [
+          -2.82,
+          -2.87,
+          -1.91
+        ],
+        "rank_Rest_8hr_48hr": [
+          60,
+          20,
+          249
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 13
+      },
+      {
+        "gene": "ITPK1",
+        "rank_product_pct": 0.5976,
+        "mean_rank_3cond": 218.0,
+        "raw_C0_mean_rank_3cond": 415.3,
+        "rank_gain_from_C0": 197.3,
+        "z_Rest_8hr_48hr": [
+          -3.19,
+          -2.99,
+          -1.48
+        ],
+        "rank_Rest_8hr_48hr": [
+          32,
+          16,
+          606
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "CellAge"
+        ],
+        "top_rank": 14
+      },
+      {
+        "gene": "WAC",
+        "rank_product_pct": 0.6225,
+        "mean_rank_3cond": 197.3,
+        "raw_C0_mean_rank_3cond": 216.0,
+        "rank_gain_from_C0": 18.7,
+        "z_Rest_8hr_48hr": [
+          -3.27,
+          -2.81,
+          -1.54
+        ],
+        "rank_Rest_8hr_48hr": [
+          27,
+          24,
+          541
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 15
+      },
+      {
+        "gene": "TET2",
+        "rank_product_pct": 0.6246,
+        "mean_rank_3cond": 96.3,
+        "raw_C0_mean_rank_3cond": 96.7,
+        "rank_gain_from_C0": 0.3,
+        "z_Rest_8hr_48hr": [
+          -3.05,
+          -2.68,
+          -1.99
+        ],
+        "rank_Rest_8hr_48hr": [
+          48,
+          36,
+          205
+        ],
+        "donor_pair_sign_concordance": 0.944,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 16
+      },
+      {
+        "gene": "THUMPD1",
+        "rank_product_pct": 0.6889,
+        "mean_rank_3cond": 96.0,
+        "raw_C0_mean_rank_3cond": 80.7,
+        "rank_gain_from_C0": -15.3,
+        "z_Rest_8hr_48hr": [
+          -2.09,
+          -2.62,
+          -2.6
+        ],
+        "rank_Rest_8hr_48hr": [
+          184,
+          41,
+          63
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 17
+      },
+      {
+        "gene": "SLC35C1",
+        "rank_product_pct": 0.7113,
+        "mean_rank_3cond": 205.0,
+        "raw_C0_mean_rank_3cond": 191.3,
+        "rank_gain_from_C0": -13.7,
+        "z_Rest_8hr_48hr": [
+          -1.57,
+          -2.29,
+          -3.58
+        ],
+        "rank_Rest_8hr_48hr": [
+          519,
+          84,
+          12
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 18
+      },
+      {
+        "gene": "GET3",
+        "rank_product_pct": 0.7399,
+        "mean_rank_3cond": 108.3,
+        "raw_C0_mean_rank_3cond": 240.3,
+        "rank_gain_from_C0": 132.0,
+        "z_Rest_8hr_48hr": [
+          -2.35,
+          -2.75,
+          -2.07
+        ],
+        "rank_Rest_8hr_48hr": [
+          129,
+          27,
+          169
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 19
+      },
+      {
+        "gene": "BATF",
+        "rank_product_pct": 0.7888,
+        "mean_rank_3cond": 209.7,
+        "raw_C0_mean_rank_3cond": 393.0,
+        "rank_gain_from_C0": 183.3,
+        "z_Rest_8hr_48hr": [
+          -1.61,
+          -3.14,
+          -2.23
+        ],
+        "rank_Rest_8hr_48hr": [
+          484,
+          11,
+          134
+        ],
+        "donor_pair_sign_concordance": 0.889,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "30g:Effector",
+          "Arce2025"
+        ],
+        "top_rank": 20
+      }
+    ],
+    "UGLS_CObl6_top20_younger_like": [
+      {
+        "gene": "NFATC2IP",
+        "rank_product_pct": 0.0213,
+        "mean_rank_3cond": 5.3,
+        "raw_C0_mean_rank_3cond": 1798.0,
+        "rank_gain_from_C0": 1792.7,
+        "z_Rest_8hr_48hr": [
+          -3.45,
+          -4.5,
+          -4.32
+        ],
+        "rank_Rest_8hr_48hr": [
+          14,
+          1,
+          1
+        ],
+        "donor_pair_sign_concordance": 0.5,
+        "n_donor_pair_obs": 6,
+        "annotations": [],
+        "top_rank": 1
+      },
+      {
+        "gene": "TEX22",
+        "rank_product_pct": 0.0498,
+        "mean_rank_3cond": 7.0,
+        "raw_C0_mean_rank_3cond": 558.7,
+        "rank_gain_from_C0": 551.7,
+        "z_Rest_8hr_48hr": [
+          -3.68,
+          -3.53,
+          -4.24
+        ],
+        "rank_Rest_8hr_48hr": [
+          10,
+          9,
+          2
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 2
+      },
+      {
+        "gene": "UBQLNL",
+        "rank_product_pct": 0.1229,
+        "mean_rank_3cond": 21.0,
+        "raw_C0_mean_rank_3cond": 105.7,
+        "rank_gain_from_C0": 84.7,
+        "z_Rest_8hr_48hr": [
+          -3.04,
+          -2.95,
+          -3.95
+        ],
+        "rank_Rest_8hr_48hr": [
+          31,
+          29,
+          3
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 3
+      },
+      {
+        "gene": "C10orf95",
+        "rank_product_pct": 0.1569,
+        "mean_rank_3cond": 20.0,
+        "raw_C0_mean_rank_3cond": 533.3,
+        "rank_gain_from_C0": 513.3,
+        "z_Rest_8hr_48hr": [
+          -3.62,
+          -2.88,
+          -3.3
+        ],
+        "rank_Rest_8hr_48hr": [
+          11,
+          34,
+          15
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 4
+      },
+      {
+        "gene": "LCAT",
+        "rank_product_pct": 0.2505,
+        "mean_rank_3cond": 46.0,
+        "raw_C0_mean_rank_3cond": 233.3,
+        "rank_gain_from_C0": 187.3,
+        "z_Rest_8hr_48hr": [
+          -3.84,
+          -2.38,
+          -3.0
+        ],
+        "rank_Rest_8hr_48hr": [
+          8,
+          102,
+          28
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 6,
+        "annotations": [],
+        "top_rank": 5
+      },
+      {
+        "gene": "KLF2",
+        "rank_product_pct": 0.2627,
+        "mean_rank_3cond": 80.0,
+        "raw_C0_mean_rank_3cond": 71.3,
+        "rank_gain_from_C0": -8.7,
+        "z_Rest_8hr_48hr": [
+          -2.12,
+          -3.96,
+          -2.77
+        ],
+        "rank_Rest_8hr_48hr": [
+          191,
+          3,
+          46
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "30g:Stemness",
+          "Arce2025"
+        ],
+        "top_rank": 6
+      },
+      {
+        "gene": "PIGB",
+        "rank_product_pct": 0.2946,
+        "mean_rank_3cond": 40.0,
+        "raw_C0_mean_rank_3cond": 3040.3,
+        "rank_gain_from_C0": 3000.3,
+        "z_Rest_8hr_48hr": [
+          -2.75,
+          -3.35,
+          -2.66
+        ],
+        "rank_Rest_8hr_48hr": [
+          52,
+          13,
+          55
+        ],
+        "donor_pair_sign_concordance": 0.833,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 7
+      },
+      {
+        "gene": "BTN3A3",
+        "rank_product_pct": 0.306,
+        "mean_rank_3cond": 43.7,
+        "raw_C0_mean_rank_3cond": 2185.0,
+        "rank_gain_from_C0": 2141.3,
+        "z_Rest_8hr_48hr": [
+          -3.42,
+          -2.46,
+          -2.96
+        ],
+        "rank_Rest_8hr_48hr": [
+          16,
+          84,
+          31
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 8
+      },
+      {
+        "gene": "PELO",
+        "rank_product_pct": 0.3445,
+        "mean_rank_3cond": 193.7,
+        "raw_C0_mean_rank_3cond": 1158.0,
+        "rank_gain_from_C0": 964.3,
+        "z_Rest_8hr_48hr": [
+          -4.18,
+          -1.58,
+          -3.01
+        ],
+        "rank_Rest_8hr_48hr": [
+          4,
+          550,
+          27
+        ],
+        "donor_pair_sign_concordance": 0.889,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 9
+      },
+      {
+        "gene": "EID1",
+        "rank_product_pct": 0.3656,
+        "mean_rank_3cond": 64.7,
+        "raw_C0_mean_rank_3cond": 741.7,
+        "rank_gain_from_C0": 677.0,
+        "z_Rest_8hr_48hr": [
+          -2.26,
+          -2.87,
+          -3.32
+        ],
+        "rank_Rest_8hr_48hr": [
+          145,
+          35,
+          14
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 10
+      },
+      {
+        "gene": "AKT1S1",
+        "rank_product_pct": 0.3804,
+        "mean_rank_3cond": 74.0,
+        "raw_C0_mean_rank_3cond": 681.0,
+        "rank_gain_from_C0": 607.0,
+        "z_Rest_8hr_48hr": [
+          -2.16,
+          -2.84,
+          -3.39
+        ],
+        "rank_Rest_8hr_48hr": [
+          171,
+          39,
+          12
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [
+          "CellAge"
+        ],
+        "top_rank": 11
+      },
+      {
+        "gene": "THUMPD1",
+        "rank_product_pct": 0.4491,
+        "mean_rank_3cond": 78.0,
+        "raw_C0_mean_rank_3cond": 80.7,
+        "rank_gain_from_C0": 2.7,
+        "z_Rest_8hr_48hr": [
+          -2.3,
+          -2.43,
+          -3.39
+        ],
+        "rank_Rest_8hr_48hr": [
+          133,
+          90,
+          11
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 12
+      },
+      {
+        "gene": "TLX3",
+        "rank_product_pct": 0.4652,
+        "mean_rank_3cond": 98.3,
+        "raw_C0_mean_rank_3cond": 2529.7,
+        "rank_gain_from_C0": 2431.3,
+        "z_Rest_8hr_48hr": [
+          -2.74,
+          -3.36,
+          -2.0
+        ],
+        "rank_Rest_8hr_48hr": [
+          53,
+          12,
+          230
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 13
+      },
+      {
+        "gene": "ITPK1",
+        "rank_product_pct": 0.4762,
+        "mean_rank_3cond": 530.7,
+        "raw_C0_mean_rank_3cond": 415.3,
+        "rank_gain_from_C0": -115.3,
+        "z_Rest_8hr_48hr": [
+          -2.76,
+          -4.24,
+          -1.04
+        ],
+        "rank_Rest_8hr_48hr": [
+          51,
+          2,
+          1539
+        ],
+        "donor_pair_sign_concordance": 0.917,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "CellAge"
+        ],
+        "top_rank": 14
+      },
+      {
+        "gene": "IFNAR1",
+        "rank_product_pct": 0.5113,
+        "mean_rank_3cond": 144.7,
+        "raw_C0_mean_rank_3cond": 2681.3,
+        "rank_gain_from_C0": 2536.7,
+        "z_Rest_8hr_48hr": [
+          -1.86,
+          -3.67,
+          -2.51
+        ],
+        "rank_Rest_8hr_48hr": [
+          347,
+          7,
+          80
+        ],
+        "donor_pair_sign_concordance": 0.833,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 15
+      },
+      {
+        "gene": "KCNMB3",
+        "rank_product_pct": 0.5391,
+        "mean_rank_3cond": 109.3,
+        "raw_C0_mean_rank_3cond": 652.3,
+        "rank_gain_from_C0": 543.0,
+        "z_Rest_8hr_48hr": [
+          -3.44,
+          -2.61,
+          -1.96
+        ],
+        "rank_Rest_8hr_48hr": [
+          15,
+          60,
+          253
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 16
+      },
+      {
+        "gene": "CCNK",
+        "rank_product_pct": 0.5711,
+        "mean_rank_3cond": 144.7,
+        "raw_C0_mean_rank_3cond": 202.3,
+        "rank_gain_from_C0": 57.7,
+        "z_Rest_8hr_48hr": [
+          -2.02,
+          -3.78,
+          -2.11
+        ],
+        "rank_Rest_8hr_48hr": [
+          240,
+          6,
+          188
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 17
+      },
+      {
+        "gene": "IRF1",
+        "rank_product_pct": 0.5794,
+        "mean_rank_3cond": 227.7,
+        "raw_C0_mean_rank_3cond": 370.7,
+        "rank_gain_from_C0": 143.0,
+        "z_Rest_8hr_48hr": [
+          -3.26,
+          -3.09,
+          -1.5
+        ],
+        "rank_Rest_8hr_48hr": [
+          21,
+          21,
+          641
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "Arce2025",
+          "CellAge"
+        ],
+        "top_rank": 18
+      },
+      {
+        "gene": "UBE2V2",
+        "rank_product_pct": 0.6875,
+        "mean_rank_3cond": 501.0,
+        "raw_C0_mean_rank_3cond": 1506.0,
+        "rank_gain_from_C0": 1005.0,
+        "z_Rest_8hr_48hr": [
+          -1.09,
+          -2.86,
+          -3.48
+        ],
+        "rank_Rest_8hr_48hr": [
+          1458,
+          36,
+          9
+        ],
+        "donor_pair_sign_concordance": 0.833,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "CellAge"
+        ],
+        "top_rank": 19
+      },
+      {
+        "gene": "ZNF517",
+        "rank_product_pct": 0.6983,
+        "mean_rank_3cond": 88.7,
+        "raw_C0_mean_rank_3cond": 206.0,
+        "rank_gain_from_C0": 117.3,
+        "z_Rest_8hr_48hr": [
+          -2.63,
+          -2.19,
+          -2.73
+        ],
+        "rank_Rest_8hr_48hr": [
+          66,
+          150,
+          50
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 20
+      }
+    ],
+    "UGLS_OffDiag_HB_top20_older_like": [
+      {
+        "gene": "UBA2",
+        "rank_product_pct": 0.0916,
+        "mean_rank_3cond": 27.0,
+        "raw_C0_mean_rank_3cond": 39.3,
+        "rank_gain_from_C0": 12.3,
+        "z_Rest_8hr_48hr": [
+          6.05,
+          3.72,
+          4.18
+        ],
+        "rank_Rest_8hr_48hr": [
+          1,
+          62,
+          18
+        ],
+        "donor_pair_sign_concordance": 0.722,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 1
+      },
+      {
+        "gene": "ZAP70",
+        "rank_product_pct": 0.1317,
+        "mean_rank_3cond": 554.3,
+        "raw_C0_mean_rank_3cond": 955.3,
+        "rank_gain_from_C0": 401.0,
+        "z_Rest_8hr_48hr": [
+          0.96,
+          11.7,
+          7.8
+        ],
+        "rank_Rest_8hr_48hr": [
+          1660,
+          1,
+          2
+        ],
+        "donor_pair_sign_concordance": 0.833,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "Reactome_TCR"
+        ],
+        "top_rank": 2
+      },
+      {
+        "gene": "MOSPD2",
+        "rank_product_pct": 0.1803,
+        "mean_rank_3cond": 24.7,
+        "raw_C0_mean_rank_3cond": 20.3,
+        "rank_gain_from_C0": -4.3,
+        "z_Rest_8hr_48hr": [
+          4.73,
+          5.12,
+          3.55
+        ],
+        "rank_Rest_8hr_48hr": [
+          8,
+          28,
+          38
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 3
+      },
+      {
+        "gene": "FBXO32",
+        "rank_product_pct": 0.2076,
+        "mean_rank_3cond": 28.7,
+        "raw_C0_mean_rank_3cond": 27.7,
+        "rank_gain_from_C0": -1.0,
+        "z_Rest_8hr_48hr": [
+          4.5,
+          4.07,
+          3.87
+        ],
+        "rank_Rest_8hr_48hr": [
+          10,
+          50,
+          26
+        ],
+        "donor_pair_sign_concordance": 0.667,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 4
+      },
+      {
+        "gene": "RASGRP1",
+        "rank_product_pct": 0.2187,
+        "mean_rank_3cond": 71.3,
+        "raw_C0_mean_rank_3cond": 69.7,
+        "rank_gain_from_C0": -1.7,
+        "z_Rest_8hr_48hr": [
+          5.59,
+          6.04,
+          2.32
+        ],
+        "rank_Rest_8hr_48hr": [
+          4,
+          20,
+          190
+        ],
+        "donor_pair_sign_concordance": 0.667,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 5
+      },
+      {
+        "gene": "EFR3A",
+        "rank_product_pct": 0.2438,
+        "mean_rank_3cond": 275.0,
+        "raw_C0_mean_rank_3cond": 101.7,
+        "rank_gain_from_C0": -173.3,
+        "z_Rest_8hr_48hr": [
+          5.95,
+          6.58,
+          1.42
+        ],
+        "rank_Rest_8hr_48hr": [
+          2,
+          13,
+          810
+        ],
+        "donor_pair_sign_concordance": 0.917,
+        "n_donor_pair_obs": 12,
+        "annotations": [],
+        "top_rank": 6
+      },
+      {
+        "gene": "TMED9",
+        "rank_product_pct": 0.267,
+        "mean_rank_3cond": 48.0,
+        "raw_C0_mean_rank_3cond": 34.7,
+        "rank_gain_from_C0": -13.3,
+        "z_Rest_8hr_48hr": [
+          3.79,
+          7.21,
+          2.74
+        ],
+        "rank_Rest_8hr_48hr": [
+          29,
+          9,
+          106
+        ],
+        "donor_pair_sign_concordance": 0.944,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 7
+      },
+      {
+        "gene": "PPP1R10",
+        "rank_product_pct": 0.2706,
+        "mean_rank_3cond": 48.7,
+        "raw_C0_mean_rank_3cond": 61.3,
+        "rank_gain_from_C0": 12.7,
+        "z_Rest_8hr_48hr": [
+          3.12,
+          3.39,
+          6.63
+        ],
+        "rank_Rest_8hr_48hr": [
+          60,
+          80,
+          6
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [],
+        "top_rank": 8
+      },
+      {
+        "gene": "RB1CC1",
+        "rank_product_pct": 0.2871,
+        "mean_rank_3cond": 86.0,
+        "raw_C0_mean_rank_3cond": 110.7,
+        "rank_gain_from_C0": 24.7,
+        "z_Rest_8hr_48hr": [
+          5.46,
+          4.76,
+          2.23
+        ],
+        "rank_Rest_8hr_48hr": [
+          5,
+          31,
+          222
+        ],
+        "donor_pair_sign_concordance": 0.944,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 9
+      },
+      {
+        "gene": "PGGT1B",
+        "rank_product_pct": 0.3011,
+        "mean_rank_3cond": 59.7,
+        "raw_C0_mean_rank_3cond": 76.7,
+        "rank_gain_from_C0": 17.0,
+        "z_Rest_8hr_48hr": [
+          3.59,
+          7.25,
+          2.58
+        ],
+        "rank_Rest_8hr_48hr": [
+          37,
+          8,
+          134
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [],
+        "top_rank": 10
+      },
+      {
+        "gene": "CD3D",
+        "rank_product_pct": 0.3326,
+        "mean_rank_3cond": 3567.0,
+        "raw_C0_mean_rank_3cond": 3601.7,
+        "rank_gain_from_C0": 34.7,
+        "z_Rest_8hr_48hr": [
+          -1.51,
+          8.73,
+          8.02
+        ],
+        "rank_Rest_8hr_48hr": [
+          10695,
+          5,
+          1
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Reactome_TCR",
+          "Reactome_PD1"
+        ],
+        "top_rank": 11
+      },
+      {
+        "gene": "ZNF608",
+        "rank_product_pct": 0.3364,
+        "mean_rank_3cond": 92.7,
+        "raw_C0_mean_rank_3cond": 96.7,
+        "rank_gain_from_C0": 4.0,
+        "z_Rest_8hr_48hr": [
+          5.79,
+          2.91,
+          2.46
+        ],
+        "rank_Rest_8hr_48hr": [
+          3,
+          116,
+          159
+        ],
+        "donor_pair_sign_concordance": 0.833,
+        "n_donor_pair_obs": 12,
+        "annotations": [],
+        "top_rank": 12
+      },
+      {
+        "gene": "MOV10",
+        "rank_product_pct": 0.3527,
+        "mean_rank_3cond": 83.7,
+        "raw_C0_mean_rank_3cond": 75.3,
+        "rank_gain_from_C0": -8.3,
+        "z_Rest_8hr_48hr": [
+          4.79,
+          4.3,
+          2.3
+        ],
+        "rank_Rest_8hr_48hr": [
+          7,
+          46,
+          198
+        ],
+        "donor_pair_sign_concordance": 0.611,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "Reactome_Sen"
+        ],
+        "top_rank": 13
+      },
+      {
+        "gene": "PTPRC",
+        "rank_product_pct": 0.3594,
+        "mean_rank_3cond": 402.0,
+        "raw_C0_mean_rank_3cond": 342.0,
+        "rank_gain_from_C0": -60.0,
+        "z_Rest_8hr_48hr": [
+          1.17,
+          6.12,
+          7.59
+        ],
+        "rank_Rest_8hr_48hr": [
+          1184,
+          19,
+          3
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "Reactome_TCR"
+        ],
+        "top_rank": 14
+      },
+      {
+        "gene": "CD3E",
+        "rank_product_pct": 0.3942,
+        "mean_rank_3cond": 3712.7,
+        "raw_C0_mean_rank_3cond": 3717.7,
+        "rank_gain_from_C0": 5.0,
+        "z_Rest_8hr_48hr": [
+          -2.18,
+          11.2,
+          6.92
+        ],
+        "rank_Rest_8hr_48hr": [
+          11132,
+          2,
+          4
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Reactome_TCR",
+          "Reactome_PD1"
+        ],
+        "top_rank": 15
+      },
+      {
+        "gene": "MFHAS1",
+        "rank_product_pct": 0.4669,
+        "mean_rank_3cond": 55.7,
+        "raw_C0_mean_rank_3cond": 72.3,
+        "rank_gain_from_C0": 16.7,
+        "z_Rest_8hr_48hr": [
+          3.49,
+          4.32,
+          2.94
+        ],
+        "rank_Rest_8hr_48hr": [
+          41,
+          44,
+          82
+        ],
+        "donor_pair_sign_concordance": 0.667,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 16
+      },
+      {
+        "gene": "ICOS",
+        "rank_product_pct": 0.4697,
+        "mean_rank_3cond": 107.7,
+        "raw_C0_mean_rank_3cond": 124.7,
+        "rank_gain_from_C0": 17.0,
+        "z_Rest_8hr_48hr": [
+          4.92,
+          2.62,
+          2.45
+        ],
+        "rank_Rest_8hr_48hr": [
+          6,
+          154,
+          163
+        ],
+        "donor_pair_sign_concordance": 0.722,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 17
+      },
+      {
+        "gene": "PLCG1",
+        "rank_product_pct": 0.4864,
+        "mean_rank_3cond": 1995.3,
+        "raw_C0_mean_rank_3cond": 1799.7,
+        "rank_gain_from_C0": -195.7,
+        "z_Rest_8hr_48hr": [
+          -0.08,
+          8.95,
+          6.39
+        ],
+        "rank_Rest_8hr_48hr": [
+          5975,
+          4,
+          7
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Reactome_TCR"
+        ],
+        "top_rank": 18
+      },
+      {
+        "gene": "TIAM1",
+        "rank_product_pct": 0.4892,
+        "mean_rank_3cond": 85.7,
+        "raw_C0_mean_rank_3cond": 128.0,
+        "rank_gain_from_C0": 42.3,
+        "z_Rest_8hr_48hr": [
+          3.93,
+          2.39,
+          3.57
+        ],
+        "rank_Rest_8hr_48hr": [
+          24,
+          197,
+          36
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 19
+      },
+      {
+        "gene": "NCAPG2",
+        "rank_product_pct": 0.4943,
+        "mean_rank_3cond": 80.0,
+        "raw_C0_mean_rank_3cond": 52.7,
+        "rank_gain_from_C0": -27.3,
+        "z_Rest_8hr_48hr": [
+          2.41,
+          3.94,
+          4.08
+        ],
+        "rank_Rest_8hr_48hr": [
+          165,
+          56,
+          19
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "CellAge"
+        ],
+        "top_rank": 20
+      }
+    ],
+    "UGLS_CObl6_top20_older_like": [
+      {
+        "gene": "ZAP70",
+        "rank_product_pct": 0.0151,
+        "mean_rank_3cond": 2.3,
+        "raw_C0_mean_rank_3cond": 955.3,
+        "rank_gain_from_C0": 953.0,
+        "z_Rest_8hr_48hr": [
+          4.24,
+          12.6,
+          8.4
+        ],
+        "rank_Rest_8hr_48hr": [
+          5,
+          1,
+          1
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "Reactome_TCR"
+        ],
+        "top_rank": 1
+      },
+      {
+        "gene": "EFR3A",
+        "rank_product_pct": 0.0633,
+        "mean_rank_3cond": 13.3,
+        "raw_C0_mean_rank_3cond": 101.7,
+        "rank_gain_from_C0": 88.3,
+        "z_Rest_8hr_48hr": [
+          5.26,
+          4.52,
+          4.07
+        ],
+        "rank_Rest_8hr_48hr": [
+          1,
+          23,
+          16
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [],
+        "top_rank": 2
+      },
+      {
+        "gene": "MOSPD2",
+        "rank_product_pct": 0.0802,
+        "mean_rank_3cond": 14.0,
+        "raw_C0_mean_rank_3cond": 20.3,
+        "rank_gain_from_C0": 6.3,
+        "z_Rest_8hr_48hr": [
+          4.55,
+          4.42,
+          4.1
+        ],
+        "rank_Rest_8hr_48hr": [
+          2,
+          25,
+          15
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 3
+      },
+      {
+        "gene": "CD3G",
+        "rank_product_pct": 0.1814,
+        "mean_rank_3cond": 84.7,
+        "raw_C0_mean_rank_3cond": 1261.0,
+        "rank_gain_from_C0": 1176.3,
+        "z_Rest_8hr_48hr": [
+          2.09,
+          8.64,
+          4.86
+        ],
+        "rank_Rest_8hr_48hr": [
+          241,
+          4,
+          9
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Reactome_TCR",
+          "Reactome_PD1"
+        ],
+        "top_rank": 4
+      },
+      {
+        "gene": "PTPRC",
+        "rank_product_pct": 0.2531,
+        "mean_rank_3cond": 168.3,
+        "raw_C0_mean_rank_3cond": 342.0,
+        "rank_gain_from_C0": 173.7,
+        "z_Rest_8hr_48hr": [
+          1.7,
+          6.37,
+          5.14
+        ],
+        "rank_Rest_8hr_48hr": [
+          491,
+          8,
+          6
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [
+          "Reactome_TCR"
+        ],
+        "top_rank": 5
+      },
+      {
+        "gene": "PPP1R10",
+        "rank_product_pct": 0.2622,
+        "mean_rank_3cond": 78.0,
+        "raw_C0_mean_rank_3cond": 61.3,
+        "rank_gain_from_C0": -16.7,
+        "z_Rest_8hr_48hr": [
+          2.38,
+          2.64,
+          6.49
+        ],
+        "rank_Rest_8hr_48hr": [
+          135,
+          97,
+          2
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [],
+        "top_rank": 6
+      },
+      {
+        "gene": "ZNF574",
+        "rank_product_pct": 0.2663,
+        "mean_rank_3cond": 35.0,
+        "raw_C0_mean_rank_3cond": 85.3,
+        "rank_gain_from_C0": 50.3,
+        "z_Rest_8hr_48hr": [
+          3.68,
+          3.18,
+          3.43
+        ],
+        "rank_Rest_8hr_48hr": [
+          14,
+          56,
+          35
+        ],
+        "donor_pair_sign_concordance": 0.917,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Arce2025"
+        ],
+        "top_rank": 7
+      },
+      {
+        "gene": "VAV1",
+        "rank_product_pct": 0.2834,
+        "mean_rank_3cond": 528.7,
+        "raw_C0_mean_rank_3cond": 3478.7,
+        "rank_gain_from_C0": 2950.0,
+        "z_Rest_8hr_48hr": [
+          1.03,
+          6.74,
+          5.55
+        ],
+        "rank_Rest_8hr_48hr": [
+          1576,
+          7,
+          3
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 8
+      },
+      {
+        "gene": "LCP2",
+        "rank_product_pct": 0.3032,
+        "mean_rank_3cond": 618.3,
+        "raw_C0_mean_rank_3cond": 3605.3,
+        "rank_gain_from_C0": 2987.0,
+        "z_Rest_8hr_48hr": [
+          0.94,
+          10.15,
+          4.44
+        ],
+        "rank_Rest_8hr_48hr": [
+          1842,
+          2,
+          11
+        ],
+        "donor_pair_sign_concordance": 0.917,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Reactome_TCR"
+        ],
+        "top_rank": 9
+      },
+      {
+        "gene": "PLCG1",
+        "rank_product_pct": 0.3248,
+        "mean_rank_3cond": 695.0,
+        "raw_C0_mean_rank_3cond": 1799.7,
+        "rank_gain_from_C0": 1104.7,
+        "z_Rest_8hr_48hr": [
+          0.86,
+          7.86,
+          5.46
+        ],
+        "rank_Rest_8hr_48hr": [
+          2075,
+          6,
+          4
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Reactome_TCR"
+        ],
+        "top_rank": 10
+      },
+      {
+        "gene": "SUPT20H",
+        "rank_product_pct": 0.3894,
+        "mean_rank_3cond": 111.3,
+        "raw_C0_mean_rank_3cond": 81.3,
+        "rank_gain_from_C0": -30.0,
+        "z_Rest_8hr_48hr": [
+          1.97,
+          4.49,
+          4.43
+        ],
+        "rank_Rest_8hr_48hr": [
+          298,
+          24,
+          12
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 11
+      },
+      {
+        "gene": "NKX2-5",
+        "rank_product_pct": 0.4235,
+        "mean_rank_3cond": 74.0,
+        "raw_C0_mean_rank_3cond": 303.0,
+        "rank_gain_from_C0": 229.0,
+        "z_Rest_8hr_48hr": [
+          3.76,
+          2.47,
+          2.73
+        ],
+        "rank_Rest_8hr_48hr": [
+          10,
+          120,
+          92
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 12
+      },
+      {
+        "gene": "CD3E",
+        "rank_product_pct": 0.4242,
+        "mean_rank_3cond": 1764.3,
+        "raw_C0_mean_rank_3cond": 3717.7,
+        "rank_gain_from_C0": 1953.3,
+        "z_Rest_8hr_48hr": [
+          0.06,
+          9.87,
+          4.99
+        ],
+        "rank_Rest_8hr_48hr": [
+          5283,
+          3,
+          7
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Reactome_TCR",
+          "Reactome_PD1"
+        ],
+        "top_rank": 13
+      },
+      {
+        "gene": "PGGT1B",
+        "rank_product_pct": 0.4631,
+        "mean_rank_3cond": 266.7,
+        "raw_C0_mean_rank_3cond": 76.7,
+        "rank_gain_from_C0": -190.0,
+        "z_Rest_8hr_48hr": [
+          3.75,
+          5.24,
+          1.45
+        ],
+        "rank_Rest_8hr_48hr": [
+          11,
+          17,
+          772
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [],
+        "top_rank": 14
+      },
+      {
+        "gene": "TAF6L",
+        "rank_product_pct": 0.5119,
+        "mean_rank_3cond": 113.3,
+        "raw_C0_mean_rank_3cond": 90.7,
+        "rank_gain_from_C0": -22.7,
+        "z_Rest_8hr_48hr": [
+          1.99,
+          5.02,
+          3.39
+        ],
+        "rank_Rest_8hr_48hr": [
+          285,
+          19,
+          36
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 15
+      },
+      {
+        "gene": "AGBL5",
+        "rank_product_pct": 0.516,
+        "mean_rank_3cond": 69.3,
+        "raw_C0_mean_rank_3cond": 1424.0,
+        "rank_gain_from_C0": 1354.7,
+        "z_Rest_8hr_48hr": [
+          3.33,
+          2.59,
+          2.81
+        ],
+        "rank_Rest_8hr_48hr": [
+          24,
+          104,
+          80
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [],
+        "top_rank": 16
+      },
+      {
+        "gene": "CD3D",
+        "rank_product_pct": 0.5201,
+        "mean_rank_3cond": 1368.0,
+        "raw_C0_mean_rank_3cond": 3601.7,
+        "rank_gain_from_C0": 2233.7,
+        "z_Rest_8hr_48hr": [
+          0.33,
+          8.52,
+          4.71
+        ],
+        "rank_Rest_8hr_48hr": [
+          4089,
+          5,
+          10
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Reactome_TCR",
+          "Reactome_PD1"
+        ],
+        "top_rank": 17
+      },
+      {
+        "gene": "ITK",
+        "rank_product_pct": 0.5499,
+        "mean_rank_3cond": 200.7,
+        "raw_C0_mean_rank_3cond": 331.7,
+        "rank_gain_from_C0": 131.0,
+        "z_Rest_8hr_48hr": [
+          1.64,
+          5.41,
+          3.5
+        ],
+        "rank_Rest_8hr_48hr": [
+          557,
+          14,
+          31
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 12,
+        "annotations": [
+          "Reactome_TCR"
+        ],
+        "top_rank": 18
+      },
+      {
+        "gene": "ZFPM1",
+        "rank_product_pct": 0.5541,
+        "mean_rank_3cond": 253.3,
+        "raw_C0_mean_rank_3cond": 358.3,
+        "rank_gain_from_C0": 105.0,
+        "z_Rest_8hr_48hr": [
+          1.5,
+          5.16,
+          3.72
+        ],
+        "rank_Rest_8hr_48hr": [
+          723,
+          18,
+          19
+        ],
+        "donor_pair_sign_concordance": 1.0,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 19
+      },
+      {
+        "gene": "CBLL1",
+        "rank_product_pct": 0.568,
+        "mean_rank_3cond": 153.0,
+        "raw_C0_mean_rank_3cond": 126.0,
+        "rank_gain_from_C0": -27.0,
+        "z_Rest_8hr_48hr": [
+          1.83,
+          5.43,
+          3.14
+        ],
+        "rank_Rest_8hr_48hr": [
+          394,
+          13,
+          52
+        ],
+        "donor_pair_sign_concordance": 0.556,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 20
+      }
+    ],
+    "notable_rank_check": {
+      "AKT1S1_CObl6": {
+        "gene": "AKT1S1",
+        "rank_product_pct": 0.3804,
+        "mean_rank_3cond": 74.0,
+        "raw_C0_mean_rank_3cond": 681.0,
+        "rank_gain_from_C0": 607.0,
+        "z_Rest_8hr_48hr": [
+          -2.16,
+          -2.84,
+          -3.39
+        ],
+        "rank_Rest_8hr_48hr": [
+          171,
+          39,
+          12
+        ],
+        "donor_pair_sign_concordance": null,
+        "n_donor_pair_obs": 0,
+        "annotations": [
+          "CellAge"
+        ],
+        "top_rank": 11
+      },
+      "IFNAR1_CObl6": {
+        "gene": "IFNAR1",
+        "rank_product_pct": 0.5113,
+        "mean_rank_3cond": 144.7,
+        "raw_C0_mean_rank_3cond": 2681.3,
+        "rank_gain_from_C0": 2536.7,
+        "z_Rest_8hr_48hr": [
+          -1.86,
+          -3.67,
+          -2.51
+        ],
+        "rank_Rest_8hr_48hr": [
+          347,
+          7,
+          80
+        ],
+        "donor_pair_sign_concordance": 0.833,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 15
+      },
+      "TET2_UGLS": {
+        "gene": "TET2",
+        "rank_product_pct": 0.6246,
+        "mean_rank_3cond": 96.3,
+        "raw_C0_mean_rank_3cond": 96.7,
+        "rank_gain_from_C0": 0.3,
+        "z_Rest_8hr_48hr": [
+          -3.05,
+          -2.68,
+          -1.99
+        ],
+        "rank_Rest_8hr_48hr": [
+          48,
+          36,
+          205
+        ],
+        "donor_pair_sign_concordance": 0.944,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 16
+      },
+      "RB1CC1_UGLS": {
+        "gene": "RB1CC1",
+        "rank_product_pct": 0.2871,
+        "mean_rank_3cond": 86.0,
+        "raw_C0_mean_rank_3cond": 110.7,
+        "rank_gain_from_C0": 24.7,
+        "z_Rest_8hr_48hr": [
+          5.46,
+          4.76,
+          2.23
+        ],
+        "rank_Rest_8hr_48hr": [
+          5,
+          31,
+          222
+        ],
+        "donor_pair_sign_concordance": 0.944,
+        "n_donor_pair_obs": 18,
+        "annotations": [],
+        "top_rank": 9
+      }
+    }
+  }
+}

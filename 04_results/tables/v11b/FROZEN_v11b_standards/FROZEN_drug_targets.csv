@@ -1,0 +1,22 @@
+drug,target,expected_sign,pmid,note
+rapamycin,MTOR,-1,19587680,rapamycin extends lifespan in mice
+everolimus,MTOR,-1,25540326,mTOR inhibition improves immune function in elderly
+LY294002,PIK3CA,-1,32686219,senolytic drug review; PI3K inhibitor
+LY294002,PIK3CB,-1,32686219,senolytic drug review; PI3K inhibitor
+LY294002,PIK3CD,-1,32686219,senolytic drug review; PI3K inhibitor
+MK-2206,AKT1,-1,32686219,senolytic drug review; AKT inhibitor
+MK-2206,AKT2,-1,32686219,senolytic drug review; AKT inhibitor
+venetoclax,BCL2,-1,32686219,senolytic drug review; BCL2 inhibitor
+navitoclax,BCL2L1,-1,26711051,navitoclax targets Bcl-2 family
+navitoclax,BCL2,-1,26711051,navitoclax targets Bcl-2 family
+ruxolitinib,JAK1,-1,26578790,JAK inhibition alleviates SASP/frailty
+ruxolitinib,JAK2,-1,26578790,JAK inhibition alleviates SASP/frailty
+stattic,STAT3,-1,32686219,senolytic drug review; STAT3 inhibitor
+vorinostat,HDAC1,-1,32686219,senolytic drug review; HDAC inhibitor
+vorinostat,HDAC2,-1,32686219,senolytic drug review; HDAC inhibitor
+vorinostat,HDAC3,-1,32686219,senolytic drug review; HDAC inhibitor
+JQ1,BRD4,-1,32686219,senolytic drug review; BET/BRD4 inhibitor
+17-DMAG,HSP90AA1,-1,32686219,senolytic drug review; HSP90 inhibitor
+17-DMAG,HSP90AB1,-1,32686219,senolytic drug review; HSP90 inhibitor
+parthenolide,NFKB1,-1,25754370,senolytic drug screening; NF-kB inhibitor
+parthenolide,RELA,-1,25754370,senolytic drug screening; NF-kB inhibitor

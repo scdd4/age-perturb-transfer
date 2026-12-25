@@ -1,110 +1,85 @@
-# age-perturb-transfer — reproducibility and transferability of age-program perturbation scores
+# `apt` v0.6.0 (`age-perturb-transfer` / `apt-transfer`)
 
-Code, derived result tables and manuscript source for the ISMB/ECCB 2027 proceedings paper
-*"Reproducibility and transferability of age-program perturbation scores across molecular
-signatures and experimental platforms"* (Zhengxian Yang, Southeast University).
+Reference implementation, frozen results, and manuscript source accompanying:
 
-Question: when population age-associated gene signatures are projected onto a genome-scale
-perturbation screen to rank interventions ("age-program scores"), how reproducible is that ranking
-across signature sources, what governs the agreement, can it be repaired, and does agreement
-transfer to external evidence? This repository contains the evaluation protocol, the closed-form
-prediction of the agreement matrix from the response covariance, the orthogonal module-basis
-projection and its provenance, the source-level inference (four cohorts; cohort-level quantities
-primary, signature-resampling sensitivity), the leave-one-cohort-out module construction, the
-information-loss analysis of the projection (effective sources, weight effective rank, angles,
-anchors, projection-strength continuum), the empirical-Bayes consensus / external-anchor tests,
-the design-envelope simulation, the robustness analyses (leave-one-source-out, split-half sources,
-weight-subspace rank, weight truncation, gene subsets, anchor subsets, extended envelope grid) and
-the `apt` command-line toolkit that implements them.
+> **Unified response-metric factor consensus and oblique deconfounding for cross-cohort T-cell age-program perturbation scoring**  
+> Zhengxian Yang (Southeast University, Nanjing, Jiangsu, China; `220256509@seu.edu.cn`)  
+> *ISMB/ECCB 2027 Proceedings (Bioinformatics)*
 
-## Quick start (no data download needed)
+Requires Python >= 3.9 and only `numpy >= 1.22`, `scipy >= 1.8`, and `pandas >= 1.5`.  
+To avoid command-name collision with Debian/Ubuntu `apt`, the installed package provides the primary CLI alias `apt-transfer` alongside the compatible `apt` entry point.
+
+---
+
+## Install & Verify
 
 ```bash
-pip install numpy scipy                      # the toolkit needs only these
-python apt.py selftest                       # built-in check
-E=examples/example_real/zhu_rest_300targets.npz
-W=examples/example_real/signatures6.npz
-M=examples/example_real/modules_cd4_v2.csv
-python apt.py matrix $E $W --modules $M      # raw vs module-projected cross-source mean Spearman
-python apt.py arcsin $E $W                   # closed-form prediction (6/pi) arcsin(r/2) from C = cov(A)
-python apt.py null   $E $W --n 200           # gene-permutation null
-python apt.py eb     $E $W --anchor examples/example_real/panel22_anchor.csv
-python tests/test_apt.py                     # unit tests (or: pytest tests/)
+pip install -e .
+apt-transfer selftest
+pytest -q
 ```
 
-On the 300-target realistic slice: raw mean 0.157 (predicted 0.131, pair r 0.998), strict
-module-projected 0.648 (predicted 0.628). See `apt.py --help` and `examples/example_real/meta.json`
-for formats and provenance of the example matrices.
+All 14 unit and end-to-end CLI tests verify exact KKT optimality ($<10^{-12}$), the Lipschitz perturbation bound (Theorem 1(iv)), exact noise-cohort zeroing (Theorem 1(iii)), FWL `c-oblique` score-space orthogonality, `ctrl-bin` ($H_B$), and donor OLS signature fitting (`fit-ols`).
 
-| subcommand | statistic |
+---
+
+## End-to-End Workflow (`pseudobulk -> fit-ols -> audit -> ctrl-bin / c-oblique / perturb-gls`)
+
+```bash
+# 1. Fit donor-level OLS aging signature from pseudobulk counts + donor metadata
+apt-transfer fit-ols donor_pseudobulk.csv donor_meta.csv --counts --age-col age --sex-col sex \
+    --name cohortA --out cohortA_sig.npz
+
+# 2. Audit DC-offset confounding (sum w, row-mean rho, C0 vs C1 agreement)
+apt-transfer audit perturb_effects.npz multi_cohort_weights.npz
+
+# 3. Unified-PerturbGLS (Theorem 1): exact strictly convex NNQP multi-factor ridge-BLUP
+#    with B=25 expression-stratified H_B centering, zero-leakage internal LOO-CV lambda,
+#    and optional Frisch-Waugh-Lovell C-Oblique score-space deconfounding
+apt-transfer perturb-gls perturb_effects.npz multi_cohort_weights.npz \
+    --mode offdiag --bins 25 --expr-axis baseline_expr.csv \
+    --nuisance cell_state_nuisance.npz --out consensus_ugls.npz
+
+# Alternative multi-factor communality reliability (--mode comm) or standalone operators:
+apt-transfer ctrl-bin perturb_effects.npz multi_cohort_weights.npz --expr-axis baseline_expr.csv --n-bins 25
+apt-transfer c-oblique perturb_effects.npz multi_cohort_weights.npz cell_state_nuisance.npz --eps 1e-4
+```
+
+### Exact Strictly Convex Non-Negative Ridge-BLUP (`unified_gls_nnqp.py`)
+- Solves $\alpha^*_\lambda(\hat\theta) = \arg\min_{\alpha \in \mathbb{R}_+^K} \{\frac{1}{2}\alpha^\top (G + \lambda I_K)\alpha - \alpha^\top \hat\theta\}$ to machine precision ($<10^{-15}$ KKT residual) via Cholesky factorization + Lawson–Hanson active-set NNLS on the $K \times K$ training response Gram matrix $G = \tilde W C_\epsilon \tilde W^\top$, selecting $\lambda$ via strictly zero-leakage internal LOO-CV on $G$ (recomputing $\hat\theta^{(-h)}$ inside each fold) with **zero regime-switching threshold**.
+- Primary recommended mode: `--mode offdiag` (parameter-free mean off-diagonal reliability $\hat\theta_k = \max(0, \frac{1}{K-1}\sum_{j\neq k} G_{kj})$); eigenmode Kaiser communality variant available via `--mode comm`.
+- Automatically zeroes uncorrelated noisy cohorts (exact $\alpha^*_{\lambda,k} = 0$ for all $\lambda > 0$ in the population limit; controlled by the unnormalized Lipschitz bound in finite samples) while decorrelating redundant cohort clusters in multi-factor panels.
+
+---
+
+## Repository Contents & Reproducibility
+
+| Path | Description |
 |---|---|
-| `matrix` | pairwise Spearman matrix between source score vectors `s_k = E w_k`; mean over the 15 pairs; with `--modules`, after projecting each weight with the orthogonal projection `P = Bᵀ(BBᵀ)⁺B` onto the module subspace: `w -> P w` |
-| `arcsin` | `r_ij = w_iᵀCw_j / sqrt((w_iᵀCw_i)(w_jᵀCw_j))`, `C = cov(A)`, `A = E − mean(E)`; predicts `E[ρ_ij] = (6/π) arcsin(r_ij/2)` |
-| `module` | observed and predicted mean agreement before and after module projection |
-| `null` | random gene permutations applied to all weight vectors simultaneously |
-| `eb` | empirical-Bayes consensus across sources (`g_i = (1−λ_i)e_i + λ_i ē`, `λ_i = min(λ σ_i²/mean σ², 1)`); λ grid 0…1; optional anchor correlation |
-| `reliability` | target-sampling reliability: 24 target folds, Fisher-z of the cross-source mean per fold, `SE = sd/√24` |
-| `envelope` | design-envelope simulation on a covariance spectrum |
-| `selftest` | built-in toy check |
+| `apt.py`, `unified_gls_nnqp.py`, `perturb_gls.py`, `unified_gls.py` | Core `apt` v0.6.0 Python package (`apt-transfer`) |
+| `tests/test_apt.py` | 14 unit and end-to-end CLI tests (KKT, Lipschitz bound, noise zeroing, FWL `c-oblique`) |
+| `examples/` | Toy and real-subset `.npz`/`.csv` inputs for immediate local CLI execution |
+| `05_manuscript/ismb2027/` | Camera-ready ISMB/ECCB 2027 main manuscript (`ismb2027_main.{tex,pdf}`, 9 pp.), supplement (`ismb2027_supplement.{tex,pdf}`, 15 pp., Notes S1–S22, Tables S1–S42), vector figures (`ismb_fig1..3.{pdf,png}`), `v18_numbers.tex` (2,720 verified macros), `refs.bib`, and unmodified official `oup-authoring-template.cls` (MD5 `a5f94b5d380e91e38d834f6a9653e8c7`) |
+| `03_results/v18_polish/v18_FINAL_FREEZE_MANIFEST.json` | 88-file SHA256 reproducibility manifest covering all frozen JSON/CSV results (`v11`–`v18`) and `02_code/v17/unified_gls_nnqp.py` |
+| `03_results/{v17_closure,v18_polish}/`, `04_results/tables/` | All 88 SHA256-verified frozen experimental tables and audits |
+| `02_code/` | End-to-end analysis, figure, macro-injection, supplement-builder, and 48-gate audit scripts (`v11`–`v18`) |
+| `docs/AUDIT_V18_FINAL_SUBMISSION.md` | Complete 48/48 PASS automated and visual submission audit report |
 
-## Repository layout
+### Rebuilding the Manuscript from Source
 
-```
-apt.py, pyproject.toml, tests/, examples/     the apt toolkit
-02_code/scripts/                              analysis scripts (see 02_code/scripts/README.md for inputs)
-02_code/src/pb_paths.py                       input-path configuration (environment variables)
-02_code/src/pb_core.py                        small shared helpers
-03_runs/reproduce_all.sh                      one-command pipeline (STAGE=core|ext|v2 … v10|figures|tables)
-03_runs/rebuild_figures.sh                    rebuild the manuscript figures
-04_results/tables/                            derived result tables (screen_v3.json … screen_v10_infoloss.json, …)
-04_results/figures/                           figures of the paper (ismb_fig1/2/3, fig10_v7; PNG + PDF)
-05_manuscript/ismb2027/                       LaTeX source of the proceedings paper and supplement
-docs/module_provenance.md                     provenance of the CD4 age modules (CD4_AGE_MODULES_V2)
-requirements-analysis.txt                     Python packages used by the full analysis pipeline
+```bash
+cd 05_manuscript/ismb2027
+pdflatex -interaction=nonstopmode ismb2027_main.tex
+bibtex ismb2027_main
+pdflatex -interaction=nonstopmode ismb2027_main.tex
+pdflatex -interaction=nonstopmode ismb2027_main.tex
+
+pdflatex -interaction=nonstopmode ismb2027_supplement.tex
+pdflatex -interaction=nonstopmode ismb2027_supplement.tex
 ```
 
-## Reproducing the paper's screen-level numbers
-
-The full pipeline starts from public data:
-
-| dataset | uses |
-|---|---|
-| GSE314342 (Zhu 2026, CD4⁺ T-cell genome-scale CRISPRi Perturb-seq; DE statistics `GWCD4i.DE_stats.h5ad` and supplementary tables) | main screen (11,287 / 11,415 / 11,281 targets), Zhu signature, external anchor, arrayed bulk panel |
-| GSE78840 (Kasela 2017), GSE275067, GSE271896 (SoundLife), CIMA (Yin 2026), SoundLife frozen baseline | the other five age signatures; the ten CD4 age modules are the frozen `CD4_AGE_MODULES_V2` table built by the OpenAge pipeline from GSE275067 (discovery) and GSE271896 (replication) — see `docs/module_provenance.md` |
-| GSE171677 / GSE171736 (Freimer 2022) | 22-target panel |
-| GSE271788 (Weinstock 2024), GSE218985 (McCutcheon 2023), GSE249595 (Song 2025), GSE278572 (Arce 2025), GSE179609 (Giles 2022) | further panels and the external age anchor |
-
-Run `python 02_code/scripts/01_check_inputs.py` first: it checks that every external input
-exists, reports its size and compares its checksum with the value recorded when the analyses were
-frozen (paths are configured through the environment variables in `02_code/src/pb_paths.py`).
-Then `bash 03_runs/reproduce_all.sh` runs the whole pipeline on a Linux workstation; individual
-stages are selected with `STAGE=core|ext|v2|v3|v4|v5|v6|v6b|v7|v8|v9|v10|figures|tables`
-(see the header of the script).
-
-`35_external_screen.py` builds the 5,116-gene × target log-fold-change matrix from the h5ad file;
-`50_screen_protocol.py`, `52_screen_method.py`, `53_reliability.py`, `54_v3_upgrades.py` produce
-`screen_protocol.json`, `screen_method.json`, `screen_v3.json`; `62_hier_eb.py` produces
-`screen_v7.json` (covariance spectrum, variance decomposition, reliability, EB consensus,
-GSE179609 anchor, design-envelope simulation); `68_v8_robustness.py` produces `screen_v8.json`
-(leave-one-source-out, split-half source subsets, module-rank / weight-threshold / gene-subset
-sensitivity, anchor-subset sensitivity, extended envelope); `71_projection_audit.py` and
-`73_closed_form_diag.py` produce `screen_v9_projection.json` and `screen_v9_closedform.json`
-(projection-operator audit, closed-form diagnostics); `72_source_level.py`,
-`74_loco_modules.py` and `75_info_loss.py` produce `screen_v10_sources.json`,
-`screen_v10_loco.json` and `screen_v10_infoloss.json` (four-cohort source-level inference,
-leave-one-cohort-out modules, agreement gain versus information loss); `63_fig10_v7.py`,
-`65_ismb_figs.py` and `69_fig11_v8.py` draw the figures; `66_ismb_supp.py` writes the LaTeX
-supplementary tables (Tables S1–S51, including the v10 tables S41–S42 and S45–S51; S52–S53 are
-hand-written in the supplement); `67_xlsx_v7.py` and `70_xlsx_v8.py` write the workbook sheets.
-All scripts read results from `04_results/tables/` relative to the repository root.
-
-## Data and code availability
-
-Derived matrices, result tables and the manuscript source are in this repository. Primary data are
-public (GEO accessions above). The pre-computed genome-scale cache files
-(`screen_logfc_5116.npy`, about 0.7 GB, and the Jurkat/primary-CD4 derived arrays) are produced by
-the scripts from the public GEO deposits and are not stored here.
-
-## License
-
-MIT (see `LICENSE`). The manuscript text is released under CC BY 4.0.
+### Input Formats & Runtime
+- **Effects (`effects.npz`)**: `E` (`n_targets x n_genes`), `genes` (`n_genes`), `targets` (`n_targets`).
+- **Weights (`weights.npz` or `.csv`)**: aligned by gene symbol; genes missing from a cohort are imputed to 0 prior to centering (`fit-ols` retains genes with >=80% finite values and non-zero variance).
+- **Performance**: On a genome-scale Perturb-seq screen (`11,415 targets x 5,116 genes`, `K=11` cohorts), computing $C$, $H_B$, `c-oblique`, and `Unified-PerturbGLS` takes ~2.5 s and <1.2 GB RAM on a standard workstation CPU.
+- **Full Subcommand Suite**: `fit-ols`, `ctrl-bin`, `c-oblique`, `perturb-gls`, `audit`, `matrix`, `null`, `arcsin`, `module`, `eb`, `reliability`, `envelope`, `selftest` (gene-centering via `--center {none,weights,rows}`; spectral ridge helper `ridge_svd` implements Supplementary Note S8).

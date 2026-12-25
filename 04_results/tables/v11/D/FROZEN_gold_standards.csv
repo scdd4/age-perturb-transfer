@@ -1,0 +1,81 @@
+gene_set,source,gene,axis_index,direction
+GO_cellular_senescence,GO_BP:Negative Regulation Of Cellular Senescence (GO:2000773),CDK6,2144,two_sided_abs_score
+GO_cellular_senescence,GO_BP:Negative Regulation Of Cellular Senescence (GO:2000773),FBXO5,1989,two_sided_abs_score
+GO_cellular_senescence,GO_BP:Negative Regulation Of Cellular Senescence (GO:2000773),MAP3K3,4357,two_sided_abs_score
+GO_cellular_senescence,GO_BP:Negative Regulation Of Cellular Senescence (GO:2000773),RBL1,4894,two_sided_abs_score
+GO_cellular_senescence,GO_BP:Negative Regulation Of Cellular Senescence (GO:2000773),ZKSCAN3,1780,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,AGO1,120,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,AGO3,121,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,ANAPC16,2748,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,ANAPC5,3412,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,ANAPC7,3381,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,ATM,3079,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,BMI1,2687,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CBX6,5072,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CCNA2,1417,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CDK2,3268,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CDK6,2144,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CDKN1A,1829,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CDKN1B,3176,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CDKN2A,2475,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CDKN2D,4578,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CEBPB,4924,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,CXCL8,1353,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,E2F2,67,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,E2F3,1763,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,EHMT1,2657,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,EHMT2,1802,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,ETS2,4983,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,EZH2,2229,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,HIRA,5009,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,JUN,179,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,KDM6B,4181,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MAP2K6,4381,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MAP3K5,1961,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MAP4K4,730,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MAPK1,5015,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MAPK14,1825,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MAPK8,2719,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MAPK9,1734,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MDM2,3309,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MDM4,459,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MINK1,4164,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,MOV10,283,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,NBN,2371,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,NFKB1,1395,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,PHC2,113,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,PHC3,1206,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,POT1,2191,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,RAD50,1635,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,RB1,3508,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,RNF2,430,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,SCMH1,134,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,SP1,3256,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,STAT3,4281,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,SUZ12,4240,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,TERF1,2354,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,TFDP1,3562,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,TFDP2,1168,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,TNIK,1210,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,TNRC6A,4001,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,TNRC6B,5080,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,TP53,4180,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,UBC,3440,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,UBE2D1,2724,two_sided_abs_score
+Reactome_cellular_senescence,Reactome:Cellular Senescence,UBE2S,4804,two_sided_abs_score
+known_regulators,Zhu aging anchor known_regulators==True,DEPDC5,5046,two_sided_abs_score
+known_regulators,Zhu aging anchor known_regulators==True,RPTOR,4411,two_sided_abs_score
+known_regulators,Zhu aging anchor known_regulators==True,TSC1,2637,two_sided_abs_score
+known_regulators,Zhu aging anchor known_regulators==True,TSC2,3941,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),CCR7,4276,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),CD27,3147,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),CDKN1A,1829,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),CDKN2A,2475,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),GZMB,3588,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),GZMH,3587,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),IL7R,1495,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),LEF1,1403,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),NKG7,4773,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),PRF1,2745,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),SELL,396,two_sided_abs_score
+markers_12,canonical T-cell aging markers (exploratory),TCF7,1642,two_sided_abs_score

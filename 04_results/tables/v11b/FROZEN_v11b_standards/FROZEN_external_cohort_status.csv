@@ -1,0 +1,5 @@
+source,doi,status
+Terekhova2023_Immunity,10.1016/j.immuni.2023.10.013,not_open_access; supplementary tables not retrievable (Cell Press paywall)
+Zhang2023_NatImmunol_HELIOS,10.1038/s41590-022-01369-x,source data checked (MOESM4-13): no old-vs-young CD4 DE table; only functional/source-data panels
+Wnt2020_NatCommun,10.1038/s41467-020-14442-6,source data checked (MOESM5-6): no old-vs-young CD4 DE table
+GSE143215,GEO,subseries of GSE143214 (prohibited); skipped

@@ -1,0 +1,171 @@
+{
+ "frozen_at_utc": "2026-12-22T19:07:30.318856+00:00",
+ "axis_n": 5116,
+ "raw_files": {
+  "01_data/raw_ext/v11b_gold/gwas/MOESM13.xlsx": {
+   "size": 2133550,
+   "md5": "cc35d2a464a5bcebdc5f430e42b0be1f",
+   "sha256": "2304041172dde8d8b7e8873d6c922508b3835ac4b99e2f9a7562246f1b274309"
+  },
+  "01_data/raw_ext/v11b_gold/gwas/MOESM14.xlsx": {
+   "size": 2139492,
+   "md5": "cad2f81e9655d62c8d42ad0d061da4b9",
+   "sha256": "d25b8c8efaf0e7bcab9183e068bc84ac557e6f3bce0069efc8e07c3de36bdfd6"
+  },
+  "01_data/raw_ext/v11b_gold/gwas/MOESM15.xlsx": {
+   "size": 2219454,
+   "md5": "01a25364d051e2c4f2b72bdbcb042ab0",
+   "sha256": "db5143f1ae632dec38f9381e4100314181b1fe5cab6628ed918d96d43ca44aff"
+  },
+  "01_data/raw_ext/v11b_gold/gwas/deelen_MOESM2.xlsx": {
+   "size": 35677,
+   "md5": "9e32ce0787ed34227578c61bb0c50f8d",
+   "sha256": "ec7b32cff30c2849f17534020744f93de9bcdb2b2f3cff59b7bdfb8708750d06"
+  },
+  "01_data/raw_ext/v11b_gold/gwas/deelen_MOESM3.xlsx": {
+   "size": 18845,
+   "md5": "153bd025295567fe85b226634bfb35ff",
+   "sha256": "fdaf2bc827bdc36bd11d279ae72dd629aa17a7a33f3448f32ad3edabb3ae52c2"
+  },
+  "01_data/raw_ext/v11b_gold/gwas/timmers_supp2.xlsx": {
+   "size": 80499,
+   "md5": "132ac4024b227447320d486755fa936a",
+   "sha256": "d901fc5005417edf7b95f4c5a917dc677a6ac5ac72468c56aadaa5bf38a9e339"
+  },
+  "01_data/raw_ext/v11b_gold/hagr/cellAge.zip": {
+   "size": 21540,
+   "md5": "a0543f64ca6574a7b6ffb5bc0bfe1418",
+   "sha256": "943506acb3715a8d507459d69bc9a64c3e7863c809c62457171de03dc0062845"
+  },
+  "01_data/raw_ext/v11b_gold/hagr/dataset.zip": {
+   "size": 45365,
+   "md5": "9258c06fcd2343cc7a769fbecb15e369",
+   "sha256": "d12f59717de60a207748f53bdbcdb484ed07e30d8608eb8e4a101e2a08d7fa80"
+  },
+  "01_data/raw_ext/v11b_gold/hagr/human_genes.zip": {
+   "size": 9465,
+   "md5": "2172ffe8a8f85557c8f9d27cf4eb2be5",
+   "sha256": "cd4b1d63c9a3fb9574da8453487ad528622b2ae70b6afcde0c8b372b08c52c7b"
+  },
+  "01_data/raw_ext/v11b_gold/hagr/longevity_genes.zip": {
+   "size": 24769,
+   "md5": "440e52c4c755da8033bf783e88dc4e9f",
+   "sha256": "5226be2961140bf1b7776a23b7eb7aede4c7a5e896f3bc21f33e1ddd30625763"
+  },
+  "01_data/raw_ext/v11b_gold/hagr/models_genes.zip": {
+   "size": 48796,
+   "md5": "a4d32643f938ed467d83601d8ed41863",
+   "sha256": "12c08f92de4cb464894bb739a1926720213c1b6850533f773d8e2baa0a437d1c"
+  },
+  "01_data/raw_ext/v11b_gold/hagr/models_human_homologs.txt": {
+   "size": 64720,
+   "md5": "47ab22c1d418d1e950c094fa88c1095e",
+   "sha256": "1de59fcc0c8fb73ff2dd3c58529fbe6df50006a2067aa41bbad3798d23bd3717"
+  },
+  "01_data/raw_ext/v11b_gold/senmayo/senmayo_MOESM4.xlsx": {
+   "size": 18448,
+   "md5": "d662fb762bde6dd6f347c50c369d3af6",
+   "sha256": "812770a73c8864fc6b45e1cc7b9deabbb2e50a0fbee564aa1b4a219debb90bcd"
+  }
+ },
+ "frozen_files": {
+  "FROZEN_cellage.csv": {
+   "md5": "c732ed6461f58ed2f84acdcac06dfc7e",
+   "sha256": "04376ccabe0ead0b4634e7602439e7ead351329bbb04886e32a2016a20cc9328",
+   "n_rows": 845
+  },
+  "FROZEN_drug_targets.csv": {
+   "md5": "0e45c8fd468d5c0d92e443836b3049bb",
+   "sha256": "974884dc910da9ae3ace0e064e48fad3eeb061ed0f166345699343243f3f5ebd",
+   "n_rows": 21
+  },
+  "FROZEN_external_cohort_status.csv": {
+   "md5": "c0f03fdcf4facbb9b5a1b8ff423176e5",
+   "sha256": "3303e33fc7f6d0f3898e5eade14979e8a88d5e70a3d1c74390bf7cdf4173fefd",
+   "n_rows": 4
+  },
+  "FROZEN_genage_human.csv": {
+   "md5": "1cc2e60693312e7d2a348e026d2cf6b7",
+   "sha256": "f018d1d209a2a3a669fa615bf389ad28a61097b3cc26548005c5c1da9aba8d92",
+   "n_rows": 307
+  },
+  "FROZEN_genage_models_human.csv": {
+   "md5": "5e40ecf7558647e614e1649e635f7466",
+   "sha256": "85faed0e93daae97b6b456779fec107b8b1d526b72d6c0e414d5ab7e02958e7c",
+   "n_rows": 865
+  },
+  "FROZEN_longevity_gwas.csv": {
+   "md5": "0766397b3d36ceab60df8f54b69b5d99",
+   "sha256": "c71ca26cbd7d94b2ff2bba5d9dcae9badd232c502e2ca921b5875433432db4ba",
+   "n_rows": 240
+  },
+  "FROZEN_longevity_gwas_union.csv": {
+   "md5": "f213b190816cbf9ee24ee0e306e88500",
+   "sha256": "a152aa28176fc5b54fe5f6cb35cb849244ba1ab87faed7aab11a15c34acebfc0",
+   "n_rows": 210
+  },
+  "FROZEN_senmayo.csv": {
+   "md5": "1cec91b654da644b3f3b54eb49c6d5d0",
+   "sha256": "b8c1edc5f79bd2a511f9dd8d50000d5ab53cb86122aaeb25f7ff356cba2e514c",
+   "n_rows": 125
+  },
+  "FROZEN_tcell_regulators.csv": {
+   "md5": "87db814be2ef21f09dacf76e90549f4e",
+   "sha256": "665107c66041228a439e62bad40889ac0f57ebddb95d0330ceac30b1e49a4acc",
+   "n_rows": 30
+  }
+ },
+ "genage_human": {
+  "n": 307,
+  "n_on_axis": 130
+ },
+ "genage_models_human": {
+  "n_total": 865,
+  "n_conflict": 32,
+  "n_pro": 390,
+  "n_anti": 443,
+  "n_on_axis": 288,
+  "n_on_axis_nonconflict": 277
+ },
+ "cellage": {
+  "n": 845,
+  "n_induces": 370,
+  "n_inhibits": 475,
+  "n_on_axis": 334
+ },
+ "senmayo": {
+  "n": 125,
+  "n_on_axis": 32
+ },
+ "longevity_gwas": {
+  "Deelen2019_NatCommun": {
+   "n_genes": 99,
+   "n_on_axis": 28
+  },
+  "Timmers2019_eLife": {
+   "n_genes": 16,
+   "n_on_axis": 3
+  },
+  "Zenin2019_CommunBiol": {
+   "n_genes": 105,
+   "n_on_axis": 35
+  },
+  "union": {
+   "n_genes": 210,
+   "n_on_axis": 58
+  }
+ },
+ "drug_targets": {
+  "n_rows": 21,
+  "n_targets": 19,
+  "n_on_axis": 16,
+  "n_drugs": 12
+ },
+ "tcell_regulators": {
+  "n": 30,
+  "n_stem": 10,
+  "n_driver": 20,
+  "n_on_axis": 24
+ },
+ "external_cohort": "EXT_COHORT_SKIPPED (timeboxed search; see FROZEN_external_cohort_status.csv)"
+}

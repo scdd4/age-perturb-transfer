@@ -1,0 +1,2208 @@
+{
+ "meta": {
+  "script": "02_code/scripts/v11/D/03b_gold_standard_auroc_fast.py",
+  "git_hash": "019d798490f789f2eca6066e8fc2122659b11d02",
+  "prereg_sha256": "71f54b9a354044192aedf7e56aa9e1e051347f6ed8fd23ebd27406d43f7caf32",
+  "seed": 20261223,
+  "inputs": [
+   {
+    "path": "/home/sine/ProB/01_data/derived/screen_logfc_5116.npy",
+    "size": 695428240,
+    "md5": "c66fc70bbc8867442db6e0980769f7fb",
+    "sha16": "29ba7bfc0aa18bca"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/screen_logfc_5116_meta.npz",
+    "size": 1101845,
+    "md5": "8fed540a302963bc94665d917dcf18f1",
+    "sha16": "ab149180f1086b45"
+   },
+   {
+    "path": "/home/sine/ProB/01_data/derived/arrays.npz",
+    "size": 5238758,
+    "md5": "1f5db5386c6a3149025b1877d7083e07",
+    "sha16": "e4f6d2b85c1b9f96"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_MODULES_V2.parquet",
+    "size": 176841,
+    "md5": "24fc0baf3519ad9a7c522d83a886cd40",
+    "sha16": "3ba6965ef4219299"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_EFFECTS.parquet",
+    "size": 15249604,
+    "md5": "64f877a357fba9b6770cbcf7cc29c115",
+    "sha16": "33303dd570a83d53"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_AGE_REPLICATION.parquet",
+    "size": 7632775,
+    "md5": "4f1176cc9ec4b5acdfac25b74894af03",
+    "sha16": "8f80cf8984fefa85"
+   },
+   {
+    "path": "/home/sine/oa35/07_results/R8_01R/05_AGE/CD4_CIMA_AGE_EFFECTS_R2.parquet",
+    "size": 8029712,
+    "md5": "1ed8a477445b561b972d2e5adc392d4d",
+    "sha16": "37d8df7b0ea5ef6c"
+   },
+   {
+    "path": "/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables/CD4T_aging_signature_DE_results_full.suppl_table.csv",
+    "size": 1988893,
+    "md5": "b8e372ecc73bfe68ee8699f5c9b1d12b",
+    "sha16": "dafe362cab04045d"
+   },
+   {
+    "path": "/home/sine/oa35/02_data/raw/GSE314342_czi/suppl_tables/aging_prediction_condition_comparison_regulator_coefficients.csv",
+    "size": 1224277,
+    "md5": "9f89f82e4ea620a1e8108780df933533",
+    "sha16": "77fbb57951258365"
+   },
+   {
+    "path": "/home/sine/OpenAge/experiments/OpenAge_R6_01/12_CONFIGS/GO_Biological_Process_2023.gmt",
+    "size": 1374880,
+    "md5": "1d0c46f1bbf5b371001ccf19dc4bb3e7",
+    "sha16": "4be7e1b5ed62ab3a"
+   },
+   {
+    "path": "/home/sine/OpenAge/experiments/OpenAge_R6_01/12_CONFIGS/Reactome_Pathways_2024.gmt",
+    "size": 887130,
+    "md5": "c30ddaf5ce1a1e8fd7f7850b39ebe4f6",
+    "sha16": "1a7c43cb503d9db2"
+   },
+   {
+    "path": "/home/sine/ProB/04_results/tables/v11/D/FROZEN_gold_standards.csv",
+    "size": 7233,
+    "md5": "7203dbe86da56406e2167468175435ab",
+    "sha16": "053650eeb230edb4"
+   }
+  ],
+  "runtime_s": 40.0,
+  "definitions_version": "v11.0",
+  "note": "D2 frozen gold-standard AUROC; nperm=1000; rank-sum null (equiv to roc_auc_score <1e-9)"
+ },
+ "frozen": {
+  "path": "/home/sine/ProB/04_results/tables/v11/D/FROZEN_gold_standards.csv",
+  "md5": "7203dbe86da56406e2167468175435ab",
+  "frozen_at_utc": "2026-12-22T17:23:28.587650+00:00",
+  "sets": {
+   "GO_cellular_senescence": {
+    "n_genes_total": 17,
+    "n_on_axis": 5,
+    "source": "GO_BP:Negative Regulation Of Cellular Senescence (GO:2000773)"
+   },
+   "Reactome_cellular_senescence": {
+    "n_genes_total": 167,
+    "n_on_axis": 59,
+    "source": "Reactome:Cellular Senescence"
+   },
+   "GO_SASP": {
+    "n_genes_total": 0,
+    "n_on_axis": 0,
+    "source": "GO_BP:None"
+   },
+   "known_regulators": {
+    "n_genes_total": 5,
+    "n_on_axis": 4,
+    "source": "Zhu aging anchor known_regulators==True"
+   },
+   "markers_12": {
+    "n_genes_total": 12,
+    "n_on_axis": 12,
+    "source": "canonical T-cell aging markers (exploratory)"
+   }
+  },
+  "terms": {
+   "GO_cellular_senescence": "Negative Regulation Of Cellular Senescence (GO:2000773)",
+   "Reactome_cellular_senescence": "Cellular Senescence",
+   "GO_SASP": null
+  },
+  "fallback": "HAGR GenAge/CellAge unreachable from S1 (curl timeout); MSigDB GO-BP/Reactome senescence sets + Zhu known_regulators used instead"
+ },
+ "conditions": {
+  "Rest": {
+   "C0": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.417,
+     "auprc": 0.0005,
+     "mwu_p": 0.5656047672550479,
+     "perm_p": 0.7382617382617382,
+     "perm_null_mean": 0.5118,
+     "auroc_partial_l2": 0.4366,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5539,
+     "auprc": 0.0065,
+     "mwu_p": 0.1751187998997733,
+     "perm_p": 0.1108891108891109,
+     "perm_null_mean": 0.5081,
+     "auroc_partial_l2": 0.5539,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5466,
+     "auprc": 0.0006,
+     "mwu_p": 0.7468192270506235,
+     "perm_p": 0.4015984015984016,
+     "perm_null_mean": 0.5055,
+     "auroc_partial_l2": 0.5976,
+     "sign_conc_vs_anchor": 0.75
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.4819,
+     "auprc": 0.001,
+     "mwu_p": 0.835319452276903,
+     "perm_p": 0.6173826173826173,
+     "perm_null_mean": 0.5073,
+     "auroc_partial_l2": 0.4906,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.407,
+     "auprc": 0.0004,
+     "mwu_p": 0.519535822759772,
+     "perm_p": 0.7422577422577422,
+     "perm_null_mean": 0.5085,
+     "auroc_partial_l2": 0.4345,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.55,
+     "auprc": 0.0059,
+     "mwu_p": 0.20863945442901288,
+     "perm_p": 0.15884115884115885,
+     "perm_null_mean": 0.5105,
+     "auroc_partial_l2": 0.5558,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.51,
+     "auprc": 0.0007,
+     "mwu_p": 0.9446331915167175,
+     "perm_p": 0.46853146853146854,
+     "perm_null_mean": 0.4982,
+     "auroc_partial_l2": 0.5376,
+     "sign_conc_vs_anchor": 0.5
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.461,
+     "auprc": 0.0011,
+     "mwu_p": 0.6540635092169742,
+     "perm_p": 0.7192807192807192,
+     "perm_null_mean": 0.5106,
+     "auroc_partial_l2": 0.4809,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_Pperp": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.5168,
+     "auprc": 0.0004,
+     "mwu_p": 0.9073265209363188,
+     "perm_p": 0.4985014985014985,
+     "perm_null_mean": 0.5123,
+     "auroc_partial_l2": 0.5452,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.549,
+     "auprc": 0.0057,
+     "mwu_p": 0.21756874081109512,
+     "perm_p": 0.13386613386613386,
+     "perm_null_mean": 0.5061,
+     "auroc_partial_l2": 0.5545,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.6339,
+     "auprc": 0.0009,
+     "mwu_p": 0.35388997603099515,
+     "perm_p": 0.1968031968031968,
+     "perm_null_mean": 0.5007,
+     "auroc_partial_l2": 0.6603,
+     "sign_conc_vs_anchor": 0.5
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.5667,
+     "auprc": 0.0014,
+     "mwu_p": 0.44354385445632416,
+     "perm_p": 0.23176823176823177,
+     "perm_null_mean": 0.5067,
+     "auroc_partial_l2": 0.559,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_Zhu_OneK1K": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.5259,
+     "auprc": 0.0006,
+     "mwu_p": 0.8576735339363484,
+     "perm_p": 0.44655344655344653,
+     "perm_null_mean": 0.5059,
+     "auroc_partial_l2": 0.517,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5212,
+     "auprc": 0.0059,
+     "mwu_p": 0.5934903612564741,
+     "perm_p": 0.36363636363636365,
+     "perm_null_mean": 0.507,
+     "auroc_partial_l2": 0.5188,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.7945,
+     "auprc": 0.0035,
+     "mwu_p": 0.04134268411378549,
+     "perm_p": 0.017982017982017984,
+     "perm_null_mean": 0.4963,
+     "auroc_partial_l2": 0.8055,
+     "sign_conc_vs_anchor": 1.0
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.5345,
+     "auprc": 0.0032,
+     "mwu_p": 0.6922395543739601,
+     "perm_p": 0.3676323676323676,
+     "perm_null_mean": 0.5058,
+     "auroc_partial_l2": 0.5521,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_Zhu_OneK1K": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.5251,
+     "auprc": 0.0005,
+     "mwu_p": 0.8622549988986818,
+     "perm_p": 0.42957042957042957,
+     "perm_null_mean": 0.5019,
+     "auroc_partial_l2": 0.6088,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5335,
+     "auprc": 0.0058,
+     "mwu_p": 0.39965049421513776,
+     "perm_p": 0.21178821178821178,
+     "perm_null_mean": 0.5018,
+     "auroc_partial_l2": 0.5474,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.9776,
+     "auprc": 0.0096,
+     "mwu_p": 0.0009383051095717493,
+     "perm_p": 0.000999000999000999,
+     "perm_null_mean": 0.4928,
+     "auroc_partial_l2": 0.9359,
+     "sign_conc_vs_anchor": 1.0
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.3411,
+     "auprc": 0.0007,
+     "mwu_p": 0.06809309398375633,
+     "perm_p": 0.967032967032967,
+     "perm_null_mean": 0.4976,
+     "auroc_partial_l2": 0.358,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_GSE78840": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.6874,
+     "auprc": 0.0007,
+     "mwu_p": 0.19427999497458726,
+     "perm_p": 0.11688311688311688,
+     "perm_null_mean": 0.5128,
+     "auroc_partial_l2": 0.6783,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5707,
+     "auprc": 0.0066,
+     "mwu_p": 0.07527534737128418,
+     "perm_p": 0.060939060939060936,
+     "perm_null_mean": 0.5083,
+     "auroc_partial_l2": 0.5641,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.3444,
+     "auprc": 0.0003,
+     "mwu_p": 0.28119884218704594,
+     "perm_p": 0.8471528471528471,
+     "perm_null_mean": 0.5008,
+     "auroc_partial_l2": 0.3475,
+     "sign_conc_vs_anchor": 0.25
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.5689,
+     "auprc": 0.002,
+     "mwu_p": 0.4288703967655275,
+     "perm_p": 0.25074925074925075,
+     "perm_null_mean": 0.5067,
+     "auroc_partial_l2": 0.5746,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_GSE78840": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.7141,
+     "auprc": 0.0008,
+     "mwu_p": 0.13804435231660991,
+     "perm_p": 0.06893106893106893,
+     "perm_null_mean": 0.5098,
+     "auroc_partial_l2": 0.7046,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5563,
+     "auprc": 0.0065,
+     "mwu_p": 0.15691676367142368,
+     "perm_p": 0.10789210789210789,
+     "perm_null_mean": 0.5073,
+     "auroc_partial_l2": 0.5481,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.2053,
+     "auprc": 0.0003,
+     "mwu_p": 0.04120532339091717,
+     "perm_p": 0.983016983016983,
+     "perm_null_mean": 0.5071,
+     "auroc_partial_l2": 0.2311,
+     "sign_conc_vs_anchor": 0.25
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.5623,
+     "auprc": 0.0018,
+     "mwu_p": 0.4741348911714257,
+     "perm_p": 0.26673326673326675,
+     "perm_null_mean": 0.5052,
+     "auroc_partial_l2": 0.5759,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_GSE275067_disc": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.5396,
+     "auprc": 0.0006,
+     "mwu_p": 0.784178748421162,
+     "perm_p": 0.3966033966033966,
+     "perm_null_mean": 0.5,
+     "auroc_partial_l2": 0.559,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5902,
+     "auprc": 0.0062,
+     "mwu_p": 0.023218077611855126,
+     "perm_p": 0.01898101898101898,
+     "perm_null_mean": 0.5072,
+     "auroc_partial_l2": 0.5903,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.8187,
+     "auprc": 0.0013,
+     "mwu_p": 0.02729926248106672,
+     "perm_p": 0.014985014985014986,
+     "perm_null_mean": 0.4983,
+     "auroc_partial_l2": 0.8575,
+     "sign_conc_vs_anchor": 0.75
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.533,
+     "auprc": 0.0014,
+     "mwu_p": 0.7045738100519027,
+     "perm_p": 0.3646353646353646,
+     "perm_null_mean": 0.501,
+     "auroc_partial_l2": 0.5306,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_GSE275067_disc": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.5101,
+     "auprc": 0.0005,
+     "mwu_p": 0.9445110311639687,
+     "perm_p": 0.4595404595404595,
+     "perm_null_mean": 0.5016,
+     "auroc_partial_l2": 0.5436,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5741,
+     "auprc": 0.006,
+     "mwu_p": 0.06230234618457255,
+     "perm_p": 0.054945054945054944,
+     "perm_null_mean": 0.507,
+     "auroc_partial_l2": 0.5739,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.6185,
+     "auprc": 0.0011,
+     "mwu_p": 0.4117230675073861,
+     "perm_p": 0.2137862137862138,
+     "perm_null_mean": 0.5005,
+     "auroc_partial_l2": 0.6762,
+     "sign_conc_vs_anchor": 0.75
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.4933,
+     "auprc": 0.0014,
+     "mwu_p": 0.9391560493748442,
+     "perm_p": 0.5494505494505495,
+     "perm_null_mean": 0.5058,
+     "auroc_partial_l2": 0.4815,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_GSE271896_rep": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4379,
+     "auprc": 0.0004,
+     "mwu_p": 0.6672230061295337,
+     "perm_p": 0.6803196803196803,
+     "perm_null_mean": 0.5071,
+     "auroc_partial_l2": 0.4471,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5629,
+     "auprc": 0.0058,
+     "mwu_p": 0.11342743020392779,
+     "perm_p": 0.06693306693306693,
+     "perm_null_mean": 0.5026,
+     "auroc_partial_l2": 0.5628,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.2989,
+     "auprc": 0.0004,
+     "mwu_p": 0.16361287655482082,
+     "perm_p": 0.9170829170829171,
+     "perm_null_mean": 0.4975,
+     "auroc_partial_l2": 0.3001,
+     "sign_conc_vs_anchor": 0.25
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.5062,
+     "auprc": 0.0011,
+     "mwu_p": 0.94364975130028,
+     "perm_p": 0.5004995004995005,
+     "perm_null_mean": 0.5047,
+     "auroc_partial_l2": 0.5067,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_GSE271896_rep": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.3809,
+     "auprc": 0.0003,
+     "mwu_p": 0.4095407546028841,
+     "perm_p": 0.7932067932067932,
+     "perm_null_mean": 0.5038,
+     "auroc_partial_l2": 0.4272,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.551,
+     "auprc": 0.0058,
+     "mwu_p": 0.19923830113113128,
+     "perm_p": 0.14685314685314685,
+     "perm_null_mean": 0.5074,
+     "auroc_partial_l2": 0.56,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.7822,
+     "auprc": 0.0022,
+     "mwu_p": 0.05059514913919901,
+     "perm_p": 0.026973026973026972,
+     "perm_null_mean": 0.4945,
+     "auroc_partial_l2": 0.7249,
+     "sign_conc_vs_anchor": 0.0
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.4053,
+     "auprc": 0.001,
+     "mwu_p": 0.2769524627351615,
+     "perm_p": 0.8611388611388612,
+     "perm_null_mean": 0.5049,
+     "auroc_partial_l2": 0.4147,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_CIMA_CD4": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.335,
+     "auprc": 0.0003,
+     "mwu_p": 0.25297037972508096,
+     "perm_p": 0.8891108891108891,
+     "perm_null_mean": 0.5131,
+     "auroc_partial_l2": 0.3324,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.4392,
+     "auprc": 0.0076,
+     "mwu_p": 0.12623994262679222,
+     "perm_p": 0.951048951048951,
+     "perm_null_mean": 0.5066,
+     "auroc_partial_l2": 0.4379,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.3916,
+     "auprc": 0.0009,
+     "mwu_p": 0.45263237388965816,
+     "perm_p": 0.7602397602397603,
+     "perm_null_mean": 0.5043,
+     "auroc_partial_l2": 0.3919,
+     "sign_conc_vs_anchor": 0.25
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.6329,
+     "auprc": 0.0016,
+     "mwu_p": 0.1269610075662253,
+     "perm_p": 0.07892107892107893,
+     "perm_null_mean": 0.5105,
+     "auroc_partial_l2": 0.6334,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_CIMA_CD4": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.3467,
+     "auprc": 0.0003,
+     "mwu_p": 0.28845583231208793,
+     "perm_p": 0.8791208791208791,
+     "perm_null_mean": 0.5086,
+     "auroc_partial_l2": 0.3566,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5082,
+     "auprc": 0.0085,
+     "mwu_p": 0.8374733983004304,
+     "perm_p": 0.4785214785214785,
+     "perm_null_mean": 0.5064,
+     "auroc_partial_l2": 0.5101,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5505,
+     "auprc": 0.0005,
+     "mwu_p": 0.7263375695787457,
+     "perm_p": 0.3806193806193806,
+     "perm_null_mean": 0.5059,
+     "auroc_partial_l2": 0.488,
+     "sign_conc_vs_anchor": 0.75
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.6748,
+     "auprc": 0.0022,
+     "mwu_p": 0.04469541553329309,
+     "perm_p": 0.026973026973026972,
+     "perm_null_mean": 0.5074,
+     "auroc_partial_l2": 0.6764,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_SoundLife_frozen": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4118,
+     "auprc": 0.0004,
+     "mwu_p": 0.5411573471869027,
+     "perm_p": 0.7412587412587412,
+     "perm_null_mean": 0.5138,
+     "auroc_partial_l2": 0.4684,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5442,
+     "auprc": 0.0062,
+     "mwu_p": 0.26626499419443805,
+     "perm_p": 0.19480519480519481,
+     "perm_null_mean": 0.5088,
+     "auroc_partial_l2": 0.5513,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.84,
+     "auprc": 0.0024,
+     "mwu_p": 0.01852225620102195,
+     "perm_p": 0.012987012987012988,
+     "perm_null_mean": 0.5118,
+     "auroc_partial_l2": 0.7998,
+     "sign_conc_vs_anchor": 0.0
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.4714,
+     "auprc": 0.001,
+     "mwu_p": 0.7423835646164214,
+     "perm_p": 0.6513486513486514,
+     "perm_null_mean": 0.5051,
+     "auroc_partial_l2": 0.473,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_SoundLife_frozen": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4133,
+     "auprc": 0.0004,
+     "mwu_p": 0.5483949339804396,
+     "perm_p": 0.7322677322677322,
+     "perm_null_mean": 0.5062,
+     "auroc_partial_l2": 0.4722,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 53,
+     "auroc": 0.5443,
+     "auprc": 0.0061,
+     "mwu_p": 0.2651760985721888,
+     "perm_p": 0.17782217782217782,
+     "perm_null_mean": 0.5099,
+     "auroc_partial_l2": 0.5517,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.8458,
+     "auprc": 0.0026,
+     "mwu_p": 0.01661041040356369,
+     "perm_p": 0.011988011988011988,
+     "perm_null_mean": 0.5126,
+     "auroc_partial_l2": 0.805,
+     "sign_conc_vs_anchor": 0.0
+    },
+    "markers_12": {
+     "n_in_targets": 11,
+     "auroc": 0.4623,
+     "auprc": 0.001,
+     "mwu_p": 0.6651918154411426,
+     "perm_p": 0.6993006993006993,
+     "perm_null_mean": 0.507,
+     "auroc_partial_l2": 0.4633,
+     "sign_conc_vs_anchor": null
+    }
+   }
+  },
+  "Stim8hr": {
+   "C0": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.5152,
+     "auprc": 0.0007,
+     "mwu_p": 0.9160635317058584,
+     "perm_p": 0.5244755244755245,
+     "perm_null_mean": 0.5192,
+     "auroc_partial_l2": 0.5149,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.588,
+     "auprc": 0.0072,
+     "mwu_p": 0.024199833970430972,
+     "perm_p": 0.025974025974025976,
+     "perm_null_mean": 0.51,
+     "auroc_partial_l2": 0.5885,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.6478,
+     "auprc": 0.0007,
+     "mwu_p": 0.3058522794642696,
+     "perm_p": 0.16483516483516483,
+     "perm_null_mean": 0.4991,
+     "auroc_partial_l2": 0.6479,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.2929,
+     "auprc": 0.0007,
+     "mwu_p": 0.01299060046339639,
+     "perm_p": 0.9920079920079921,
+     "perm_null_mean": 0.507,
+     "auroc_partial_l2": 0.2941,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.5493,
+     "auprc": 0.0007,
+     "mwu_p": 0.7328236130193704,
+     "perm_p": 0.3906093906093906,
+     "perm_null_mean": 0.5115,
+     "auroc_partial_l2": 0.5516,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.5979,
+     "auprc": 0.0076,
+     "mwu_p": 0.01213319290771233,
+     "perm_p": 0.02097902097902098,
+     "perm_null_mean": 0.5101,
+     "auroc_partial_l2": 0.5976,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.63,
+     "auprc": 0.0007,
+     "mwu_p": 0.3678883897916926,
+     "perm_p": 0.2037962037962038,
+     "perm_null_mean": 0.4995,
+     "auroc_partial_l2": 0.6327,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.3648,
+     "auprc": 0.0008,
+     "mwu_p": 0.10494804229873926,
+     "perm_p": 0.954045954045954,
+     "perm_null_mean": 0.5039,
+     "auroc_partial_l2": 0.3657,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_Pperp": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.548,
+     "auprc": 0.0005,
+     "mwu_p": 0.7398025079794097,
+     "perm_p": 0.40559440559440557,
+     "perm_null_mean": 0.5151,
+     "auroc_partial_l2": 0.5613,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.593,
+     "auprc": 0.0076,
+     "mwu_p": 0.017134850193764404,
+     "perm_p": 0.02197802197802198,
+     "perm_null_mean": 0.5103,
+     "auroc_partial_l2": 0.5924,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.4291,
+     "auprc": 0.0008,
+     "mwu_p": 0.6232104337966584,
+     "perm_p": 0.6843156843156843,
+     "perm_null_mean": 0.4979,
+     "auroc_partial_l2": 0.4438,
+     "sign_conc_vs_anchor": 0.0
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.6537,
+     "auprc": 0.002,
+     "mwu_p": 0.06533163498788652,
+     "perm_p": 0.04595404595404595,
+     "perm_null_mean": 0.5045,
+     "auroc_partial_l2": 0.6456,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_Zhu_OneK1K": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.6404,
+     "auprc": 0.0007,
+     "mwu_p": 0.3309432571314441,
+     "perm_p": 0.1938061938061938,
+     "perm_null_mean": 0.5051,
+     "auroc_partial_l2": 0.6354,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.596,
+     "auprc": 0.0071,
+     "mwu_p": 0.013844138607951303,
+     "perm_p": 0.005994005994005994,
+     "perm_null_mean": 0.5024,
+     "auroc_partial_l2": 0.5977,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5491,
+     "auprc": 0.0007,
+     "mwu_p": 0.7336233613722304,
+     "perm_p": 0.38961038961038963,
+     "perm_null_mean": 0.5084,
+     "auroc_partial_l2": 0.5572,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.4801,
+     "auprc": 0.0011,
+     "mwu_p": 0.8115385371396266,
+     "perm_p": 0.6003996003996004,
+     "perm_null_mean": 0.5028,
+     "auroc_partial_l2": 0.4901,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_Zhu_OneK1K": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.1926,
+     "auprc": 0.0003,
+     "mwu_p": 0.033250883386130685,
+     "perm_p": 0.983016983016983,
+     "perm_null_mean": 0.5027,
+     "auroc_partial_l2": 0.2413,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.4677,
+     "auprc": 0.0052,
+     "mwu_p": 0.4073056039401908,
+     "perm_p": 0.8321678321678322,
+     "perm_null_mean": 0.5052,
+     "auroc_partial_l2": 0.4759,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.7407,
+     "auprc": 0.0024,
+     "mwu_p": 0.0954643772638143,
+     "perm_p": 0.04395604395604396,
+     "perm_null_mean": 0.4954,
+     "auroc_partial_l2": 0.7286,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5774,
+     "auprc": 0.0022,
+     "mwu_p": 0.353567366550135,
+     "perm_p": 0.19480519480519481,
+     "perm_null_mean": 0.5053,
+     "auroc_partial_l2": 0.5985,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_GSE78840": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.718,
+     "auprc": 0.0013,
+     "mwu_p": 0.13099605683759005,
+     "perm_p": 0.07092907092907093,
+     "perm_null_mean": 0.5043,
+     "auroc_partial_l2": 0.7382,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.5303,
+     "auprc": 0.0086,
+     "mwu_p": 0.4381006655324481,
+     "perm_p": 0.2967032967032967,
+     "perm_null_mean": 0.5094,
+     "auroc_partial_l2": 0.5303,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.7361,
+     "auprc": 0.0008,
+     "mwu_p": 0.10193695656460569,
+     "perm_p": 0.06393606393606394,
+     "perm_null_mean": 0.5056,
+     "auroc_partial_l2": 0.7869,
+     "sign_conc_vs_anchor": 0.333
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.4749,
+     "auprc": 0.0012,
+     "mwu_p": 0.7634652184762335,
+     "perm_p": 0.6393606393606394,
+     "perm_null_mean": 0.5104,
+     "auroc_partial_l2": 0.4775,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_GSE78840": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.7298,
+     "auprc": 0.0012,
+     "mwu_p": 0.11149122369367553,
+     "perm_p": 0.08191808191808192,
+     "perm_null_mean": 0.5127,
+     "auroc_partial_l2": 0.7463,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.5403,
+     "auprc": 0.0073,
+     "mwu_p": 0.3011477410315512,
+     "perm_p": 0.20679320679320679,
+     "perm_null_mean": 0.5088,
+     "auroc_partial_l2": 0.539,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5264,
+     "auprc": 0.0005,
+     "mwu_p": 0.8549640614268558,
+     "perm_p": 0.45054945054945056,
+     "perm_null_mean": 0.5118,
+     "auroc_partial_l2": 0.5656,
+     "sign_conc_vs_anchor": 0.333
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.4068,
+     "auprc": 0.001,
+     "mwu_p": 0.26372869858145886,
+     "perm_p": 0.8831168831168831,
+     "perm_null_mean": 0.5104,
+     "auroc_partial_l2": 0.4069,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_GSE275067_disc": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4099,
+     "auprc": 0.0004,
+     "mwu_p": 0.5325680261987324,
+     "perm_p": 0.7412587412587412,
+     "perm_null_mean": 0.5068,
+     "auroc_partial_l2": 0.3995,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.6156,
+     "auprc": 0.0075,
+     "mwu_p": 0.003047770259044656,
+     "perm_p": 0.002997002997002997,
+     "perm_null_mean": 0.5059,
+     "auroc_partial_l2": 0.6146,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.6414,
+     "auprc": 0.0007,
+     "mwu_p": 0.3273330338032514,
+     "perm_p": 0.19880119880119881,
+     "perm_null_mean": 0.5076,
+     "auroc_partial_l2": 0.6365,
+     "sign_conc_vs_anchor": 0.333
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5701,
+     "auprc": 0.0014,
+     "mwu_p": 0.400538863240276,
+     "perm_p": 0.22777222777222778,
+     "perm_null_mean": 0.5041,
+     "auroc_partial_l2": 0.5686,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_GSE275067_disc": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4362,
+     "auprc": 0.0004,
+     "mwu_p": 0.6584999145721459,
+     "perm_p": 0.7322677322677322,
+     "perm_null_mean": 0.5218,
+     "auroc_partial_l2": 0.4236,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.6242,
+     "auprc": 0.0092,
+     "mwu_p": 0.001463908263070681,
+     "perm_p": 0.003996003996003996,
+     "perm_null_mean": 0.5121,
+     "auroc_partial_l2": 0.6248,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.8133,
+     "auprc": 0.0015,
+     "mwu_p": 0.029982759126260663,
+     "perm_p": 0.008991008991008992,
+     "perm_null_mean": 0.4954,
+     "auroc_partial_l2": 0.8147,
+     "sign_conc_vs_anchor": 0.333
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.6457,
+     "auprc": 0.0028,
+     "mwu_p": 0.08051416537320742,
+     "perm_p": 0.04295704295704296,
+     "perm_null_mean": 0.5067,
+     "auroc_partial_l2": 0.6393,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_GSE271896_rep": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.6238,
+     "auprc": 0.0006,
+     "mwu_p": 0.391342252848632,
+     "perm_p": 0.2097902097902098,
+     "perm_null_mean": 0.5039,
+     "auroc_partial_l2": 0.6203,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.5341,
+     "auprc": 0.0062,
+     "mwu_p": 0.38213557304906054,
+     "perm_p": 0.2057942057942058,
+     "perm_null_mean": 0.5014,
+     "auroc_partial_l2": 0.5415,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.6197,
+     "auprc": 0.0009,
+     "mwu_p": 0.4071273987375885,
+     "perm_p": 0.21978021978021978,
+     "perm_null_mean": 0.5067,
+     "auroc_partial_l2": 0.6214,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.4674,
+     "auprc": 0.0015,
+     "mwu_p": 0.6956426501742531,
+     "perm_p": 0.6523476523476524,
+     "perm_null_mean": 0.4979,
+     "auroc_partial_l2": 0.4714,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_GSE271896_rep": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.6069,
+     "auprc": 0.0006,
+     "mwu_p": 0.45909693234391735,
+     "perm_p": 0.29270729270729273,
+     "perm_null_mean": 0.5212,
+     "auroc_partial_l2": 0.6006,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.5613,
+     "auprc": 0.0074,
+     "mwu_p": 0.11598993238810822,
+     "perm_p": 0.08091908091908091,
+     "perm_null_mean": 0.5085,
+     "auroc_partial_l2": 0.5643,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5653,
+     "auprc": 0.0022,
+     "mwu_p": 0.6510496254197105,
+     "perm_p": 0.32367632367632365,
+     "perm_null_mean": 0.4967,
+     "auroc_partial_l2": 0.5712,
+     "sign_conc_vs_anchor": 0.333
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.6672,
+     "auprc": 0.0069,
+     "mwu_p": 0.044930672414212065,
+     "perm_p": 0.02097902097902098,
+     "perm_null_mean": 0.5023,
+     "auroc_partial_l2": 0.6515,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_CIMA_CD4": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4672,
+     "auprc": 0.0004,
+     "mwu_p": 0.8204634244686261,
+     "perm_p": 0.6243756243756243,
+     "perm_null_mean": 0.5092,
+     "auroc_partial_l2": 0.4906,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.4899,
+     "auprc": 0.0064,
+     "mwu_p": 0.7950329277400299,
+     "perm_p": 0.6803196803196803,
+     "perm_null_mean": 0.5076,
+     "auroc_partial_l2": 0.4923,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.4845,
+     "auprc": 0.0005,
+     "mwu_p": 0.9143779534699192,
+     "perm_p": 0.5394605394605395,
+     "perm_null_mean": 0.5054,
+     "auroc_partial_l2": 0.4896,
+     "sign_conc_vs_anchor": 0.333
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5871,
+     "auprc": 0.0017,
+     "mwu_p": 0.2962428041905838,
+     "perm_p": 0.1798201798201798,
+     "perm_null_mean": 0.5042,
+     "auroc_partial_l2": 0.5774,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_CIMA_CD4": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.3971,
+     "auprc": 0.0004,
+     "mwu_p": 0.4761158365853678,
+     "perm_p": 0.7772227772227772,
+     "perm_null_mean": 0.5111,
+     "auroc_partial_l2": 0.4473,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.4903,
+     "auprc": 0.0055,
+     "mwu_p": 0.803492906915872,
+     "perm_p": 0.6753246753246753,
+     "perm_null_mean": 0.5081,
+     "auroc_partial_l2": 0.5012,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.487,
+     "auprc": 0.0005,
+     "mwu_p": 0.9282344967524343,
+     "perm_p": 0.5444555444555444,
+     "perm_null_mean": 0.5004,
+     "auroc_partial_l2": 0.5199,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.6213,
+     "auprc": 0.0031,
+     "mwu_p": 0.14562849717148107,
+     "perm_p": 0.07192807192807193,
+     "perm_null_mean": 0.5022,
+     "auroc_partial_l2": 0.6041,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_SoundLife_frozen": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4566,
+     "auprc": 0.0005,
+     "mwu_p": 0.7635262510561307,
+     "perm_p": 0.6243756243756243,
+     "perm_null_mean": 0.5013,
+     "auroc_partial_l2": 0.4558,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.5651,
+     "auprc": 0.0074,
+     "mwu_p": 0.09541866211619983,
+     "perm_p": 0.05194805194805195,
+     "perm_null_mean": 0.5009,
+     "auroc_partial_l2": 0.5627,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5453,
+     "auprc": 0.0017,
+     "mwu_p": 0.753824228639224,
+     "perm_p": 0.3836163836163836,
+     "perm_null_mean": 0.498,
+     "auroc_partial_l2": 0.5493,
+     "sign_conc_vs_anchor": 0.333
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5006,
+     "auprc": 0.0011,
+     "mwu_p": 0.9940908330789173,
+     "perm_p": 0.5104895104895105,
+     "perm_null_mean": 0.5033,
+     "auroc_partial_l2": 0.502,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_SoundLife_frozen": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4498,
+     "auprc": 0.0005,
+     "mwu_p": 0.7281452214651749,
+     "perm_p": 0.6363636363636364,
+     "perm_null_mean": 0.4988,
+     "auroc_partial_l2": 0.45,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 55,
+     "auroc": 0.5659,
+     "auprc": 0.0073,
+     "mwu_p": 0.09101226453428071,
+     "perm_p": 0.052947052947052944,
+     "perm_null_mean": 0.5038,
+     "auroc_partial_l2": 0.5632,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5358,
+     "auprc": 0.0018,
+     "mwu_p": 0.8039838376916691,
+     "perm_p": 0.3826173826173826,
+     "perm_null_mean": 0.499,
+     "auroc_partial_l2": 0.5545,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.499,
+     "auprc": 0.0011,
+     "mwu_p": 0.990454563110385,
+     "perm_p": 0.5044955044955045,
+     "perm_null_mean": 0.4986,
+     "auroc_partial_l2": 0.5026,
+     "sign_conc_vs_anchor": null
+    }
+   }
+  },
+  "Stim48hr": {
+   "C0": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.6858,
+     "auprc": 0.0007,
+     "mwu_p": 0.1981868961373323,
+     "perm_p": 0.12987012987012986,
+     "perm_null_mean": 0.5071,
+     "auroc_partial_l2": 0.7143,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5279,
+     "auprc": 0.0068,
+     "mwu_p": 0.4782568703894715,
+     "perm_p": 0.2837162837162837,
+     "perm_null_mean": 0.5053,
+     "auroc_partial_l2": 0.5325,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.4256,
+     "auprc": 0.0004,
+     "mwu_p": 0.606155454306714,
+     "perm_p": 0.6723276723276723,
+     "perm_null_mean": 0.4947,
+     "auroc_partial_l2": 0.4779,
+     "sign_conc_vs_anchor": 0.333
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.3966,
+     "auprc": 0.0009,
+     "mwu_p": 0.214749716047403,
+     "perm_p": 0.8781218781218781,
+     "perm_null_mean": 0.5009,
+     "auroc_partial_l2": 0.412,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.6534,
+     "auprc": 0.0007,
+     "mwu_p": 0.28799037060957045,
+     "perm_p": 0.18181818181818182,
+     "perm_null_mean": 0.5037,
+     "auroc_partial_l2": 0.6821,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5244,
+     "auprc": 0.0073,
+     "mwu_p": 0.5358255626251505,
+     "perm_p": 0.2777222777222777,
+     "perm_null_mean": 0.5018,
+     "auroc_partial_l2": 0.5337,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.3939,
+     "auprc": 0.0004,
+     "mwu_p": 0.46252499391859137,
+     "perm_p": 0.7622377622377622,
+     "perm_null_mean": 0.4976,
+     "auroc_partial_l2": 0.4787,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.3788,
+     "auprc": 0.0009,
+     "mwu_p": 0.14602191263346162,
+     "perm_p": 0.9340659340659341,
+     "perm_null_mean": 0.4997,
+     "auroc_partial_l2": 0.395,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_Pperp": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4689,
+     "auprc": 0.0005,
+     "mwu_p": 0.8296030368377615,
+     "perm_p": 0.6153846153846154,
+     "perm_null_mean": 0.5111,
+     "auroc_partial_l2": 0.4494,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5115,
+     "auprc": 0.0073,
+     "mwu_p": 0.7701202233059448,
+     "perm_p": 0.48451548451548454,
+     "perm_null_mean": 0.5095,
+     "auroc_partial_l2": 0.522,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.3863,
+     "auprc": 0.0004,
+     "mwu_p": 0.4308881461583657,
+     "perm_p": 0.7832167832167832,
+     "perm_null_mean": 0.5009,
+     "auroc_partial_l2": 0.4664,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.4578,
+     "auprc": 0.001,
+     "mwu_p": 0.6129750758485821,
+     "perm_p": 0.7332667332667333,
+     "perm_null_mean": 0.5092,
+     "auroc_partial_l2": 0.4415,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_Zhu_OneK1K": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4609,
+     "auprc": 0.0005,
+     "mwu_p": 0.7864279064169956,
+     "perm_p": 0.6353646353646354,
+     "perm_null_mean": 0.509,
+     "auroc_partial_l2": 0.4724,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5353,
+     "auprc": 0.0064,
+     "mwu_p": 0.37027286067924714,
+     "perm_p": 0.21978021978021978,
+     "perm_null_mean": 0.5039,
+     "auroc_partial_l2": 0.5463,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.8145,
+     "auprc": 0.002,
+     "mwu_p": 0.029395977305011166,
+     "perm_p": 0.016983016983016984,
+     "perm_null_mean": 0.5082,
+     "auroc_partial_l2": 0.8265,
+     "sign_conc_vs_anchor": 1.0
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5615,
+     "auprc": 0.0016,
+     "mwu_p": 0.46072021958975873,
+     "perm_p": 0.23276723276723277,
+     "perm_null_mean": 0.5004,
+     "auroc_partial_l2": 0.5749,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_Zhu_OneK1K": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.2416,
+     "auprc": 0.0003,
+     "mwu_p": 0.07353733275510117,
+     "perm_p": 0.971028971028971,
+     "perm_null_mean": 0.5086,
+     "auroc_partial_l2": 0.2107,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.4839,
+     "auprc": 0.005,
+     "mwu_p": 0.6828194157388201,
+     "perm_p": 0.7042957042957043,
+     "perm_null_mean": 0.5051,
+     "auroc_partial_l2": 0.4866,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.8674,
+     "auprc": 0.0019,
+     "mwu_p": 0.01094270651887286,
+     "perm_p": 0.003996003996003996,
+     "perm_null_mean": 0.4968,
+     "auroc_partial_l2": 0.8623,
+     "sign_conc_vs_anchor": 1.0
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.4221,
+     "auprc": 0.001,
+     "mwu_p": 0.3500667506197316,
+     "perm_p": 0.8311688311688312,
+     "perm_null_mean": 0.5016,
+     "auroc_partial_l2": 0.4167,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_GSE78840": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.7327,
+     "auprc": 0.0026,
+     "mwu_p": 0.10703554637881345,
+     "perm_p": 0.060939060939060936,
+     "perm_null_mean": 0.499,
+     "auroc_partial_l2": 0.7396,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5005,
+     "auprc": 0.0054,
+     "mwu_p": 0.9892223169698178,
+     "perm_p": 0.5154845154845155,
+     "perm_null_mean": 0.5016,
+     "auroc_partial_l2": 0.5133,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.6126,
+     "auprc": 0.0005,
+     "mwu_p": 0.435303506169084,
+     "perm_p": 0.22877122877122877,
+     "perm_null_mean": 0.5004,
+     "auroc_partial_l2": 0.7119,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.338,
+     "auprc": 0.001,
+     "mwu_p": 0.05197109231910029,
+     "perm_p": 0.975024975024975,
+     "perm_null_mean": 0.5,
+     "auroc_partial_l2": 0.3881,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_GSE78840": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.6996,
+     "auprc": 0.0024,
+     "mwu_p": 0.16680160797133048,
+     "perm_p": 0.1028971028971029,
+     "perm_null_mean": 0.5111,
+     "auroc_partial_l2": 0.7114,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.4799,
+     "auprc": 0.0051,
+     "mwu_p": 0.6104449580366006,
+     "perm_p": 0.7212787212787213,
+     "perm_null_mean": 0.5043,
+     "auroc_partial_l2": 0.4835,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.6406,
+     "auprc": 0.0006,
+     "mwu_p": 0.3303161738957222,
+     "perm_p": 0.19880119880119881,
+     "perm_null_mean": 0.5143,
+     "auroc_partial_l2": 0.7184,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.3357,
+     "auprc": 0.001,
+     "mwu_p": 0.04878992033004225,
+     "perm_p": 0.975024975024975,
+     "perm_null_mean": 0.5009,
+     "auroc_partial_l2": 0.3922,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_GSE275067_disc": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.3755,
+     "auprc": 0.0005,
+     "mwu_p": 0.3885215407402718,
+     "perm_p": 0.8141858141858141,
+     "perm_null_mean": 0.5074,
+     "auroc_partial_l2": 0.391,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5102,
+     "auprc": 0.0067,
+     "mwu_p": 0.7965386963677151,
+     "perm_p": 0.47352647352647353,
+     "perm_null_mean": 0.5063,
+     "auroc_partial_l2": 0.5163,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.3121,
+     "auprc": 0.0003,
+     "mwu_p": 0.19314815581755485,
+     "perm_p": 0.9040959040959041,
+     "perm_null_mean": 0.5043,
+     "auroc_partial_l2": 0.3329,
+     "sign_conc_vs_anchor": 1.0
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5497,
+     "auprc": 0.0014,
+     "mwu_p": 0.550979542348285,
+     "perm_p": 0.26973026973026976,
+     "perm_null_mean": 0.4999,
+     "auroc_partial_l2": 0.5257,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_GSE275067_disc": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.3717,
+     "auprc": 0.0005,
+     "mwu_p": 0.3742396095592754,
+     "perm_p": 0.7962037962037962,
+     "perm_null_mean": 0.5006,
+     "auroc_partial_l2": 0.3915,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5365,
+     "auprc": 0.0076,
+     "mwu_p": 0.35449230845757373,
+     "perm_p": 0.1928071928071928,
+     "perm_null_mean": 0.5013,
+     "auroc_partial_l2": 0.5477,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.1768,
+     "auprc": 0.0003,
+     "mwu_p": 0.02517956046766439,
+     "perm_p": 0.995004995004995,
+     "perm_null_mean": 0.5033,
+     "auroc_partial_l2": 0.1716,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5614,
+     "auprc": 0.0015,
+     "mwu_p": 0.4616911160783268,
+     "perm_p": 0.22777222777222778,
+     "perm_null_mean": 0.4997,
+     "auroc_partial_l2": 0.5379,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_GSE271896_rep": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.3992,
+     "auprc": 0.0004,
+     "mwu_p": 0.4849881363373154,
+     "perm_p": 0.7342657342657343,
+     "perm_null_mean": 0.5054,
+     "auroc_partial_l2": 0.4102,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5489,
+     "auprc": 0.0083,
+     "mwu_p": 0.214614131097834,
+     "perm_p": 0.17382617382617382,
+     "perm_null_mean": 0.5081,
+     "auroc_partial_l2": 0.5413,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5063,
+     "auprc": 0.0005,
+     "mwu_p": 0.9653986447497541,
+     "perm_p": 0.4935064935064935,
+     "perm_null_mean": 0.5038,
+     "auroc_partial_l2": 0.4928,
+     "sign_conc_vs_anchor": 0.0
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.4878,
+     "auprc": 0.0013,
+     "mwu_p": 0.8837619531552452,
+     "perm_p": 0.6013986013986014,
+     "perm_null_mean": 0.5108,
+     "auroc_partial_l2": 0.4934,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_GSE271896_rep": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.3275,
+     "auprc": 0.0004,
+     "mwu_p": 0.23224338777540154,
+     "perm_p": 0.8971028971028971,
+     "perm_null_mean": 0.5211,
+     "auroc_partial_l2": 0.4194,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5609,
+     "auprc": 0.0074,
+     "mwu_p": 0.12203591575599698,
+     "perm_p": 0.12187812187812187,
+     "perm_null_mean": 0.5118,
+     "auroc_partial_l2": 0.5674,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.7103,
+     "auprc": 0.0008,
+     "mwu_p": 0.14515062188267777,
+     "perm_p": 0.07592407592407592,
+     "perm_null_mean": 0.5041,
+     "auroc_partial_l2": 0.6748,
+     "sign_conc_vs_anchor": 0.0
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.4736,
+     "auprc": 0.0012,
+     "mwu_p": 0.7512996534051648,
+     "perm_p": 0.6703296703296703,
+     "perm_null_mean": 0.5132,
+     "auroc_partial_l2": 0.4919,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_CIMA_CD4": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.3801,
+     "auprc": 0.0003,
+     "mwu_p": 0.4063343043048778,
+     "perm_p": 0.7992007992007992,
+     "perm_null_mean": 0.5012,
+     "auroc_partial_l2": 0.381,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5174,
+     "auprc": 0.0055,
+     "mwu_p": 0.6593366872785811,
+     "perm_p": 0.3956043956043956,
+     "perm_null_mean": 0.5055,
+     "auroc_partial_l2": 0.5165,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5518,
+     "auprc": 0.0005,
+     "mwu_p": 0.7197545151797631,
+     "perm_p": 0.3836163836163836,
+     "perm_null_mean": 0.5095,
+     "auroc_partial_l2": 0.5573,
+     "sign_conc_vs_anchor": 0.333
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.4789,
+     "auprc": 0.0012,
+     "mwu_p": 0.8002819903079486,
+     "perm_p": 0.6473526473526473,
+     "perm_null_mean": 0.5079,
+     "auroc_partial_l2": 0.4745,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_CIMA_CD4": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.2701,
+     "auprc": 0.0003,
+     "mwu_p": 0.11124530282741697,
+     "perm_p": 0.954045954045954,
+     "perm_null_mean": 0.5129,
+     "auroc_partial_l2": 0.2823,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5217,
+     "auprc": 0.0054,
+     "mwu_p": 0.5809807631940418,
+     "perm_p": 0.4025974025974026,
+     "perm_null_mean": 0.5107,
+     "auroc_partial_l2": 0.5304,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.5207,
+     "auprc": 0.0007,
+     "mwu_p": 0.8858957824767004,
+     "perm_p": 0.42657342657342656,
+     "perm_null_mean": 0.4973,
+     "auroc_partial_l2": 0.5351,
+     "sign_conc_vs_anchor": 0.667
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5273,
+     "auprc": 0.0015,
+     "mwu_p": 0.7432378086990605,
+     "perm_p": 0.40559440559440557,
+     "perm_null_mean": 0.5057,
+     "auroc_partial_l2": 0.5336,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C1_src_SoundLife_frozen": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.437,
+     "auprc": 0.0009,
+     "mwu_p": 0.6628176648332178,
+     "perm_p": 0.6933066933066933,
+     "perm_null_mean": 0.5132,
+     "auroc_partial_l2": 0.4798,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.5744,
+     "auprc": 0.0081,
+     "mwu_p": 0.05885314993128612,
+     "perm_p": 0.04695304695304695,
+     "perm_null_mean": 0.5081,
+     "auroc_partial_l2": 0.5649,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.8146,
+     "auprc": 0.0013,
+     "mwu_p": 0.029316068473238806,
+     "perm_p": 0.02097902097902098,
+     "perm_null_mean": 0.5078,
+     "auroc_partial_l2": 0.7881,
+     "sign_conc_vs_anchor": 0.0
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5079,
+     "auprc": 0.0013,
+     "mwu_p": 0.9249257630235713,
+     "perm_p": 0.5014985014985015,
+     "perm_null_mean": 0.5066,
+     "auroc_partial_l2": 0.5402,
+     "sign_conc_vs_anchor": null
+    }
+   },
+   "C0_src_SoundLife_frozen": {
+    "GO_cellular_senescence": {
+     "n_in_targets": 4,
+     "auroc": 0.4356,
+     "auprc": 0.0009,
+     "mwu_p": 0.6553699944611966,
+     "perm_p": 0.6783216783216783,
+     "perm_null_mean": 0.5057,
+     "auroc_partial_l2": 0.4797,
+     "sign_conc_vs_anchor": null
+    },
+    "Reactome_cellular_senescence": {
+     "n_in_targets": 54,
+     "auroc": 0.573,
+     "auprc": 0.0081,
+     "mwu_p": 0.06371821980785929,
+     "perm_p": 0.03996003996003996,
+     "perm_null_mean": 0.5089,
+     "auroc_partial_l2": 0.5629,
+     "sign_conc_vs_anchor": null
+    },
+    "GO_SASP": {
+     "n_in_targets": 0,
+     "skipped": true
+    },
+    "known_regulators": {
+     "n_in_targets": 4,
+     "auroc": 0.82,
+     "auprc": 0.0014,
+     "mwu_p": 0.02664509988913963,
+     "perm_p": 0.012987012987012988,
+     "perm_null_mean": 0.5084,
+     "auroc_partial_l2": 0.7925,
+     "sign_conc_vs_anchor": 0.0
+    },
+    "markers_12": {
+     "n_in_targets": 12,
+     "auroc": 0.5043,
+     "auprc": 0.0013,
+     "mwu_p": 0.9585163904634817,
+     "perm_p": 0.4965034965034965,
+     "perm_null_mean": 0.5044,
+     "auroc_partial_l2": 0.5379,
+     "sign_conc_vs_anchor": null
+    }
+   }
+  }
+ },
+ "secondary_gwas": {
+  "status": "NOT RUN",
+  "files": [
+   "cluster_autoimmune_enrichment_results.suppl_table.csv"
+  ],
+  "note": "only cluster_autoimmune_enrichment_results.suppl_table.csv is present; no target-GWAS table in repo"
+ }
+}

@@ -1,0 +1,802 @@
+{
+  "cohorts": {
+    "GSE78840_unif": {
+      "cohort_key": "GSE78840_unif",
+      "source": "GEO GSE78840 Kasela 2017 CD4 (existing cohort, unified re-extraction)",
+      "accession": "GSE78840",
+      "doi": "10.1371/journal.pgen.1006643",
+      "platform": "microarray (Illumina HumanHT-12 v4, GPL10558)",
+      "platform_group": "microarray",
+      "ancestry": "European American (Estonian cohort)",
+      "n_donors": 200,
+      "age_min": 23.0,
+      "age_max": 81.0,
+      "age_mean": 53.235,
+      "age_sd": 14.339031141271425,
+      "age_range": [
+        23.0,
+        81.0
+      ],
+      "n_cells_total": null,
+      "gene_coverage": 5116,
+      "n_expressed": 5116,
+      "sum_w_C0": 6.335979809531637,
+      "sum_w_C1": 4.440892098500626e-16,
+      "pos_share_C0": 0.5400703674745895,
+      "pos_share_C1": 0.5037138389366693,
+      "r_donor_half": {
+        "spearman_mean": 0.05351848580878462,
+        "pearson_mean": 0.05993115793607209,
+        "sign_agreement_mean": 0.5194976544175137,
+        "spearman_q05_q50_q95": [
+          -0.004677622693221889,
+          0.05731430066649801,
+          0.10346848256606625
+        ]
+      },
+      "canonical_12marker_concordance": {
+        "fraction_match": 0.6666666666666666,
+        "spearman_with_expected": 0.6276459144608478,
+        "signs": {
+          "CCR7": -1,
+          "CD27": -1,
+          "CDKN1A": 1,
+          "CDKN2A": -1,
+          "GZMB": -1,
+          "GZMH": 1,
+          "IL7R": -1,
+          "LEF1": -1,
+          "NKG7": 1,
+          "PRF1": 1,
+          "SELL": 1,
+          "TCF7": 1
+        }
+      },
+      "adult_only_sensitivity": null,
+      "model": {
+        "design": [
+          "intercept",
+          "age10",
+          "sex_M"
+        ],
+        "sex_used": true,
+        "batch_used": false,
+        "batch_note": "200 levels dropped (rule: 2..20)",
+        "value_type": "log2 intensity"
+      },
+      "sha256_npz": "504b2582eb109f1f1d2a27c0d78cb09b85b00d525ada17967dd377f4487a36e2"
+    },
+    "AIDA": {
+      "cohort_key": "AIDA",
+      "source": "CZ CELLxGENE Census 2025-11-08 collection ced320a1-29f3-47c1-a735-513c7084d508",
+      "accession": "ced320a1-29f3-47c1-a735-513c7084d508",
+      "doi": "",
+      "platform": "scRNA-seq",
+      "platform_group": "scRNA-seq",
+      "ancestry": "Asian",
+      "n_donors": 592,
+      "age_min": 19.0,
+      "age_max": 77.0,
+      "age_mean": 41.89358108108108,
+      "age_sd": 12.261690827233137,
+      "age_range": [
+        19.0,
+        77.0
+      ],
+      "n_cells_total": 361766,
+      "gene_coverage": 5116,
+      "n_expressed": 5115,
+      "sum_w_C0": 22.03870104264768,
+      "sum_w_C1": 2.220446049250313e-15,
+      "pos_share_C0": 0.6999609069585614,
+      "pos_share_C1": 0.5645035183737295,
+      "r_donor_half": {
+        "spearman_mean": 0.8269305133561685,
+        "pearson_mean": 0.880842943348011,
+        "sign_agreement_mean": 0.8501075268817205,
+        "spearman_q05_q50_q95": [
+          0.7894573762310761,
+          0.8270700541687479,
+          0.8668030180292297
+        ]
+      },
+      "canonical_12marker_concordance": {
+        "fraction_match": 0.9166666666666666,
+        "spearman_with_expected": 0.820767734294955,
+        "signs": {
+          "CCR7": -1,
+          "CD27": -1,
+          "CDKN1A": 1,
+          "CDKN2A": 1,
+          "GZMB": 1,
+          "GZMH": 1,
+          "IL7R": 1,
+          "LEF1": -1,
+          "NKG7": 1,
+          "PRF1": 1,
+          "SELL": -1,
+          "TCF7": -1
+        }
+      },
+      "adult_only_sensitivity": null,
+      "model": {
+        "design": [
+          "intercept",
+          "age10",
+          "sex_M"
+        ],
+        "sex_used": true,
+        "batch_used": false,
+        "batch_note": "absent",
+        "value_type": "log2(CPM+1)"
+      },
+      "sha256_npz": "",
+      "mixed_metric_draw": "t"
+    },
+    "Lupus_HC": {
+      "cohort_key": "Lupus_HC",
+      "source": "CZ CELLxGENE Census 2025-11-08 collection 436154da-bcf1-4130-9c8b-120ff9a888f2",
+      "accession": "436154da-bcf1-4130-9c8b-120ff9a888f2",
+      "doi": "",
+      "platform": "scRNA-seq",
+      "platform_group": "scRNA-seq",
+      "ancestry": "European",
+      "n_donors": 99,
+      "age_min": 21.0,
+      "age_max": 75.0,
+      "age_mean": 37.17171717171717,
+      "age_sd": 14.551835850265403,
+      "age_range": [
+        21.0,
+        75.0
+      ],
+      "n_cells_total": 185152,
+      "gene_coverage": 5078,
+      "n_expressed": 5076,
+      "sum_w_C0": -41.469994365041046,
+      "sum_w_C1": 5.773159728050814e-15,
+      "pos_share_C0": 0.20660672400312743,
+      "pos_share_C1": 0.4433150899139953,
+      "r_donor_half": {
+        "spearman_mean": 0.6443821086007184,
+        "pearson_mean": 0.700223968368441,
+        "sign_agreement_mean": 0.8308018124507486,
+        "spearman_q05_q50_q95": [
+          0.5876027388880974,
+          0.6526884317120578,
+          0.6821753946450209
+        ]
+      },
+      "canonical_12marker_concordance": {
+        "fraction_match": 0.6666666666666666,
+        "spearman_with_expected": 0.4345240946267408,
+        "signs": {
+          "CCR7": -1,
+          "CD27": 1,
+          "CDKN1A": 1,
+          "CDKN2A": 1,
+          "GZMB": 1,
+          "GZMH": 1,
+          "IL7R": -1,
+          "LEF1": -1,
+          "NKG7": -1,
+          "PRF1": -1,
+          "SELL": 1,
+          "TCF7": -1
+        }
+      },
+      "adult_only_sensitivity": null,
+      "model": {
+        "design": [
+          "intercept",
+          "age10",
+          "sex_M"
+        ],
+        "sex_used": true,
+        "batch_used": false,
+        "batch_note": "absent",
+        "value_type": "log2(CPM+1)"
+      },
+      "sha256_npz": "",
+      "mixed_metric_draw": "z"
+    },
+    "GSE56033": {
+      "cohort_key": "GSE56033",
+      "source": "GEO GSE56033 ImmVar CD4 naive",
+      "accession": "GSE56033",
+      "doi": "10.1016/j.cell.2014.03.043",
+      "platform": "microarray (Affymetrix HuGene 1.0 ST, GPL6244)",
+      "platform_group": "microarray",
+      "ancestry": "Mixed (ImmVar Boston: EU/AA/EA)",
+      "n_donors": 487,
+      "age_min": 9.0,
+      "age_max": 56.0,
+      "age_mean": 29.969199178644764,
+      "age_sd": 9.964808240344146,
+      "age_range": [
+        9.0,
+        56.0
+      ],
+      "n_cells_total": null,
+      "gene_coverage": 5004,
+      "n_expressed": 5004,
+      "sum_w_C0": 9.17782831488137,
+      "sum_w_C1": 0.0,
+      "pos_share_C0": 0.5299061767005473,
+      "pos_share_C1": 0.45367474589523066,
+      "r_donor_half": {
+        "spearman_mean": 0.6072888136974577,
+        "pearson_mean": 0.710264673365301,
+        "sign_agreement_mean": 0.656814548361311,
+        "spearman_q05_q50_q95": [
+          0.4508487338235964,
+          0.6525236695114625,
+          0.700108156381299
+        ]
+      },
+      "canonical_12marker_concordance": {
+        "fraction_match": 1.0,
+        "spearman_with_expected": 0.8690481892534816,
+        "signs": {
+          "CCR7": -1,
+          "CD27": -1,
+          "CDKN1A": 1,
+          "CDKN2A": 1,
+          "GZMB": 1,
+          "GZMH": 1,
+          "IL7R": -1,
+          "LEF1": -1,
+          "NKG7": 1,
+          "PRF1": 1,
+          "SELL": -1,
+          "TCF7": -1
+        }
+      },
+      "adult_only_sensitivity": {
+        "n_donors_adult": 486,
+        "age_min": 18.0,
+        "age_max": 56.0,
+        "spearman_t_full_vs_adult": 0.9969040628869192,
+        "sign_agreement_t": 0.9734212629896083,
+        "pos_share_C0_adult": 0.5144644253322909,
+        "sum_w_C0_adult": 6.909464536110303,
+        "canonical_12marker_concordance_adult": {
+          "fraction_match": 1.0,
+          "spearman_with_expected": 0.8690481892534816,
+          "signs": {
+            "CCR7": -1,
+            "CD27": -1,
+            "CDKN1A": 1,
+            "CDKN2A": 1,
+            "GZMB": 1,
+            "GZMH": 1,
+            "IL7R": -1,
+            "LEF1": -1,
+            "NKG7": 1,
+            "PRF1": 1,
+            "SELL": -1,
+            "TCF7": -1
+          }
+        }
+      },
+      "model": {
+        "design": [
+          "intercept",
+          "age10",
+          "sex_M",
+          "batch_2",
+          "batch_3",
+          "batch_4",
+          "batch_5",
+          "batch_6"
+        ],
+        "sex_used": true,
+        "batch_used": true,
+        "batch_note": "6 levels included",
+        "value_type": "log2 intensity"
+      },
+      "sha256_npz": "053d3ab7f39ffe84273483f090adc1e40b5b90667c786505de9e5fa9d64e19fc",
+      "mixed_metric_draw": "t"
+    },
+    "GSE56580": {
+      "cohort_key": "GSE56580",
+      "source": "GEO GSE56580 MESA transcriptome",
+      "accession": "GSE56580",
+      "doi": "10.1161/CIRCULATIONAHA.117.031215",
+      "platform": "microarray (Illumina HumanHT-12 v4, GPL10558)",
+      "platform_group": "microarray",
+      "ancestry": "Mixed (MESA)",
+      "n_donors": 214,
+      "age_min": 45.0,
+      "age_max": 79.0,
+      "age_mean": 58.76635514018692,
+      "age_sd": 8.6714462507621,
+      "age_range": [
+        45.0,
+        79.0
+      ],
+      "n_cells_total": null,
+      "gene_coverage": 5115,
+      "n_expressed": 5115,
+      "sum_w_C0": -13.222357178947576,
+      "sum_w_C1": 1.1102230246251565e-15,
+      "pos_share_C0": 0.42552775605942145,
+      "pos_share_C1": 0.4953088350273651,
+      "r_donor_half": {
+        "spearman_mean": 0.15032464480825108,
+        "pearson_mean": 0.15208825491101924,
+        "sign_agreement_mean": 0.5577517106549365,
+        "spearman_q05_q50_q95": [
+          -0.04477571465196388,
+          0.18560052500654844,
+          0.3076955480729436
+        ]
+      },
+      "canonical_12marker_concordance": {
+        "fraction_match": 1.0,
+        "spearman_with_expected": 0.8690481892534816,
+        "signs": {
+          "CCR7": -1,
+          "CD27": -1,
+          "CDKN1A": 1,
+          "CDKN2A": 1,
+          "GZMB": 1,
+          "GZMH": 1,
+          "IL7R": -1,
+          "LEF1": -1,
+          "NKG7": 1,
+          "PRF1": 1,
+          "SELL": -1,
+          "TCF7": -1
+        }
+      },
+      "adult_only_sensitivity": null,
+      "model": {
+        "design": [
+          "intercept",
+          "age10",
+          "batch_B",
+          "batch_C",
+          "batch_D",
+          "batch_E",
+          "batch_F",
+          "batch_G",
+          "batch_H",
+          "batch_I",
+          "batch_J",
+          "batch_K",
+          "batch_L"
+        ],
+        "sex_used": false,
+        "batch_used": true,
+        "batch_note": "12 levels included",
+        "value_type": "log2 intensity"
+      },
+      "sha256_npz": "d4f637c421ab854fb3c57101f9b853781744be1e5ef572df346e6b268a084470",
+      "mixed_metric_draw": "beta"
+    },
+    "GSE131407": {
+      "cohort_key": "GSE131407",
+      "source": "GEO GSE131407 BLSA CD4",
+      "accession": "GSE131407",
+      "doi": "10.1080/15548627.2021.1907514",
+      "platform": "microarray (Illumina HumanHT-12 v4, GPL10558)",
+      "platform_group": "microarray",
+      "ancestry": "European American (BLSA)",
+      "n_donors": 33,
+      "age_min": 25.0,
+      "age_max": 82.0,
+      "age_mean": 63.303030303030305,
+      "age_sd": 19.315610345787753,
+      "age_range": [
+        25.0,
+        82.0
+      ],
+      "n_cells_total": null,
+      "gene_coverage": 5116,
+      "n_expressed": 5116,
+      "sum_w_C0": -22.5793474917159,
+      "sum_w_C1": 2.220446049250313e-15,
+      "pos_share_C0": 0.3664972634870993,
+      "pos_share_C1": 0.496677091477717,
+      "r_donor_half": {
+        "spearman_mean": 0.19550565226150982,
+        "pearson_mean": 0.197734483689803,
+        "sign_agreement_mean": 0.57045543393276,
+        "spearman_q05_q50_q95": [
+          0.06647014287989704,
+          0.2091678990129342,
+          0.3606851297359982
+        ]
+      },
+      "canonical_12marker_concordance": {
+        "fraction_match": 0.9166666666666666,
+        "spearman_with_expected": 0.820767734294955,
+        "signs": {
+          "CCR7": 1,
+          "CD27": -1,
+          "CDKN1A": 1,
+          "CDKN2A": 1,
+          "GZMB": 1,
+          "GZMH": 1,
+          "IL7R": -1,
+          "LEF1": -1,
+          "NKG7": 1,
+          "PRF1": 1,
+          "SELL": -1,
+          "TCF7": -1
+        }
+      },
+      "adult_only_sensitivity": null,
+      "model": {
+        "design": [
+          "intercept",
+          "age10",
+          "sex_M"
+        ],
+        "sex_used": true,
+        "batch_used": false,
+        "batch_note": "1 levels dropped (rule: 2..8)",
+        "value_type": "log2 intensity"
+      },
+      "sha256_npz": "381dff31bdbc07ee0c3ae5d9f87e6918029d897b65ed411e9a5cad32ef5c93a4",
+      "mixed_metric_draw": "z"
+    },
+    "ImmuNexUT": {
+      "cohort_key": "ImmuNexUT",
+      "source": "NBDC/DDBJ ImmuNexUT E-GEAD-397",
+      "accession": "E-GEAD-397",
+      "doi": "10.1038/s41590-021-00976-4",
+      "platform": "bulk RNA-seq (9 sorted CD4+ T-cell subsets summed)",
+      "platform_group": "bulk RNA-seq",
+      "ancestry": "Japanese (Asian)",
+      "n_donors": 79,
+      "age_min": 21.0,
+      "age_max": 85.0,
+      "age_mean": 48.22784810126582,
+      "age_sd": 15.442988091927038,
+      "age_range": [
+        21.0,
+        85.0
+      ],
+      "n_cells_total": null,
+      "gene_coverage": 5115,
+      "n_expressed": 5115,
+      "sum_w_C0": -9.804288531860104,
+      "sum_w_C1": -1.3322676295501878e-15,
+      "pos_share_C0": 0.41673182173573103,
+      "pos_share_C1": 0.4685301016419077,
+      "r_donor_half": {
+        "spearman_mean": 0.5502206787588786,
+        "pearson_mean": 0.5566309790184559,
+        "sign_agreement_mean": 0.7165004887585533,
+        "spearman_q05_q50_q95": [
+          0.38255927134821444,
+          0.5752409929932827,
+          0.6828780556502804
+        ]
+      },
+      "canonical_12marker_concordance": {
+        "fraction_match": 0.75,
+        "spearman_with_expected": 0.8690481892534816,
+        "signs": {
+          "CCR7": -1,
+          "CD27": 1,
+          "CDKN1A": 1,
+          "CDKN2A": 1,
+          "GZMB": 1,
+          "GZMH": 1,
+          "IL7R": 1,
+          "LEF1": -1,
+          "NKG7": 1,
+          "PRF1": 1,
+          "SELL": -1,
+          "TCF7": 1
+        }
+      },
+      "adult_only_sensitivity": null,
+      "model": {
+        "design": [
+          "intercept",
+          "age10",
+          "sex_M"
+        ],
+        "sex_used": true,
+        "batch_used": false,
+        "batch_note": "1 levels dropped (rule: 2..19)",
+        "value_type": "log2(CPM+1)"
+      },
+      "sha256_npz": "f5440a044ef5b9b8ac665adf6be144711b926ac14cc2a4e207f799f8864c55c5",
+      "mixed_metric_draw": "beta"
+    },
+    "GSE214546": {
+      "cohort_key": "GSE214546",
+      "source": "GEO GSE214546 naive T cell aging scRNA-seq",
+      "accession": "GSE214546",
+      "doi": "10.1038/s41590-025-02241-4",
+      "platform": "scRNA-seq (10x 5' / TEA-seq; processed labeled h5)",
+      "platform_group": "scRNA-seq",
+      "ancestry": "Mixed (Caucasian/African American/Other)",
+      "n_donors": 48,
+      "age_min": 11.0,
+      "age_max": 63.0,
+      "age_mean": 33.854166666666664,
+      "age_sd": 20.138868508997593,
+      "age_range": [
+        11.0,
+        63.0
+      ],
+      "n_cells_total": 417415,
+      "gene_coverage": 5116,
+      "n_expressed": 5116,
+      "sum_w_C0": 28.1584815506602,
+      "sum_w_C1": -2.4424906541753444e-15,
+      "pos_share_C0": 0.7034792806880376,
+      "pos_share_C1": 0.5435887412040656,
+      "r_donor_half": {
+        "spearman_mean": 0.7526434048198565,
+        "pearson_mean": 0.7802581253921319,
+        "sign_agreement_mean": 0.8147771696637998,
+        "spearman_q05_q50_q95": [
+          0.6564738709944613,
+          0.7577704582541693,
+          0.8208347231266909
+        ]
+      },
+      "canonical_12marker_concordance": {
+        "fraction_match": 0.8333333333333334,
+        "spearman_with_expected": 0.6276459144608478,
+        "signs": {
+          "CCR7": -1,
+          "CD27": -1,
+          "CDKN1A": 1,
+          "CDKN2A": 1,
+          "GZMB": 1,
+          "GZMH": 1,
+          "IL7R": 1,
+          "LEF1": -1,
+          "NKG7": -1,
+          "PRF1": 1,
+          "SELL": -1,
+          "TCF7": -1
+        }
+      },
+      "adult_only_sensitivity": {
+        "n_donors_adult": 32,
+        "age_min": 27.0,
+        "age_max": 63.0,
+        "spearman_t_full_vs_adult": 0.7157866359526316,
+        "sign_agreement_t": 0.7501954652071932,
+        "pos_share_C0_adult": 0.5670445660672401,
+        "sum_w_C0_adult": 7.653144003024675,
+        "canonical_12marker_concordance_adult": {
+          "fraction_match": 0.5,
+          "spearman_with_expected": -0.09656090991705352,
+          "signs": {
+            "CCR7": -1,
+            "CD27": -1,
+            "CDKN1A": -1,
+            "CDKN2A": 1,
+            "GZMB": -1,
+            "GZMH": -1,
+            "IL7R": 1,
+            "LEF1": -1,
+            "NKG7": -1,
+            "PRF1": -1,
+            "SELL": -1,
+            "TCF7": -1
+          }
+        }
+      },
+      "model": {
+        "design": [
+          "intercept",
+          "age10",
+          "sex_M"
+        ],
+        "sex_used": true,
+        "batch_used": false,
+        "batch_note": "21 levels dropped (rule: 2..12)",
+        "value_type": "log2(CPM+1)"
+      },
+      "sha256_npz": "d6b058655c54f55caad4c35cc5c05f04c4e5bfcf01ac982a9884c551fac01b8f",
+      "mixed_metric_draw": "beta"
+    },
+    "Zhu_OneK1K": {
+      "cohort_key": "Zhu_OneK1K",
+      "source": "published signature retained from v11",
+      "accession": "Zhu_OneK1K",
+      "doi": "",
+      "platform": "published/mixed",
+      "platform_group": "published/mixed",
+      "ancestry": "",
+      "n_donors": null,
+      "age_min": null,
+      "age_max": null,
+      "age_sd": null,
+      "gene_coverage": 5116,
+      "n_expressed": 5116,
+      "sum_w_C0": 36.72627191076977,
+      "sum_w_C1": -1.3600232051658168e-15,
+      "pos_share_C0": 0.774628616106333,
+      "pos_share_C1": 0.48866301798279904,
+      "r_donor_half": null,
+      "canonical_12marker_concordance": null,
+      "model": {
+        "design": [
+          "published"
+        ],
+        "sex_used": null,
+        "batch_used": null,
+        "value_type": "published"
+      }
+    },
+    "GSE78840": {
+      "cohort_key": "GSE78840",
+      "source": "published signature retained from v11",
+      "accession": "GSE78840",
+      "doi": "",
+      "platform": "published/mixed",
+      "platform_group": "published/mixed",
+      "ancestry": "",
+      "n_donors": null,
+      "age_min": null,
+      "age_max": null,
+      "age_sd": null,
+      "gene_coverage": 5116,
+      "n_expressed": 5116,
+      "sum_w_C0": 2.434566072678939,
+      "sum_w_C1": -1.1102230246251565e-15,
+      "pos_share_C0": 0.5152462861610634,
+      "pos_share_C1": 0.5013682564503519,
+      "r_donor_half": {
+        "spearman_mean": 0.0095208966417446,
+        "pearson_mean": 0.009771658466087369,
+        "sign_agreement_mean": 0.502071931196247,
+        "spearman_q05_q50_q95": [
+          -0.08035100937602227,
+          0.0009331171720639989,
+          0.09184222849139156
+        ],
+        "source": "v11 gse78840_audit.json 30x100/100 splits"
+      },
+      "canonical_12marker_concordance": null,
+      "model": {
+        "design": [
+          "published"
+        ],
+        "sex_used": null,
+        "batch_used": null,
+        "value_type": "published"
+      }
+    },
+    "SoundLife": {
+      "cohort_key": "SoundLife",
+      "source": "published signature retained from v11",
+      "accession": "GSE275067_disc",
+      "doi": "",
+      "platform": "published/mixed",
+      "platform_group": "published/mixed",
+      "ancestry": "",
+      "n_donors": null,
+      "age_min": null,
+      "age_max": null,
+      "age_sd": null,
+      "gene_coverage": 5116,
+      "n_expressed": 5116,
+      "sum_w_C0": -10.458301902148971,
+      "sum_w_C1": -1.7763568394002505e-15,
+      "pos_share_C0": 0.38526192337763876,
+      "pos_share_C1": 0.517982799061767,
+      "r_donor_half": null,
+      "canonical_12marker_concordance": null,
+      "model": {
+        "design": [
+          "published"
+        ],
+        "sex_used": null,
+        "batch_used": null,
+        "value_type": "published"
+      }
+    },
+    "CIMA_CD4": {
+      "cohort_key": "CIMA_CD4",
+      "source": "published signature retained from v11",
+      "accession": "CIMA_CD4",
+      "doi": "",
+      "platform": "published/mixed",
+      "platform_group": "published/mixed",
+      "ancestry": "",
+      "n_donors": null,
+      "age_min": null,
+      "age_max": null,
+      "age_sd": null,
+      "gene_coverage": 5116,
+      "n_expressed": 5116,
+      "sum_w_C0": 19.18525140040392,
+      "sum_w_C1": 3.9968028886505635e-15,
+      "pos_share_C0": 0.6333072713057076,
+      "pos_share_C1": 0.4462470680218921,
+      "r_donor_half": null,
+      "canonical_12marker_concordance": null,
+      "model": {
+        "design": [
+          "published"
+        ],
+        "sex_used": null,
+        "batch_used": null,
+        "value_type": "published"
+      }
+    }
+  },
+  "unif_order": [
+    "GSE78840_unif",
+    "AIDA",
+    "Lupus_HC",
+    "GSE56033",
+    "GSE56580",
+    "GSE131407",
+    "ImmuNexUT",
+    "GSE214546"
+  ],
+  "mix_order": [
+    "Zhu_OneK1K",
+    "GSE78840",
+    "SoundLife",
+    "CIMA_CD4",
+    "AIDA",
+    "Lupus_HC",
+    "GSE56033",
+    "GSE56580",
+    "GSE131407",
+    "ImmuNexUT",
+    "GSE214546"
+  ],
+  "meta": {
+    "seed": 20261223,
+    "n_split_half": 20,
+    "unif_order": [
+      "GSE78840_unif",
+      "AIDA",
+      "Lupus_HC",
+      "GSE56033",
+      "GSE56580",
+      "GSE131407",
+      "ImmuNexUT",
+      "GSE214546"
+    ],
+    "mix_order": [
+      "Zhu_OneK1K",
+      "GSE78840",
+      "SoundLife",
+      "CIMA_CD4",
+      "AIDA",
+      "Lupus_HC",
+      "GSE56033",
+      "GSE56580",
+      "GSE131407",
+      "ImmuNexUT",
+      "GSE214546"
+    ],
+    "existing_published": [
+      "Zhu_OneK1K",
+      "GSE78840",
+      "SoundLife",
+      "CIMA_CD4"
+    ],
+    "new_cohorts": [
+      "AIDA",
+      "Lupus_HC",
+      "GSE56033",
+      "GSE56580",
+      "GSE131407",
+      "ImmuNexUT",
+      "GSE214546"
+    ],
+    "definition_C0": "unit(t); t=age10 OLS t-stat from unified pipeline",
+    "definition_C1": "unit(t - mean(t)) across 5,116 genes",
+    "n_unif": 8,
+    "n_mix": 11,
+    "elapsed_sec": 48.4
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "seed": 20261225,
+    "elapsed_sec": 67.5
+  },
+  "cd4_11c_eigenspectrum_and_decorr": {
+    "Rest": {
+      "top5_eigenvalues": [
+        4.781,
+        3.308,
+        1.2,
+        0.461,
+        0.386
+      ],
+      "lambda2_over_lambda1": 0.6919,
+      "v2_loadings": {
+        "Zhu_OneK1K": -0.469,
+        "GSE78840": -0.449,
+        "SoundLife": -0.329,
+        "CIMA_CD4": 0.069,
+        "AIDA": -0.36,
+        "Lupus_HC": 0.198,
+        "GSE56033": 0.034,
+        "GSE56580": 0.29,
+        "GSE131407": 0.302,
+        "ImmuNexUT": -0.011,
+        "GSE214546": -0.346
+      },
+      "alpha_decorr": {
+        "Zhu_OneK1K": 0.0979,
+        "GSE78840": 0.1837,
+        "SoundLife": 0.1021,
+        "CIMA_CD4": 0.0049,
+        "AIDA": 0.0702,
+        "Lupus_HC": 0.1284,
+        "GSE56033": 0.0017,
+        "GSE56580": 0.1305,
+        "GSE131407": 0.1634,
+        "ImmuNexUT": 0.0226,
+        "GSE214546": 0.0947
+      },
+      "K5_C1_Equal": 0.739,
+      "K5_PerturbGLS_Decorr": 0.7195,
+      "LOCO_C1_Equal": 0.5199,
+      "LOCO_PerturbGLS_Decorr": 0.5288,
+      "Suite4_Decorr_auroc": 0.6852,
+      "Arce2025_Decorr_auroc": 0.6111
+    },
+    "Stim8hr": {
+      "top5_eigenvalues": [
+        5.043,
+        2.644,
+        1.115,
+        0.661,
+        0.413
+      ],
+      "lambda2_over_lambda1": 0.5242,
+      "v2_loadings": {
+        "Zhu_OneK1K": -0.434,
+        "GSE78840": -0.438,
+        "SoundLife": -0.427,
+        "CIMA_CD4": 0.093,
+        "AIDA": -0.221,
+        "Lupus_HC": 0.164,
+        "GSE56033": 0.077,
+        "GSE56580": 0.322,
+        "GSE131407": 0.375,
+        "ImmuNexUT": 0.123,
+        "GSE214546": -0.296
+      },
+      "alpha_decorr": {
+        "Zhu_OneK1K": 0.0609,
+        "GSE78840": 0.1918,
+        "SoundLife": 0.1397,
+        "CIMA_CD4": 0.0076,
+        "AIDA": 0.0638,
+        "Lupus_HC": 0.1101,
+        "GSE56033": 0.0155,
+        "GSE56580": 0.122,
+        "GSE131407": 0.1677,
+        "ImmuNexUT": 0.0372,
+        "GSE214546": 0.0838
+      },
+      "K5_C1_Equal": 0.7294,
+      "K5_PerturbGLS_Decorr": 0.7151,
+      "LOCO_C1_Equal": 0.5246,
+      "LOCO_PerturbGLS_Decorr": 0.5111,
+      "Suite4_Decorr_auroc": 0.6896,
+      "Arce2025_Decorr_auroc": 0.6377
+    },
+    "Stim48hr": {
+      "top5_eigenvalues": [
+        5.362,
+        2.277,
+        1.053,
+        0.738,
+        0.438
+      ],
+      "lambda2_over_lambda1": 0.4246,
+      "v2_loadings": {
+        "Zhu_OneK1K": -0.412,
+        "GSE78840": -0.366,
+        "SoundLife": -0.43,
+        "CIMA_CD4": 0.169,
+        "AIDA": -0.234,
+        "Lupus_HC": 0.232,
+        "GSE56033": 0.111,
+        "GSE56580": 0.363,
+        "GSE131407": 0.376,
+        "ImmuNexUT": 0.131,
+        "GSE214546": -0.269
+      },
+      "alpha_decorr": {
+        "Zhu_OneK1K": 0.0536,
+        "GSE78840": 0.1608,
+        "SoundLife": 0.1677,
+        "CIMA_CD4": 0.0101,
+        "AIDA": 0.0793,
+        "Lupus_HC": 0.1357,
+        "GSE56033": 0.0273,
+        "GSE56580": 0.1332,
+        "GSE131407": 0.1351,
+        "ImmuNexUT": 0.0287,
+        "GSE214546": 0.0683
+      },
+      "K5_C1_Equal": 0.792,
+      "K5_PerturbGLS_Decorr": 0.7858,
+      "LOCO_C1_Equal": 0.5889,
+      "LOCO_PerturbGLS_Decorr": 0.5777,
+      "Suite4_Decorr_auroc": 0.6659,
+      "Arce2025_Decorr_auroc": 0.6327
+    }
+  },
+  "cd8_5c_eigenspectrum_and_decorr": {
+    "McCutcheon2023_CD8_CRISPRi": {
+      "eigenvalues": [
+        4.054,
+        0.886,
+        0.051,
+        0.008,
+        0.001
+      ],
+      "lambda2_over_lambda1": 0.2186,
+      "alpha_decorr": {
+        "CIMA_CD8": 0.1659,
+        "SoundLife_CD8": 0.1589,
+        "Kasela_GSE78840_CD8": 0.3551,
+        "ImmuNexUT_CD8": 0.1437,
+        "Wells_GSE214546_CD8": 0.1763
+      },
+      "loco_4concordant_C1_Equal": 0.7828,
+      "loco_4concordant_PerturbGLS_Decorr": 0.6291
+    },
+    "Zhu2026_Rest": {
+      "eigenvalues": [
+        3.429,
+        0.998,
+        0.347,
+        0.193,
+        0.033
+      ],
+      "lambda2_over_lambda1": 0.291,
+      "alpha_decorr": {
+        "CIMA_CD8": 0.2583,
+        "SoundLife_CD8": 0.1939,
+        "Kasela_GSE78840_CD8": 0.0,
+        "ImmuNexUT_CD8": 0.2557,
+        "Wells_GSE214546_CD8": 0.2922
+      },
+      "loco_4concordant_C1_Equal": 0.7815,
+      "loco_4concordant_PerturbGLS_Decorr": 0.8469
+    },
+    "Zhu2026_Stim8hr": {
+      "eigenvalues": [
+        3.166,
+        1.007,
+        0.45,
+        0.32,
+        0.058
+      ],
+      "lambda2_over_lambda1": 0.318,
+      "alpha_decorr": {
+        "CIMA_CD8": 0.2761,
+        "SoundLife_CD8": 0.1776,
+        "Kasela_GSE78840_CD8": 0.0,
+        "ImmuNexUT_CD8": 0.2888,
+        "Wells_GSE214546_CD8": 0.2574
+      },
+      "loco_4concordant_C1_Equal": 0.7169,
+      "loco_4concordant_PerturbGLS_Decorr": 0.7798
+    },
+    "Zhu2026_Stim48hr": {
+      "eigenvalues": [
+        3.315,
+        0.996,
+        0.36,
+        0.276,
+        0.054
+      ],
+      "lambda2_over_lambda1": 0.3004,
+      "alpha_decorr": {
+        "CIMA_CD8": 0.2763,
+        "SoundLife_CD8": 0.1936,
+        "Kasela_GSE78840_CD8": 0.0,
+        "ImmuNexUT_CD8": 0.2801,
+        "Wells_GSE214546_CD8": 0.25
+      },
+      "loco_4concordant_C1_Equal": 0.7697,
+      "loco_4concordant_PerturbGLS_Decorr": 0.8269
+    }
+  },
+  "song2025_decorr": {
+    "Untreated": {
+      "mix": {
+        "top3_eigenvalues": [
+          3.544,
+          2.622,
+          0.985
+        ],
+        "lambda2_over_lambda1": 0.7398,
+        "LOCO_C1_Equal": 0.3923,
+        "LOCO_PerturbGLS_Decorr": 0.3734
+      },
+      "unif": {
+        "top3_eigenvalues": [
+          2.605,
+          2.098,
+          0.91
+        ],
+        "lambda2_over_lambda1": 0.8054,
+        "LOCO_C1_Equal": 0.2848,
+        "LOCO_PerturbGLS_Decorr": 0.2229
+      }
+    },
+    "Activated": {
+      "mix": {
+        "top3_eigenvalues": [
+          3.722,
+          2.394,
+          1.22
+        ],
+        "lambda2_over_lambda1": 0.6433,
+        "LOCO_C1_Equal": 0.4121,
+        "LOCO_PerturbGLS_Decorr": 0.384
+      },
+      "unif": {
+        "top3_eigenvalues": [
+          2.672,
+          2.049,
+          0.967
+        ],
+        "lambda2_over_lambda1": 0.7667,
+        "LOCO_C1_Equal": 0.3259,
+        "LOCO_PerturbGLS_Decorr": 0.2626
+      }
+    }
+  }
+}
