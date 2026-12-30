@@ -1,18 +1,18 @@
 # ProB ISMB/ECCB 2027 v18-final Submission Audit Report
 
-Generated: 2026-12-25T18:34:26Z
+Generated: 2026-12-30T08:31:25Z
 
 ## Executive Summary
 
 - **Audit verdict: 48/48 PASS** (0 FAIL)
 - **Main manuscript**: **9 pages** (strict limit $\le 9$); structured abstract: **243 words** (EasyChair plain text: **228 words**, limit $\le 250$)
 - **Supplementary material**: **15 pages**, **42 tables** (Part I: Notes S1--S22; Part II: Tables S1--S42; limits $\le 16$ pages / 42 tables)
-- **Traceability**: **2720 JSON-verified macros** (`v18_numbers.tex`, $<10^-4$ assertions) across **88 frozen files** (`v18_FINAL_FREEZE_MANIFEST.json`); **41 verified references** (`refs.bib`, 0 uncited, 0 BibTeX warnings)
+- **Traceability**: **2726 JSON-verified macros** (`v18_numbers.tex`, $<10^-4$ assertions) across **88 frozen files** (`v18_FINAL_FREEZE_MANIFEST.json`); **41 verified references** (`refs.bib`, 0 uncited, 0 BibTeX warnings)
 - **Official template**: `oup-authoring-template.cls` MD5 `a5f94b5d380e91e38d834f6a9653e8c7` (unmodified)
 - **Software**: `apt` v0.6.0 (`age-perturb-transfer` / `apt-transfer`: Exact NNQP Cholesky + Lawson--Hanson NNLS in `unified_gls_nnqp.py`, KKT $<10^-15$, switch-free `perturb-gls --mode offdiag/comm --bins 25`, `c-oblique`, `ctrl-bin`, `fit-ols`, `audit`, `matrix`, `null`, `arcsin`, `module`, `eb`, `reliability`, `envelope`, `selftest`), all 14 unit + 7 E2E CLI tests PASS
 - **Submission package**: `/home/sine/ProB/06_delivery/ismb2027_v18_final_submission`
-- **Submission zip**: `/home/sine/ProB/06_delivery/ISMB2027_ProB_v18_final_submission_package.zip` (`SHA256: d5d6b172ed3dae2b5e078da045f0d9b62d47fedb590f1d5231c7ab2c22c95c6b`)
-- **Overleaf source zip**: `/home/sine/ProB/06_delivery/ISMB2027_ProB_v18_final_Overleaf.zip` (`SHA256: 5ac309ed26df909da45305dd66b3ee88d1ec4f36941b1a8b193458276fc2a46d`)
+- **Submission zip**: `/home/sine/ProB/06_delivery/ISMB2027_ProB_v18_final_submission_package.zip` (`SHA256: 6dcae283e6b5dd2199c0f679e6e7ad8ca87a162b37fdfd64ad7d493295afaea8`)
+- **Overleaf source zip**: `/home/sine/ProB/06_delivery/ISMB2027_ProB_v18_final_Overleaf.zip` (`SHA256: d46376778c161cb9ae200460a7cce62f8cafa697abe492668e562e24028ba50b`)
 - **Rendered visual inspection PNGs**: `/home/sine/ProB/05_manuscript/ismb2027/rendered_pages_v18` (`ismb_fig1..3.png` at 300 DPI + `page-1..9.png` at 150 DPI + last 4 supplement pages `supp_tail-*.png`)
 
 ## 48-Gate Automated & Visual Verification Table
@@ -32,15 +32,15 @@ Generated: 2026-12-25T18:34:26Z
 | 11 | Template class MD5 unchanged | **PASS** | MD5=a5f94b5d380e91e38d834f6a9653e8c7 (official=a5f94b5d380e91e38d834f6a9653e8c7) |
 | 12 | Main-supplement numbering consistent (22 Notes, 42 Tables) | **PASS** | cited_t=30/42; cited_notes=8/22; missing_t=[]; missing_n=[] |
 | 13 | References 0 uncited, 0 missing | **PASS** | bib=41; cited=41; uncited=[]; missing=[] |
-| 14 | Macro traceability <1e-4 | **PASS** | rc=0; macros=2720; PASS=True |
+| 14 | Macro traceability <1e-4 | **PASS** | rc=0; macros=2726; PASS=True |
 | 15 | Figures vector PDF + >=300 DPI PNG | **PASS** | fig1: vec=True, dpi=300x300; fig2: vec=True, dpi=300x300; fig3: vec=True, dpi=300x300 |
-| 16 | All pages rendered to rendered_pages_v18 | **PASS** | rendered=9/9; nonwhite=0.110-0.141; min_margin_px=34 |
+| 16 | All pages rendered to rendered_pages_v18 | **PASS** | rendered=9/9; nonwhite=0.112-0.141; min_margin_px=34 |
 | 17 | Numeric internal consistency (main & supp) | **PASS** | missing_main=[]; missing_supp=[] |
 | 18 | Scientific honesty statements present | **PASS** | Tier C nulls + power=True; Adult-only sensitivity=True; U-stat 75.8% vs 96.6%=True; No wet-lab validation=True; Shared parent studies CD8=True; Non-aging Sex control=True; L2-only caveat=True; Correlated-noise boundary=True |
 | 19 | apt v0.6.0 clean-env pytest (14 tests) and CLI | **PASS** | pytest rc=0; CLI=selftest:True,ctrl-bin:True,perturb-gls(offdiag):True,perturb-gls(comm):True,audit:True,matrix:True,arcsin:True |
 | 20 | Code-paper consistency (apt v0.6.0 / apt-transfer) | **PASS** | ALL 21 TOKENS MATCH |
 | 21 | Submission package assembled (88 frozen files) | **PASS** | files=138; frozen=88; path=/home/sine/ProB/06_delivery/ismb2027_v18_final_submission |
-| 22 | Submission zip and Overleaf zip built | **PASS** | zip=15250776B sha256=d5d6b172ed3dae2b; overleaf=212882B sha256=5ac309ed26df909d |
+| 22 | Submission zip and Overleaf zip built | **PASS** | zip=15252531B sha256=6dcae283e6b5dd21; overleaf=213088B sha256=d46376778c161cb9 |
 | 23 | Fresh unzip independent recompile | **PASS** | main rc=[0, 0, 0, 0] pages=9 err=0; supp rc=[0, 0] pages=15 err=0 |
 | 24 | Red lines: 88 frozen files & v10-v17 zips intact | **PASS** | changed_frozen=0; v10..v17=True/True/True/True/True/True/True/True |
 | 25 | Local sync and report artifacts ready | **PASS** | all_paths_exist=True |

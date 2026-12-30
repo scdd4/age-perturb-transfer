@@ -1,9 +1,9 @@
 {
   "schema": "prob_v18_final_freeze_manifest_v1",
-  "frozen_at": "2026-12-25T18:33:37Z",
+  "frozen_at": "2026-12-30T08:30:33Z",
   "note": "Combined 88-file final freeze manifest: 86 untouched frozen v11-v17 files + v18_1_polish_audits.json + 02_code/v17/unified_gls_nnqp.py. Zero historical files altered.",
   "n_files": 88,
-  "total_bytes": 7232711,
+  "total_bytes": 7233599,
   "role_counts": {
     "background_panel": 7,
     "v11_frozen": 30,
@@ -623,9 +623,9 @@
     },
     {
       "path": "03_results/v18_polish/v18_1_polish_audits.json",
-      "bytes": 59275,
-      "md5": "9c3ded052af003231593c9c1141ad5fa",
-      "sha256": "1d26806ba0d87fc89cc5bcddf6cb9e52427b15e7a8361199f2bfe81073f4dfae",
+      "bytes": 60163,
+      "md5": "307c805d804a8f12bee4d4ae74692c73",
+      "sha256": "f3ca8bf837754aed1155b8e0d2f4a7283d8ef9d852b472bd12382092883853d3",
       "role": "v18_polish"
     },
     {

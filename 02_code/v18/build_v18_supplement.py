@@ -564,7 +564,7 @@ v12_entries = [e for e in freeze["files"] if e["role"] == "v12_frozen"]
 rows = [[esc(e["path"]), str(e["bytes"]), e["md5"], esc(e["role"].replace("v13_rescue", "v13_validation"))]
         for e in (v18_entries + v17_entries + v16_entries + v15_entries + v14_entries + v13_entries + v12_entries)]
 tables.append(table("tabS24",
-    f"Final freeze manifest (all 1 v18\\_polish, 1 v17\\_core\\_solver, 2 v17\\_closure, 4 v16\\_unified, 4 v15\\_validation, 6 v14\\_method, 8 v13\\_validation and 8 v12\\_frozen files out of {freeze['n_files']} total frozen files, {freeze['total_bytes']:,} bytes; remaining 54 files cover background\\_panel [7], v11\\_frozen [30], v11b\\_frozen [13], v11c\\_frozen [4]; schema {freeze['schema']}). Complete SHA256 checksums are in 03\\_results/v18\\_polish/v18\\_FINAL\\_FREEZE\\_MANIFEST.json and SHA256SUMS.txt.",
+    f"Final freeze manifest (1 v18\\_polish, 1 v17\\_core\\_solver, 2 v17\\_closure, 4 v16\\_unified, 4 v15\\_validation, 6 v14\\_method, 8 v13\\_validation and 8 v12\\_frozen files out of {freeze['n_files']} total frozen files, {freeze['total_bytes']:,} bytes; remaining 54 files cover background\\_panel [7], v11\\_frozen [30], v11b\\_frozen [13], v11c\\_frozen [4]; schema {freeze['schema']}). Printed column displays MD5 hashes; complete MD5 and SHA256 checksums for all {freeze['n_files']} files are stored in 03\\_results/v18\\_polish/v18\\_FINAL\\_FREEZE\\_MANIFEST.json and SHA256SUMS.txt.",
     ["Path", "Bytes", "MD5", "Role"],
     rows, align="lrlc"))
 
@@ -1026,14 +1026,21 @@ rows.append([
     f"d={sx_p['pair_H1_mean3']-sx_p['pair_C0_mean3']:+.3f}", "7 W_unif cohorts",
     "All 5 ext. null", "Sex non-aging ctrl",
 ])
-sen_c6_nnqp_m3 = sum(v17_2["part2_confounder_vs_mediator_nnqp"][c]["Expanded6_All"]["Senescence_CellCycle_mTOR_NFkB"]["auroc"] for c in CONDS) / 3.0
+tb_c6_18 = v18_1["v18_3_cellcycle_weights_tierC_minimax_betastd"]["tierB_CObl6_UGLS_OffDiag_NNQP"]["mean3"]
+sen_ug_nnqp_m3 = sum(v17_2["part2_confounder_vs_mediator_nnqp"][c]["Unresidualized"]["Senescence_CellCycle_mTOR_NFkB"]["auroc"] for c in CONDS) / 3.0
+ug_nnqp_map = {
+    "Driver_30g": p5_g["Driver_30g"]["UGLS_OffDiag_HB"]["auroc_mean3"],
+    "Sen_mTOR_subgroup": sen_ug_nnqp_m3,
+    "Arce_108g": p5_g["Arce_108g"]["UGLS_OffDiag_HB"]["auroc_mean3"],
+    "Reactome_TCR_65g": p5_g["Reactome_TCR_65g"]["UGLS_OffDiag_HB"]["auroc_mean3"],
+    "Reactome_PD1_20g": p5_g["Reactome_PD1_20g"]["UGLS_OffDiag_HB"]["auroc_mean3"],
+}
 for gn in ["Driver_30g", "Sen_mTOR_subgroup", "Arce_108g", "Reactome_TCR_65g", "Reactome_PD1_20g"]:
     a = v16_2["part1_mean3"][gn]
-    age_c6_val = sen_c6_nnqp_m3 if gn == "Sen_mTOR_subgroup" else a["Aging_CObl6_PG_FA"]
     rows.append([
         f"Ctrl: {gn}", f"L2={a['L2_norm_only_pos']:.3f}", f"Expr={a['Baseline_expr_only_pos']:.3f}",
         f"Sex_UG={sx17[gn]['Sex_UGLS_HB']:.3f}", f"Sex_C6={sx17[gn]['Sex_CObl6']:.3f}",
-        f"Age_UG={a['Aging_UGLS_HB']:.3f}", f"Age_C6={age_c6_val:.3f}",
+        f"Age_UG={ug_nnqp_map[gn]:.3f}", f"Age_C6={tb_c6_18[gn]:.3f}",
     ])
 nm6_18 = v18_1["v18_3_cellcycle_weights_tierC_minimax_betastd"]["nm_only_vs_6state_paired_ci"]
 for cn in CONDS:
@@ -1231,7 +1238,7 @@ rows.append([
     "n_univ=11,086", "set-level sig.",
 ])
 tables.append(table("tabS42",
-    "Camera-ready polish audits (V18-1 to V18-4): self-column masking ($A_{t,g=t}=0$ across 4,741--4,791 on-axis targets; $\\rho\\ge 0.9992$, $\\max|\\Delta\\mathrm{AUROC}|=0.0068$, 15/15 Top-15 overlap), external local cross-panel candidate replication (5/6 UGLS and 3/3 C-Oblique concordant in primary T-cell screens Weinstock/McCutcheon/Arce with KLF2 3/3; Song Jurkat near chance 7/14 and 6/14), 8-state cell-cycle C-Oblique (+Hallmark G2M Checkpoint and E2F Targets; Sen/mTOR 3/3 $p_{\\mathrm{dual}}\\le 0.0045$), exact 11-cohort CD4$^+$ $W_{\\mathrm{mix}}$ weights (Kasela downweighted to 0.0385), Exact NNQP UGLS\\_OffDiag ($H_B$) across all 7 Tier C systemic libraries, per-cohort $t$ vs $\\beta_{\\mathrm{std}}$ numerical diagnostic, and 50-round age-permutation Top-15 FDR plus hypergeometric random Top-15 annotation baselines.",
+    "Camera-ready polish audits (V18-1 to V18-4): self-column masking ($A_{t,g=t}=0$ across 4,741--4,791 on-axis targets; $\\rho\\ge 0.99918$, $\\max|\\Delta\\mathrm{AUROC}|=0.0068$, 15/15 Top-15 overlap), external local cross-panel candidate replication (5/6 UGLS and 3/3 C-Oblique concordant in primary T-cell screens Weinstock/McCutcheon/Arce with KLF2 3/3; Song Jurkat near chance 7/14 and 6/14), 8-state cell-cycle C-Oblique (+Hallmark G2M Checkpoint and E2F Targets; Sen/mTOR 3/3 $p_{\\mathrm{dual}}\\le 0.0045$), exact 11-cohort CD4$^+$ $W_{\\mathrm{mix}}$ weights (Kasela downweighted to 0.0385), Exact NNQP UGLS\\_OffDiag ($H_B$) across all 7 Tier C systemic libraries, per-cohort $t$ vs $\\beta_{\\mathrm{std}}$ numerical diagnostic, and 50-round age-permutation Top-15 FDR plus hypergeometric random Top-15 annotation baselines.",
     ["Polish Audit", "Col 1", "Col 2", "Col 3", "Col 4", "Col 5", "Col 6"],
     rows, align="lcccccc", size="tiny"))
 
@@ -1330,7 +1337,7 @@ Table S23 documents the \texttt{apt} v0.6.0 (\texttt{age-perturb-transfer} / \te
 
 \section{Reproducibility and final 88-file freeze manifest}
 
-Table S24 lists all one frozen V18 polish file, the core Exact NNQP solver (\texttt{02\_code/v17/unified\_gls\_nnqp.py}), two V17 closure files, four V16 unified files, four V15 validation files, six V14 method files, eight V13 validation files and eight V12 multi-cohort files from \texttt{v18\_FINAL\_FREEZE\_MANIFEST.json} (88 files total, covering background panels and v11--v18). Every numerical value in the main manuscript is injected programmatically from these frozen files via \texttt{v18\_numbers.tex} with $<10^{-4}$ assertions. Complete SHA256 checksums are recorded in the manifest and submission \texttt{SHA256SUMS.txt}.
+Table S24 lists the frozen V18 polish file, the core Exact NNQP solver (\texttt{02\_code/v17/unified\_gls\_nnqp.py}), two V17 closure files, four V16 unified files, four V15 validation files, six V14 method files, eight V13 validation files and eight V12 multi-cohort files from \texttt{v18\_FINAL\_FREEZE\_MANIFEST.json} (88 files total, covering background panels and v11--v18). Every numerical value in the main manuscript is injected programmatically from these frozen files via \texttt{v18\_numbers.tex} with $<10^{-4}$ assertions. Table S24 prints MD5 hashes, while complete MD5 and SHA256 checksums are recorded in the manifest and submission \texttt{SHA256SUMS.txt}.
 
 \section{Ten-operator baseline benchmark, Systema orthogonality and $\bar a_t$ anatomy (V13-1)}
 

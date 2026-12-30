@@ -224,6 +224,14 @@ def main():
         ("Reactome_Cellular_Senescence|abs", sen_react_genes, "abs"),
     ]
     tierC_by_cond = {}
+    tierB_c6_by_cond = {}
+    tierB_defs = [
+        ("Driver_30g", drv_genes, "neg"),
+        ("Sen_mTOR_subgroup", sen_sub, "neg"),
+        ("Arce_108g", arce_genes, "abs"),
+        ("Reactome_TCR_65g", tcr_genes, "abs"),
+        ("Reactome_PD1_20g", pd1_genes, "abs"),
+    ]
     unmasked_scores = {}
     masked_scores = {}
     zhu_fits_ug = {}
@@ -247,7 +255,13 @@ def main():
 
         W_c6 = PG.c_oblique_project(W1_11, C_h1, V_exp6)
         fit_c6 = UG17.fit_unified_gls(W_c6, C_h1, mode="offdiag")
-        s_c6 = zscore(A_h1 @ fit_c6["w_cons"])
+        s_c6_raw = A_h1 @ fit_c6["w_cons"]
+        s_c6 = zscore(s_c6_raw)
+        tierB_c6_by_cond[cn] = {}
+        for _gn, _gs, _gm in tierB_defs:
+            _yv = np.array([1 if t in _gs else 0 for t in tn_list], dtype=int)
+            _st = -s_c6_raw if _gm == "neg" else np.abs(s_c6_raw)
+            tierB_c6_by_cond[cn][_gn] = round(float(V142.auc_rank(rankdata(_st), _yv)), 4)
 
         W_c8 = PG.c_oblique_project(W1_11, C_h1, V_exp8)
         fit_c8 = UG17.fit_unified_gls(W_c8, C_h1, mode="offdiag")
@@ -771,6 +785,10 @@ def main():
             "c_oblique_8state_hallmark_g2m_e2f": state8_out,
             "nm_only_vs_6state_paired_ci": nm_vs_e6_ci,
             "cd4_11c_Wmix_weights": weights_11c_out,
+            "tierB_CObl6_UGLS_OffDiag_NNQP": {
+                "mean3": {gn: round(float(np.mean([tierB_c6_by_cond[c][gn] for c in V.C.CONDS])), 4) for gn, _, _ in tierB_defs},
+                "by_cond": tierB_c6_by_cond,
+            },
             "tierC_UGLS_OffDiag_HB": {"mean3": tierC_mean3, "by_cond": tierC_by_cond},
             "minimax_5regime_with_Song_mix": minimax_5,
             "minimax_6regime_with_Song_mix_unif": minimax_6,

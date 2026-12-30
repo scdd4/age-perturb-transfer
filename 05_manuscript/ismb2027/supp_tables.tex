@@ -559,14 +559,14 @@ selftest & built-in toy check & none \\
 \begin{table}[htbp]
 \centering
 \scriptsize
-\caption{Final freeze manifest (all 1 v18\_polish, 1 v17\_core\_solver, 2 v17\_closure, 4 v16\_unified, 4 v15\_validation, 6 v14\_method, 8 v13\_validation and 8 v12\_frozen files out of 88 total frozen files, 7,232,711 bytes; remaining 54 files cover background\_panel [7], v11\_frozen [30], v11b\_frozen [13], v11c\_frozen [4]; schema prob\_v18\_final\_freeze\_manifest\_v1). Complete SHA256 checksums are in 03\_results/v18\_polish/v18\_FINAL\_FREEZE\_MANIFEST.json and SHA256SUMS.txt.}
+\caption{Final freeze manifest (1 v18\_polish, 1 v17\_core\_solver, 2 v17\_closure, 4 v16\_unified, 4 v15\_validation, 6 v14\_method, 8 v13\_validation and 8 v12\_frozen files out of 88 total frozen files, 7,233,599 bytes; remaining 54 files cover background\_panel [7], v11\_frozen [30], v11b\_frozen [13], v11c\_frozen [4]; schema prob\_v18\_final\_freeze\_manifest\_v1). Printed column displays MD5 hashes; complete MD5 and SHA256 checksums for all 88 files are stored in 03\_results/v18\_polish/v18\_FINAL\_FREEZE\_MANIFEST.json and SHA256SUMS.txt.}
 \label{tabS24}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{lrlc}
 \toprule
 Path & Bytes & MD5 & Role \\
 \midrule
-03\_results/v18\_polish/v18\_1\_polish\_audits.json & 59275 & 9c3ded052af003231593c9c1141ad5fa & v18\_polish \\
+03\_results/v18\_polish/v18\_1\_polish\_audits.json & 60163 & 307c805d804a8f12bee4d4ae74692c73 & v18\_polish \\
 02\_code/v17/unified\_gls\_nnqp.py & 10702 & 3bc464bd72b0a3b11da08da693c5fcab & v17\_core\_solver \\
 03\_results/v17\_closure/v17\_1\_nnqp\_benchmark.json & 134655 & 5292a694b1a46f5c25c39bc2adb3a251 & v17\_closure \\
 03\_results/v17\_closure/v17\_2\_audits\_and\_candidates.json & 67050 & 01b4106dd52629d029222ce344260c80 & v17\_closure \\
@@ -1004,11 +1004,11 @@ Thm1 NNQP Sim K11\_n2 & Eq=0.6592 & GLS=0.4926 & FA=0.6495 (2f 0.3738) & Off=0.6
 Check / Condition & Col 1 & Col 2 & Col 3 & Col 4 & Col 5 & Col 6 \\
 \midrule
 Sex cross-cohort (7c) & C0=0.090 & H1=0.109 & d=+0.019 & 7 W\_unif cohorts & All 5 ext. null & Sex non-aging ctrl \\
-Ctrl: Driver\_30g & L2=0.656 & Expr=0.407 & Sex\_UG=0.577 & Sex\_C6=0.532 & Age\_UG=0.677 & Age\_C6=0.677 \\
+Ctrl: Driver\_30g & L2=0.656 & Expr=0.407 & Sex\_UG=0.577 & Sex\_C6=0.532 & Age\_UG=0.677 & Age\_C6=0.692 \\
 Ctrl: Sen\_mTOR\_subgroup & L2=0.722 & Expr=0.514 & Sex\_UG=0.573 & Sex\_C6=0.554 & Age\_UG=0.693 & Age\_C6=0.788 \\
-Ctrl: Arce\_108g & L2=0.717 & Expr=0.613 & Sex\_UG=0.599 & Sex\_C6=0.570 & Age\_UG=0.631 & Age\_C6=0.557 \\
-Ctrl: Reactome\_TCR\_65g & L2=0.600 & Expr=0.629 & Sex\_UG=0.544 & Sex\_C6=0.579 & Age\_UG=0.611 & Age\_C6=0.640 \\
-Ctrl: Reactome\_PD1\_20g & L2=0.455 & Expr=0.509 & Sex\_UG=0.503 & Sex\_C6=0.557 & Age\_UG=0.617 & Age\_C6=0.626 \\
+Ctrl: Arce\_108g & L2=0.717 & Expr=0.613 & Sex\_UG=0.599 & Sex\_C6=0.570 & Age\_UG=0.631 & Age\_C6=0.571 \\
+Ctrl: Reactome\_TCR\_65g & L2=0.600 & Expr=0.629 & Sex\_UG=0.544 & Sex\_C6=0.579 & Age\_UG=0.610 & Age\_C6=0.643 \\
+Ctrl: Reactome\_PD1\_20g & L2=0.455 & Expr=0.509 & Sex\_UG=0.503 & Sex\_C6=0.557 & Age\_UG=0.617 & Age\_C6=0.614 \\
 Sen NNQP: Rest & Unres=0.7124 & NM=0.8083 [0.61,0.96] & E6=0.7867 [0.56,0.96] (E6-NM=-0.022 [-0.039,-0.005]) & drop2=0.7597 (p=0.0130) & dEZ=0.8434/inv=0.8322 & maxT pA/pZ=0.0265/0.0630 \\
 Sen NNQP: Stim8hr & Unres=0.6643 & NM=0.8023 [0.66,0.93] & E6=0.8135 [0.64,0.95] (E6-NM=+0.011 [-0.022,+0.043]) & drop2=0.7990 (p=0.0050) & dEZ=0.7947/inv=0.7065 & maxT pA/pZ=0.0100/0.0290 \\
 Sen NNQP: Stim48hr & Unres=0.7025 & NM=0.7265 [0.50,0.93] & E6=0.7646 [0.54,0.92] (E6-NM=+0.038 [-0.006,+0.090]) & drop2=0.7388 (p=0.0230) & dEZ=0.7758/inv=0.7432 & maxT pA/pZ=0.0490/0.0320 \\
@@ -1116,7 +1116,7 @@ Top-50 Younger Overlap & UG/C0=40 (0.667) & UG/C6=13 (0.149) & UG/L2=1 (0.010) &
 \begin{table}[htbp]
 \centering
 \tiny
-\caption{Camera-ready polish audits (V18-1 to V18-4): self-column masking ($A_{t,g=t}=0$ across 4,741--4,791 on-axis targets; $\rho\ge 0.9992$, $\max|\Delta\mathrm{AUROC}|=0.0068$, 15/15 Top-15 overlap), external local cross-panel candidate replication (5/6 UGLS and 3/3 C-Oblique concordant in primary T-cell screens Weinstock/McCutcheon/Arce with KLF2 3/3; Song Jurkat near chance 7/14 and 6/14), 8-state cell-cycle C-Oblique (+Hallmark G2M Checkpoint and E2F Targets; Sen/mTOR 3/3 $p_{\mathrm{dual}}\le 0.0045$), exact 11-cohort CD4$^+$ $W_{\mathrm{mix}}$ weights (Kasela downweighted to 0.0385), Exact NNQP UGLS\_OffDiag ($H_B$) across all 7 Tier C systemic libraries, per-cohort $t$ vs $\beta_{\mathrm{std}}$ numerical diagnostic, and 50-round age-permutation Top-15 FDR plus hypergeometric random Top-15 annotation baselines.}
+\caption{Camera-ready polish audits (V18-1 to V18-4): self-column masking ($A_{t,g=t}=0$ across 4,741--4,791 on-axis targets; $\rho\ge 0.99918$, $\max|\Delta\mathrm{AUROC}|=0.0068$, 15/15 Top-15 overlap), external local cross-panel candidate replication (5/6 UGLS and 3/3 C-Oblique concordant in primary T-cell screens Weinstock/McCutcheon/Arce with KLF2 3/3; Song Jurkat near chance 7/14 and 6/14), 8-state cell-cycle C-Oblique (+Hallmark G2M Checkpoint and E2F Targets; Sen/mTOR 3/3 $p_{\mathrm{dual}}\le 0.0045$), exact 11-cohort CD4$^+$ $W_{\mathrm{mix}}$ weights (Kasela downweighted to 0.0385), Exact NNQP UGLS\_OffDiag ($H_B$) across all 7 Tier C systemic libraries, per-cohort $t$ vs $\beta_{\mathrm{std}}$ numerical diagnostic, and 50-round age-permutation Top-15 FDR plus hypergeometric random Top-15 annotation baselines.}
 \label{tabS42}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{lcccccc}

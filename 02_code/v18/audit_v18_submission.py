@@ -878,17 +878,24 @@ v18_contradiction_hits = {
     "H5/H6/H7/H9 in supp": len(re.findall(r"\bH[5679]\b", supp_tex + "\n" + supp_tables_src)),
     "pre-registered": len(re.findall(r"pre-registered", main_tex + "\n" + supp_tex + "\n" + supp_tables_src, flags=re.I)),
     "old Non-expansive title": len(re.findall(r"Non-expansive perturbation bound|non-expansive stability", main_tex + "\n" + main_text)),
-    "old S39 Age_C6 0.779": len(re.findall(r"Age_C6=0\.779", supp_tables_src)),
+    "old S39 Age_C6 0.779": len(re.findall(r"Age\\_C6=0\.779|Age_C6=0\.779", supp_tables_src)),
+    "old lists all one": len(re.findall(r"lists all one frozen", supp_tex)),
+    "old within 0.006": len(re.findall(r"within \$?0\.006\$? at", main_tex + "\n" + ea_txt)),
 }
 v18_contradiction_hits = {k: v for k, v in v18_contradiction_hits.items() if v}
 v18_required_tokens = (
     ("UGLS (3-cond)" in main_text)
     and ("Authoritative Reader Guide" in supp_text)
     and ("Lipschitz perturbation bound" in main_text) and ("Lipschitz stability" in main_text)
-    and ("0.99918" in main_text and "0.99893" in main_text)
+    and ("C_{B,\\epsilon}" in main_tex)
+    and ("within $0.007$ at $K=5$" in main_tex) and ("on 11-fold LOCO" in main_tex)
+    and ("1.57" in main_text) and ("0.138" in main_text)
+    and ("year = {1993}" in bib)
+    and ("0.99918" in main_text and "0.99893" in main_text and "0.99918" in supp_tables_src)
     and ("0.0839" in main_text and "Table S13" in main_text and "Table S14" in main_text)
     and ("(Table S7)" in main_tex and "Table S38" in main_tex)
-    and ("Age\\_C6=0.788" in supp_tables_src)
+    and ("Age\\_C6=0.692" in supp_tables_src and "Age\\_C6=0.788" in supp_tables_src and "Age\\_C6=0.571" in supp_tables_src and "Age\\_C6=0.643" in supp_tables_src and "Age\\_C6=0.614" in supp_tables_src)
+    and ("lists the frozen V18 polish file" in supp_tex)
     and ("geometric rank-product" in supp_tables_src)
     and ("0.788" in main_text) and ("0.0630" in main_text) and ("40/50" in main_text)
     and ("0.4045" in supp_text) and ("0.2563" in supp_text)

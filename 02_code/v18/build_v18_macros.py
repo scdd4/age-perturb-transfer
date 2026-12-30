@@ -1262,6 +1262,7 @@ add("vSvSimKElevFaWst", s11_17["high_eta_ge045_worst_cluster"]["PG_FA_1fac"], "v
 # V17-2 Correlated-noise stress sim
 cn2f = {r["rho_noise"]: r for r in v17_2["part1_correlated_noise_stress_sim"]["two_factor_eta050"]}
 add("vSvCorrTwoOffWtZero", cn2f[0.0]["noisy_weight_sum"]["UGLS_OffDiag"], "v17_2_audits_and_candidates.json", nd=3)
+add("vSvCorrTwoComWtZero", cn2f[0.0]["noisy_weight_sum"]["UGLS_Comm"], "v17_2_audits_and_candidates.json", nd=3)
 add("vSvCorrTwoOffWtEight", cn2f[0.8]["noisy_weight_sum"]["UGLS_OffDiag"], "v17_2_audits_and_candidates.json", nd=3)
 add("vSvCorrTwoComWtEight", cn2f[0.8]["noisy_weight_sum"]["UGLS_Comm"], "v17_2_audits_and_candidates.json", nd=3)
 add("vSvCorrTwoOffBalZero", cn2f[0.0]["balanced"]["UGLS_OffDiag"], "v17_2_audits_and_candidates.json")
@@ -1394,6 +1395,12 @@ add("vEtKasAlphaCdFourPct", 100.0 * w11_18["mean3_alpha_UGLS_OffDiag_HB"]["GSE78
 add("vEtKasAlphaCdFourComm", w11_18["mean3_alpha_UGLS_Comm_HB"]["GSE78840"], "v18_1_polish_audits.json")
 
 tc18 = v18["v18_3_cellcycle_weights_tierC_minimax_betastd"]["tierC_UGLS_OffDiag_HB"]["mean3"]
+tb_c6 = v18["v18_3_cellcycle_weights_tierC_minimax_betastd"]["tierB_CObl6_UGLS_OffDiag_NNQP"]["mean3"]
+add("vEtCobSixDrv", tb_c6["Driver_30g"], "v18_1_polish_audits.json", nd=3)
+add("vEtCobSixSen", tb_c6["Sen_mTOR_subgroup"], "v18_1_polish_audits.json", nd=3)
+add("vEtCobSixArce", tb_c6["Arce_108g"], "v18_1_polish_audits.json", nd=3)
+add("vEtCobSixTcr", tb_c6["Reactome_TCR_65g"], "v18_1_polish_audits.json", nd=3)
+add("vEtCobSixPdOne", tb_c6["Reactome_PD1_20g"], "v18_1_polish_audits.json", nd=3)
 for tname, ttag in [("GenAge_Human|abs", "GenAgeH"), ("GenAge_Models|abs", "GenAgeM"),
                     ("CellAge|abs", "CellAge"), ("SenMayo|abs", "SenMayo"),
                     ("Longevity_GWAS_union|abs", "Gwas"), ("Drug_Targets|dir_neg", "DrugNeg"),

@@ -376,12 +376,13 @@ sen_c6_m3 = float(np.mean([p3[c]["Expanded6_All"]["Senescence_CellCycle_mTOR_NFk
 arce_c6_m3 = float(np.mean([p3[c]["Expanded6_All"]["Arce_108g"]["auroc"] for c in CONDS]))
 sex_v = [sex17[k]["Sex_UGLS_HB"] for k in g_keys]
 l2_v = [p2m1[k]["L2_norm_only_pos"] for k in g_keys]
+tb_c6 = v18_1["v18_3_cellcycle_weights_tierC_minimax_betastd"]["tierB_CObl6_UGLS_OffDiag_NNQP"]["mean3"]
 ag_u = [g3_17["Driver_30g"]["UGLS_OffDiag_HB"]["auroc_mean3"], sen_ug_m3,
         g3_17["Arce_108g"]["UGLS_OffDiag_HB"]["auroc_mean3"],
         g3_17["Reactome_TCR_65g"]["UGLS_OffDiag_HB"]["auroc_mean3"],
         g3_17["Reactome_PD1_20g"]["UGLS_OffDiag_HB"]["auroc_mean3"]]
-ag_c = [p2m1["Driver_30g"]["Aging_CObl6_PG_FA"], sen_c6_m3, arce_c6_m3,
-        p2m1["Reactome_TCR_65g"]["Aging_CObl6_PG_FA"], p2m1["Reactome_PD1_20g"]["Aging_CObl6_PG_FA"]]
+ag_c = [tb_c6["Driver_30g"], tb_c6["Sen_mTOR_subgroup"], tb_c6["Arce_108g"],
+        tb_c6["Reactome_TCR_65g"], tb_c6["Reactome_PD1_20g"]]
 ax.bar(xg - 1.5 * wg, sex_v, width=wg, color=OI["grey"], alpha=0.78, label="Sex ctrl (7c)")
 ax.bar(xg - 0.5 * wg, l2_v, width=wg, color=OI["orange"], alpha=0.80, label=r"$\|a_t\|_2$-only")
 ax.bar(xg + 0.5 * wg, ag_u, width=wg, color=OI["blue"], alpha=0.92, label="Aging UGLS ($H_B$)")
@@ -398,9 +399,10 @@ panel_label(ax, "a", x=-0.22)
 # ---- (b) Enlarged-Font 5-Column External Validation Heatmap (Exact NNQP)
 ax = fig.add_subplot(gs[0, 1])
 col_labels = [r"$C_0$", r"$H_1$", "UGLS\n($H_B$)", "UGLS+\nC-Obl6", "1-src\nproj"]
-cob_s4 = np.mean([v14_2["deconfounding_comparison"][c]["Expanded6_NM_Act_Treg_Cyto"]["C_Oblique"]["external_gold"]["Suite4_Driver_30g"]["Equal"]["auroc"] for c in CONDS])
-cob_tc = np.mean([v14_2["deconfounding_comparison"][c]["Expanded6_NM_Act_Treg_Cyto"]["C_Oblique"]["external_gold"]["Reactome_TCR_65g"]["Equal"]["auroc"] for c in CONDS])
-cob_pd = np.mean([v14_2["deconfounding_comparison"][c]["Expanded6_NM_Act_Treg_Cyto"]["C_Oblique"]["external_gold"]["Reactome_PD1_20g"]["Equal"]["auroc"] for c in CONDS])
+cob_s4 = tb_c6["Driver_30g"]
+cob_arce = tb_c6["Arce_108g"]
+cob_tc = tb_c6["Reactome_TCR_65g"]
+cob_pd = tb_c6["Reactome_PD1_20g"]
 m5_14 = v14_1["external_gold_11cohorts"]["mean3"]
 
 
@@ -428,7 +430,7 @@ mat = np.array([
     [g3_17["Driver_30g"]["Raw_C0"]["auroc_mean3"], g3_17["Driver_30g"]["H1_Equal"]["auroc_mean3"],
      g3_17["Driver_30g"]["UGLS_OffDiag_HB"]["auroc_mean3"], cob_s4, m5_14["Suite4_Driver_30g"]["M5_V2_HardProj"]["auroc_mean3"]],
     [g3_17["Arce_108g"]["Raw_C0"]["auroc_mean3"], g3_17["Arce_108g"]["H1_Equal"]["auroc_mean3"],
-     g3_17["Arce_108g"]["UGLS_OffDiag_HB"]["auroc_mean3"], arce_c6_m3, m5_14["Arce2025_CRISPR_108g"]["M5_V2_HardProj"]["auroc_mean3"]],
+     g3_17["Arce_108g"]["UGLS_OffDiag_HB"]["auroc_mean3"], cob_arce, m5_14["Arce2025_CRISPR_108g"]["M5_V2_HardProj"]["auroc_mean3"]],
     [g3_17["Reactome_TCR_65g"]["Raw_C0"]["auroc_mean3"], g3_17["Reactome_TCR_65g"]["H1_Equal"]["auroc_mean3"],
      g3_17["Reactome_TCR_65g"]["UGLS_OffDiag_HB"]["auroc_mean3"], cob_tc, m5_14["Reactome_TCR_65g"]["M5_V2_HardProj"]["auroc_mean3"]],
     [g3_17["Reactome_PD1_20g"]["Raw_C0"]["auroc_mean3"], g3_17["Reactome_PD1_20g"]["H1_Equal"]["auroc_mean3"],

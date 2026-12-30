@@ -1,5 +1,5 @@
 {
- "n_macros": 2720,
+ "n_macros": 2726,
  "n_frozen_files": 88,
  "macros_file": "05_manuscript/ismb2027/v18_numbers.tex",
  "manifest_file": "03_results/v18_polish/v18_FINAL_FREEZE_MANIFEST.json",
@@ -12920,6 +12920,11 @@
    "source": "v17_2_audits_and_candidates.json",
    "nd": 3
   },
+  "vSvCorrTwoComWtZero": {
+   "value": 0.1384,
+   "source": "v17_2_audits_and_candidates.json",
+   "nd": 3
+  },
   "vSvCorrTwoOffWtEight": {
    "value": 0.0883,
    "source": "v17_2_audits_and_candidates.json",
@@ -13494,6 +13499,31 @@
    "value": 0.085,
    "source": "v18_1_polish_audits.json",
    "nd": 4
+  },
+  "vEtCobSixDrv": {
+   "value": 0.6922,
+   "source": "v18_1_polish_audits.json",
+   "nd": 3
+  },
+  "vEtCobSixSen": {
+   "value": 0.7883,
+   "source": "v18_1_polish_audits.json",
+   "nd": 3
+  },
+  "vEtCobSixArce": {
+   "value": 0.5709,
+   "source": "v18_1_polish_audits.json",
+   "nd": 3
+  },
+  "vEtCobSixTcr": {
+   "value": 0.6431,
+   "source": "v18_1_polish_audits.json",
+   "nd": 3
+  },
+  "vEtCobSixPdOne": {
+   "value": 0.6142,
+   "source": "v18_1_polish_audits.json",
+   "nd": 3
   },
   "vEtTierCGenAgeH": {
    "value": 0.526,

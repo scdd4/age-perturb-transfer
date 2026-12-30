@@ -1525,6 +1525,38 @@
         "max_t2_over_df": 3.0096,
         "exact_diff_l2_unit": 0.15108
       }
+    },
+    "tierB_CObl6_UGLS_OffDiag_NNQP": {
+      "mean3": {
+        "Driver_30g": 0.6922,
+        "Sen_mTOR_subgroup": 0.7883,
+        "Arce_108g": 0.5709,
+        "Reactome_TCR_65g": 0.6431,
+        "Reactome_PD1_20g": 0.6142
+      },
+      "by_cond": {
+        "Rest": {
+          "Driver_30g": 0.678,
+          "Sen_mTOR_subgroup": 0.7867,
+          "Arce_108g": 0.5533,
+          "Reactome_TCR_65g": 0.6012,
+          "Reactome_PD1_20g": 0.493
+        },
+        "Stim8hr": {
+          "Driver_30g": 0.7069,
+          "Sen_mTOR_subgroup": 0.8135,
+          "Arce_108g": 0.6098,
+          "Reactome_TCR_65g": 0.6914,
+          "Reactome_PD1_20g": 0.7414
+        },
+        "Stim48hr": {
+          "Driver_30g": 0.6917,
+          "Sen_mTOR_subgroup": 0.7646,
+          "Arce_108g": 0.5496,
+          "Reactome_TCR_65g": 0.6368,
+          "Reactome_PD1_20g": 0.6083
+        }
+      }
     }
   },
   "v18_4_top15_age_perm_fdr": {
