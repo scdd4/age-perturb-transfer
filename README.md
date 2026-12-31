@@ -60,10 +60,9 @@ apt-transfer c-oblique perturb_effects.npz multi_cohort_weights.npz cell_state_n
 | `tests/test_apt.py` | 14 unit and end-to-end CLI tests (KKT, Lipschitz bound, noise zeroing, FWL `c-oblique`) |
 | `examples/` | Toy and real-subset `.npz`/`.csv` inputs for immediate local CLI execution |
 | `05_manuscript/ismb2027/` | Camera-ready ISMB/ECCB 2027 main manuscript (`ismb2027_main.{tex,pdf}`, 9 pp.), supplement (`ismb2027_supplement.{tex,pdf}`, 15 pp., Notes S1–S22, Tables S1–S42), vector figures (`ismb_fig1..3.{pdf,png}`), `v18_numbers.tex` (2,726 verified macros), `refs.bib`, and unmodified official `oup-authoring-template.cls` (MD5 `a5f94b5d380e91e38d834f6a9653e8c7`) |
-| `03_results/v18_polish/v18_FINAL_FREEZE_MANIFEST.json` | 88-file SHA256 reproducibility manifest covering all frozen JSON/CSV results (`v11`–`v18`) and `02_code/v17/unified_gls_nnqp.py` |
+| `03_results/v18_polish/v18_FINAL_FREEZE_MANIFEST.json` | 88-file SHA256 reproducibility manifest covering all frozen result tables and `unified_gls_nnqp.py` |
 | `03_results/{v17_closure,v18_polish}/`, `04_results/tables/` | All 88 SHA256-verified frozen experimental tables and audits |
-| `02_code/` | End-to-end analysis, figure, macro-injection, supplement-builder, and 48-gate audit scripts (`v11`–`v18`) |
-| `docs/AUDIT_V18_FINAL_SUBMISSION.md` | Complete 48/48 PASS automated and visual submission audit report |
+| `02_code/` | Analysis, figure-generation, and manuscript-reproducibility scripts |
 
 ### Rebuilding the Manuscript from Source
 
